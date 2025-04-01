@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1155
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 1155
@@ -44,3 +44,10 @@ Recovery of Stolen Checks Act
 - 2025-03-31 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1351)
 - 2025-03-31 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1351)
 - 2025-04-01 — Received in the Senate and Read twice and referred to the Committee on Finance.
+- 2026-12-01 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S5896)
+- 2026-12-01 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-01 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-12-01 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-12-02 — Message on Senate action sent to the House.
+- 2026-12-04 — Presented to President.
+- 2026-12-04 — Presented to President.
