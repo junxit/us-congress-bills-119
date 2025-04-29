@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2480
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2480
@@ -42,3 +42,8 @@ Securing Semiconductor Supply Chains Act of 2025
 - 2025-04-28 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1650)
 - 2025-04-28 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1650)
 - 2025-04-29 — Received in the Senate, read twice.
+- 2026-12-14 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-15 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
