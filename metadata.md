@@ -1,7 +1,7 @@
 ---
 measure: S. 257
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 257
@@ -16,11 +16,12 @@ Promoting Resilient Supply Chains Act of 2025
 
 - Sen. Cantwell, Maria [D-WA] (C000127)
 
-## Cosponsors (3)
+## Cosponsors (4)
 
 - Sen. Blackburn, Marsha [R-TN] (B001243)
 - Sen. Blunt Rochester, Lisa [D-DE] (B001303)
 - Sen. Shaheen, Jeanne [D-NH] (S001181)
+- Sen. Young, Todd [R-IN] (Y000064)
 
 ## Committees (2)
 
@@ -46,3 +47,13 @@ Promoting Resilient Supply Chains Act of 2025
 - 2025-06-26 — Senate amendment proposed (on the floor): Amendment SA 2358 proposed by Senator Husted for Senator Cantwell.
 - 2025-06-26 — Senate amendment submitted
 - 2025-06-26 — The committee amendments agreed to by Unanimous Consent.
+- 2025-06-27 — Message on Senate action sent to the House.
+- 2025-07-03 — Held at the desk.
+- 2025-07-03 — Received in the House.
+- 2026-03-26 — Committee on Banking, Housing, and Urban Affairs. Hearings held.
+- 2026-12-09 — Considered under suspension of the rules. (consideration: CR H6662-6667)
+- 2026-12-09 — DEBATE - The House proceeded with forty minutes of debate on S. 257.
+- 2026-12-09 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-09 — Mr. Bilirakis moved to suspend the rules and pass the bill.
+- 2026-12-09 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6662-6665)
+- 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
