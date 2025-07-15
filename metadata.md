@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1729
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 1729
@@ -38,3 +38,8 @@ Bolts Ditch Act
 - 2025-07-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3225)
 - 2025-07-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
 - 2025-07-15 — Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)
+- 2026-12-16 — Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.
+- 2026-12-16 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-16 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
