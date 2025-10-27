@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1612
 congress: 119
-version: Reported to Senate
+version: Enrolled Bill
 ---
 
 # H.R. 1612
@@ -37,3 +37,8 @@ Flatside Wilderness Additions Act
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.
 - 2025-10-27 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 219.
+- 2026-12-11 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)
+- 2026-12-11 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-14 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
