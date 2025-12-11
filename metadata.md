@@ -1,7 +1,7 @@
 ---
 measure: S. 1744
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 1744
@@ -39,3 +39,14 @@ PORCUPINE Act
 - 2025-10-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 232.
 - 2025-12-11 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S8693; text of amendment in the nature of a substitute: CR S8693)
 - 2025-12-11 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2025-12-15 — Held at the desk.
+- 2025-12-15 — Message on Senate action sent to the House.
+- 2025-12-15 — Received in the House.
+- 2026-12-16 — Considered under suspension of the rules. (consideration: CR H7290-7292)
+- 2026-12-16 — DEBATE - The House proceeded with forty minutes of debate on S. 1744.
+- 2026-12-16 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-16 — Mr. Mast moved to suspend the rules and pass the bill.
+- 2026-12-16 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7290-7291)
+- 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
