@@ -1,7 +1,7 @@
 ---
 measure: S. 1510
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 1510
@@ -32,3 +32,14 @@ Civil Rights Cold Case Records Collection Reauthorization Act
 - 2025-12-15 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
 - 2025-12-15 — Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.
 - 2025-12-15 — Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.
+- 2025-12-16 — Held at the desk.
+- 2025-12-16 — Message on Senate action sent to the House.
+- 2025-12-16 — Received in the House.
+- 2026-12-14 — Considered under suspension of the rules. (consideration: CR H7063-7064)
+- 2026-12-14 — DEBATE - The House proceeded with forty minutes of debate on S. 1510.
+- 2026-12-14 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-14 — Mr. Timmons moved to suspend the rules and pass the bill.
+- 2026-12-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7063)
+- 2026-12-14 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7063)
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
