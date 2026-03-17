@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6392
 congress: 119
-version: Placed on Calendar Senate
+version: Enrolled Bill
 ---
 
 # H.R. 6392
@@ -51,3 +51,6 @@ Home School Graduation Recognition Act
 - 2026-03-05 — Mr. Walberg asked unanimous consent that the Clerk be directed to make the correction to the engrossment of H.R. 6392 that has been placed at the desk. Agreed to without objection.
 - 2026-03-09 — Received in the Senate.
 - 2026-03-17 — Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 358.
+- 2026-12-03 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944)
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-08 — Message on Senate action sent to the House.
