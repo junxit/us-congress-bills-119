@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2247
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2247
@@ -44,3 +44,8 @@ Airmen Certificate Accessibility Act
 - 2026-03-24 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2660)
 - 2026-03-24 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2026-03-25 — Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
+- 2026-12-15 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6566)
+- 2026-12-15 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-15 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-15 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-16 — Message on Senate action sent to the House.
