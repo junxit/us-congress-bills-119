@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1681
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 1681
@@ -61,3 +61,8 @@ Expediting Federal Broadband Deployment Reviews Act
 - 2026-04-20 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 384 - 9 (Roll no. 125). (text: CR H2971-2972)
 - 2026-04-20 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 384 - 9 (Roll no. 125). (text: CR H2971-2972)
 - 2026-04-21 — Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
+- 2026-12-14 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-14 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-14 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-15 — Message on Senate action sent to the House.
