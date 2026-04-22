@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2493
 congress: 119
-version: Placed on Calendar Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2493
@@ -54,3 +54,6 @@ Improving Care in Rural America Reauthorization Act of 2025
 - 2026-04-21 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 406 - 4 (Roll no. 128). (text: CR H3021-3022)
 - 2026-04-21 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 406 - 4 (Roll no. 128). (text: CR H3021-3022)
 - 2026-04-22 — Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 377.
+- 2026-12-14 — Passed Senate without amendment by Voice Vote. (consideration: CR S6505)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.
+- 2026-12-15 — Message on Senate action sent to the House.
