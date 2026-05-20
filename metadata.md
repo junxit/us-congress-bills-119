@@ -1,7 +1,7 @@
 ---
 measure: S. 4460
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 4460
@@ -47,3 +47,12 @@ Rural Community Hospital Demonstration Program Reauthorization
 - 2026-05-20 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
 - 2026-05-20 — Senate Committee on Finance discharged by Unanimous Consent.
 - 2026-05-20 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-05-21 — Held at the desk.
+- 2026-05-21 — Message on Senate action sent to the House.
+- 2026-05-21 — Received in the House.
+- 2026-12-08 — Considered under suspension of the rules. (consideration: CR H6589-6590)
+- 2026-12-08 — DEBATE - The House proceeded with forty minutes of debate on S. 4460.
+- 2026-12-08 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-08 — Mr. Smith (MO) moved to suspend the rules and pass the bill.
+- 2026-12-08 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6589)
+- 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6589)
