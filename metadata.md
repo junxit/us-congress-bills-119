@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7432
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 7432
@@ -52,3 +52,8 @@ Fostering the Future Act
 - 2026-05-19 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3558-3560)
 - 2026-05-19 — The title of the measure was amended. Agreed to without objection.
 - 2026-05-20 — Received in the Senate and Read twice and referred to the Committee on Finance.
+- 2026-12-14 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505-6506)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-14 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-12-14 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-12-15 — Message on Senate action sent to the House.
