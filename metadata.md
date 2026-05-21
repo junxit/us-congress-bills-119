@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1993
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 1993
@@ -343,3 +343,6 @@ version: Received in Senate
 - 2026-05-20 — On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 415 - 0 (Roll no. 182).
 - 2026-05-20 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 415 - 0 (Roll no. 182).
 - 2026-05-21 — Received in the Senate, read twice.
+- 2026-12-08 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)
+- 2026-12-08 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-09 — Message on Senate action sent to the House.
