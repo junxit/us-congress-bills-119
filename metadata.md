@@ -1,7 +1,7 @@
 ---
 measure: S. 645
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 645
@@ -107,3 +107,12 @@ North Platte Canteen Congressional Gold Medal Act
 - 2026-06-08 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
 - 2026-06-08 — Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.
 - 2026-06-08 — Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.
+- 2026-06-09 — Held at the desk.
+- 2026-06-09 — Message on Senate action sent to the House.
+- 2026-06-09 — Received in the House.
+- 2026-12-02 — Considered under suspension of the rules. (consideration: CR H6498-6500)
+- 2026-12-02 — DEBATE - The House proceeded with forty minutes of debate on S. 645.
+- 2026-12-02 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-02 — Mr. Lucas moved to suspend the rules and pass the bill.
+- 2026-12-02 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6498)
+- 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6498)
