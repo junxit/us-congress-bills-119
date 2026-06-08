@@ -1,7 +1,7 @@
 ---
 measure: S. 1157
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 1157
@@ -40,3 +40,12 @@ Women and Lung Cancer Research and Preventive Services Act of 2025
 - 2026-01-28 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 308.
 - 2026-06-08 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S2669-2670; text: CR S2669-2670)
 - 2026-06-08 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-06-09 — Held at the desk.
+- 2026-06-09 — Message on Senate action sent to the House.
+- 2026-06-09 — Received in the House.
+- 2026-11-30 — Considered under suspension of the rules. (consideration: CR H6345)
+- 2026-11-30 — DEBATE - The House proceeded with forty minutes of debate on S. 1157.
+- 2026-11-30 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-11-30 — Mr. Griffith moved to suspend the rules and pass the bill.
+- 2026-11-30 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345)
+- 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345)
