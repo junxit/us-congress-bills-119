@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8463
 congress: 119
-version: Reported in House
+version: Received in Senate
 ---
 
 # H.R. 8463
@@ -46,3 +46,4 @@ Pre-Payment Fraud Prevention and Treasury Data Access Act
 - 2026-06-08 — Placed on the Union Calendar, Calendar No. 600.
 - 2026-06-08 — Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-688, Part I.
 - 2026-06-08 — Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-688, Part I.
+- 2026-06-09 — Received in the Senate, read twice.
