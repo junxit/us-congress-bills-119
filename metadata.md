@@ -1,7 +1,7 @@
 ---
 measure: S. 4394
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 4394
@@ -37,6 +37,10 @@ Promoting Police Leadership Act
 
 - Senate — Judiciary Committee
 
+## Recorded votes (1)
+
+- 2026-11-30 — [House 119-2-328](votes/house-119-2-0328.md) — On Motion to Suspend the Rules and Pass — **Passed** (352–44)
+
 ## Actions
 
 - 2026-04-27 — Introduced in Senate
@@ -47,3 +51,14 @@ Promoting Police Leadership Act
 - 2026-05-19 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 414.
 - 2026-06-10 — Passed Senate with an amendment by Voice Vote. (consideration: CR S2724, S2727; text of amendment in the nature of a substitute: CR S2724)
 - 2026-06-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.
+- 2026-06-12 — Message on Senate action sent to the House.
+- 2026-06-15 — Held at the desk.
+- 2026-06-15 — Received in the House.
+- 2026-11-30 — At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.
+- 2026-11-30 — Considered as unfinished business. (consideration: CR H6364-6365)
+- 2026-11-30 — Considered under suspension of the rules.
+- 2026-11-30 — DEBATE - The House proceeded with forty minutes of debate on S. 4394.
+- 2026-11-30 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-11-30 — Mr. Fry moved to suspend the rules and pass the bill. (consideration: CR H6359-6361)
+- 2026-11-30 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328). (text: CR H6359-6360)
+- 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 352 - 44 (Roll no. 328). (text: CR H6359-6360)
