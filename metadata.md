@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3491
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 3491
@@ -59,3 +59,8 @@ DeOndra Dixon INCLUDE Project Act of 2025
 - 2026-07-20 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4649-4650)
 - 2026-07-20 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4649-4650)
 - 2026-07-21 — Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+- 2026-12-03 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004)
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-03 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-12-03 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-12-08 — Message on Senate action sent to the House.
