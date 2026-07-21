@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5362
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 5362
@@ -56,3 +56,10 @@ To name the Department of Veterans Affairs multispecialty clinic in Marietta, Ge
 - 2026-07-16 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 418 - 0 (Roll no. 248).
 - 2026-07-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 418 - 0 (Roll no. 248).
 - 2026-07-21 — Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.
+- 2026-12-10 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-10 — Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+- 2026-12-10 — Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+- 2026-12-11 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
