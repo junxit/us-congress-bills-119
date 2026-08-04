@@ -1,7 +1,7 @@
 ---
 measure: S. 494
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 494
@@ -60,3 +60,12 @@ National Plan for Epilepsy Act
 - 2026-07-28 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 526.
 - 2026-08-04 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S4426-4427; text: CR S4426-4427)
 - 2026-08-04 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-08-10 — Held at the desk.
+- 2026-08-10 — Message on Senate action sent to the House.
+- 2026-08-10 — Received in the House.
+- 2026-11-30 — Considered under suspension of the rules. (consideration: CR H6345-6348)
+- 2026-11-30 — DEBATE - The House proceeded with forty minutes of debate on S. 494.
+- 2026-11-30 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-11-30 — Mr. Griffith moved to suspend the rules and pass the bill.
+- 2026-11-30 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345-6346)
+- 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6345-6346)
