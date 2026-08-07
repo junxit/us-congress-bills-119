@@ -1,7 +1,7 @@
 ---
 measure: S. 3897
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 3897
@@ -37,6 +37,10 @@ Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Pro
 
 - Senate — Judiciary Committee
 
+## Recorded votes (1)
+
+- 2026-12-08 — [House 119-2-340](votes/house-119-2-0340.md) — On Motion to Suspend the Rules and Pass — **Passed** (392–8)
+
 ## Actions
 
 - 2026-02-24 — Introduced in Senate
@@ -55,3 +59,14 @@ Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Pro
 - 2026-08-07 — Senate amendment proposed (on the floor): Amendment SA 6764 proposed by Senator Moreno for Senator Gillibrand.
 - 2026-08-07 — Senate amendment submitted
 - 2026-08-07 — The committee substitute withdrawn by Unanimous Consent.
+- 2026-08-10 — Held at the desk.
+- 2026-08-10 — Message on Senate action sent to the House.
+- 2026-08-10 — Received in the House.
+- 2026-12-08 — At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.
+- 2026-12-08 — Considered as unfinished business. (consideration: CR H6594)
+- 2026-12-08 — Considered under suspension of the rules. (consideration: CR H6574-6576)
+- 2026-12-08 — DEBATE - The House proceeded with forty minutes of debate on S. 3897.
+- 2026-12-08 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-08 — Mr. Issa moved to suspend the rules and pass the bill.
+- 2026-12-08 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 392 - 8 (Roll no. 340). (text: CR H6574-6575)
+- 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 392 - 8 (Roll no. 340). (text: CR H6574-6575)
