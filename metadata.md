@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6317
 congress: 119
-version: Reported to Senate
+version: Enrolled Bill
 ---
 
 # H.R. 6317
@@ -52,3 +52,6 @@ To designate the facility of the United States Postal Service located at 12109 N
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.
 - 2026-09-14 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 611.
+- 2026-12-08 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6052)
+- 2026-12-08 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-09 — Message on Senate action sent to the House.
