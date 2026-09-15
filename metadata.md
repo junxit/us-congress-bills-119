@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8658
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 8658
@@ -48,3 +48,8 @@ Indian Health Service Emergency Claims Parity Act
 - 2026-09-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)
 - 2026-09-14 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)
 - 2026-09-15 — Received in the Senate, read twice.
+- 2026-12-14 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6506)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-15 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
