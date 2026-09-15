@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8658
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 8658
@@ -47,3 +47,4 @@ Indian Health Service Emergency Claims Parity Act
 - 2026-09-14 — Mr. Westerman moved to suspend the rules and pass the bill.
 - 2026-09-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)
 - 2026-09-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5576)
+- 2026-09-15 — Received in the Senate, read twice.
