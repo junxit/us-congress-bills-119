@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9327
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 9327
