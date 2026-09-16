@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5517
 congress: 119
-version: Placed on Calendar Senate
+version: Enrolled Bill
 ---
 
 # H.R. 5517
@@ -69,3 +69,6 @@ Northern Border Security Enhancement and Review Act
 - 2026-09-16 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5898)
 - 2026-09-16 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2026-09-16 — Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 628.
+- 2026-12-08 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6054)
+- 2026-12-08 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-09 — Message on Senate action sent to the House.
