@@ -1,7 +1,7 @@
 ---
 measure: H.J.Res. 210
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.J.Res. 210
@@ -49,3 +49,4 @@ Providing for congressional disapproval under chapter 8 of title 5, United State
 - 2026-09-15 — Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 306).
 - 2026-09-15 — Rule provides for consideration of H.R. 9576, H.R. 10326, H.J. Res. 210 and H.J. Res. 213. The resolution provides for consideration of H.R. 9576, H.R. 10326, H.J.Res. 210, and H.J.Res. 213 under a closed rule with one hour of debate and one motion to recommit on each measure. The resolution provides for a motion to concur in the Senate amendments to H.R. 5334.
 - 2026-09-15 — The previous question was ordered pursuant to the rule.
+- 2026-09-16 — Received in the Senate, read twice.
