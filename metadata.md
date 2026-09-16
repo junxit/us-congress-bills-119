@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9327
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 9327
@@ -47,3 +47,6 @@ PEARL Act
 - 2026-09-16 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5895)
 - 2026-09-16 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2026-09-16 — Received in the Senate, read twice.
+- 2026-12-15 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6567)
+- 2026-12-15 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-16 — Message on Senate action sent to the House.
