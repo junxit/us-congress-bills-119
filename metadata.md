@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2846
 congress: 119
-version: Placed on Calendar Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2846
@@ -47,3 +47,6 @@ To amend title II of the Public Health Service Act to include as an additional r
 - 2026-09-15 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5661)
 - 2026-09-15 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
 - 2026-09-16 — Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 626.
+- 2026-12-03 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6002-6003)
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-08 — Message on Senate action sent to the House.
