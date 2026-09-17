@@ -1,7 +1,7 @@
 ---
 measure: H.J.Res. 213
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.J.Res. 213
@@ -28,9 +28,10 @@ Providing for congressional disapproval under chapter 8 of title 5, United State
 
 - House — Energy and Commerce Committee
 
-## Recorded votes (1)
+## Recorded votes (2)
 
 - 2026-09-16 — [House 119-2-311](votes/house-119-2-0311.md) — On Passage — **Passed** (214–208)
+- 2026-12-03 — [Senate 119-2-291](votes/senate-119-2-0291.md) — On the Joint Resolution — **Joint Resolution Passed** (50–39)
 
 ## Actions
 
@@ -49,3 +50,6 @@ Providing for congressional disapproval under chapter 8 of title 5, United State
 - 2026-09-16 — Rule provides for consideration of H.R. 9576, H.R. 10326, H.J. Res. 210 and H.J. Res. 213. The resolution provides for consideration of H.R. 9576, H.R. 10326, H.J.Res. 210, and H.J.Res. 213 under a closed rule with one hour of debate and one motion to recommit on each measure. The resolution provides for a motion to concur in the Senate amendments to H.R. 5334.
 - 2026-09-16 — The previous question was ordered pursuant to the rule.
 - 2026-09-17 — Received in the Senate, read twice.
+- 2026-12-03 — Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949)
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291.
+- 2026-12-08 — Message on Senate action sent to the House.
