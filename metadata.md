@@ -1,7 +1,7 @@
 ---
 measure: S. 3257
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 3257
@@ -75,3 +75,14 @@ John A. Hauser Mental Health in Aviation Act
 - 2026-09-24 — Senate amendment proposed (on the floor): Amendment SA 6834 proposed by Senator Husted for Senator Hoeven.
 - 2026-09-24 — Senate amendment submitted
 - 2026-09-24 — The committee substitute withdrawn by Unanimous Consent.
+- 2026-09-28 — Message on Senate action sent to the House.
+- 2026-10-01 — Held at the desk.
+- 2026-10-01 — Received in the House.
+- 2026-12-09 — Considered under suspension of the rules. (consideration: CR H6693-6695)
+- 2026-12-09 — DEBATE - The House proceeded with forty minutes of debate on S. 3257.
+- 2026-12-09 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-09 — Mr. Graves moved to suspend the rules and pass the bill.
+- 2026-12-09 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6693-6694)
+- 2026-12-09 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6693-6694)
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
