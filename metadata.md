@@ -1,7 +1,7 @@
 ---
 measure: S. 4395
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 4395
@@ -65,6 +65,10 @@ Terrorism Risk Insurance Program Reauthorization Act of 2026
 
 - Senate — Banking, Housing, and Urban Affairs Committee
 
+## Recorded votes (1)
+
+- 2026-12-08 — [House 119-2-341](votes/house-119-2-0341.md) — On Motion to Suspend the Rules and Pass — **Passed** (379–23)
+
 ## Actions
 
 - 2026-04-27 — Introduced in Senate
@@ -75,3 +79,14 @@ Terrorism Risk Insurance Program Reauthorization Act of 2026
 - 2026-09-22 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 672.
 - 2026-09-28 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S5122-5123; text: CR S5123)
 - 2026-09-28 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent. (consideration: CR S5122-5123; text: CR S5123)
+- 2026-10-05 — Held at the desk.
+- 2026-10-05 — Message on Senate action sent to the House.
+- 2026-10-05 — Received in the House.
+- 2026-12-08 — At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.
+- 2026-12-08 — Considered as unfinished business. (consideration: CR H6594-6595)
+- 2026-12-08 — Considered under suspension of the rules. (consideration: CR H6576-6580)
+- 2026-12-08 — DEBATE - The House proceeded with forty minutes of debate on S. 4395.
+- 2026-12-08 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-08 — Mr. Hill (AR) moved to suspend the rules and pass the bill.
+- 2026-12-08 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341). (text: CR H6576)
+- 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 379 - 23 (Roll no. 341). (text: CR H6576)
