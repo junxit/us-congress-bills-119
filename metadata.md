@@ -1,7 +1,7 @@
 ---
 measure: S. 4009
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 4009
@@ -44,3 +44,14 @@ Falun Gong and Victims of Forced Organ Harvesting Protection Act
 - 2026-07-27 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 506.
 - 2026-09-28 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S5120-5121; text: CR S5120-5121)
 - 2026-09-28 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent. (consideration: CR S5120-5121; text: CR S5120-5121)
+- 2026-10-05 — Held at the desk.
+- 2026-10-05 — Message on Senate action sent to the House.
+- 2026-10-05 — Received in the House.
+- 2026-12-16 — Considered under suspension of the rules. (consideration: CR H7292-7295)
+- 2026-12-16 — DEBATE - The House proceeded with forty minutes of debate on S. 4009.
+- 2026-12-16 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-16 — Mr. Mast moved to suspend the rules and pass the bill.
+- 2026-12-16 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7292-7293)
+- 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
