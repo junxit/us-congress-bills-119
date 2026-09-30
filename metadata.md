@@ -1,7 +1,7 @@
 ---
 measure: S. 2754
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 2754
@@ -35,3 +35,12 @@ Crystal Reservoir Conveyance Act
 - 2026-09-17 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 641.
 - 2026-09-30 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S5201-5203; text: CR S5202-5203)
 - 2026-09-30 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-10-05 — Held at the desk.
+- 2026-10-05 — Message on Senate action sent to the House.
+- 2026-10-05 — Received in the House.
+- 2026-12-09 — Considered under suspension of the rules. (consideration: CR H6713-6715)
+- 2026-12-09 — DEBATE - The House proceeded with forty minutes of debate on S. 2754.
+- 2026-12-09 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-09 — Mr. Westerman moved to suspend the rules and pass the bill.
+- 2026-12-09 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6713-6714)
+- 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
