@@ -1,7 +1,7 @@
 ---
 measure: S. 3798
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 3798
@@ -35,3 +35,14 @@ Safe Access to Cash Act of 2026
 - 2026-03-05 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 350.
 - 2026-09-30 — Passed Senate with an amendment by Voice Vote. (consideration: CR S5207; text: CR S5207)
 - 2026-09-30 — Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.
+- 2026-10-05 — Held at the desk.
+- 2026-10-05 — Message on Senate action sent to the House.
+- 2026-10-05 — Received in the House.
+- 2026-12-16 — Considered under suspension of the rules. (consideration: CR H7281-7283)
+- 2026-12-16 — DEBATE - The House proceeded with forty minutes of debate on S. 3798.
+- 2026-12-16 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-16 — Mr. Fitzgerald moved to suspend the rules and pass the bill.
+- 2026-12-16 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7281)
+- 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
