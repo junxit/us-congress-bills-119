@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7618
 congress: 119
-version: Reported to Senate
+version: Enrolled Bill
 ---
 
 # H.R. 7618
@@ -61,3 +61,8 @@ American Battlefield Protection Program Amendments Act of 2026
 - 2026-11-12 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-11-12 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-11-12 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 715.
+- 2026-12-11 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399)
+- 2026-12-11 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-14 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
