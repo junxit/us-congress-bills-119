@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7954
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 7954
@@ -57,3 +57,4 @@ Don Young Doug LaMalfa Indian Buffalo Management Act
 - 2026-11-17 — Mr. Westerman moved to suspend the rules and pass the bill.
 - 2026-11-17 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6236-6237)
 - 2026-11-17 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6236-6237)
+- 2026-11-18 — Received in the Senate, read twice.
