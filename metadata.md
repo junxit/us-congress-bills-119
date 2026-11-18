@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9785
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 9785
@@ -36,3 +36,4 @@ South Dakota Water Feasibility Studies Act
 - 2026-11-17 — Mr. Westerman moved to suspend the rules and pass the bill, as amended.
 - 2026-11-17 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6248-6249)
 - 2026-11-17 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6248-6249)
+- 2026-11-18 — Received in the Senate, read twice.
