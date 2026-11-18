@@ -1,7 +1,7 @@
 ---
 measure: H.R. 10136
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 10136
@@ -41,3 +41,8 @@ Crossett Experimental Forest Act of 2026
 - 2026-11-17 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6243)
 - 2026-11-17 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6243)
 - 2026-11-18 — Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+- 2026-12-17 — Message on Senate action sent to the House.
+- 2026-12-17 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6631-6632)
+- 2026-12-17 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-17 — Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.
+- 2026-12-17 — Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.
