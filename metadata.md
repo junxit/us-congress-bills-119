@@ -1,7 +1,7 @@
 ---
 measure: S. 1135
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 1135
@@ -35,3 +35,14 @@ A bill to amend the National Trails System Act to direct the Secretary of Agricu
 - 2026-07-23 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 473.
 - 2026-11-19 — Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.
 - 2026-11-19 — Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.
+- 2026-11-20 — Held at the desk.
+- 2026-11-20 — Message on Senate action sent to the House.
+- 2026-11-20 — Received in the House.
+- 2026-12-16 — Considered under suspension of the rules. (consideration: CR H7304-7305)
+- 2026-12-16 — DEBATE - The House proceeded with forty minutes of debate on S. 1135.
+- 2026-12-16 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-16 — Mr. Westerman moved to suspend the rules and pass the bill.
+- 2026-12-16 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7304)
+- 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
