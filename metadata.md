@@ -1,7 +1,7 @@
 ---
 measure: H.R. 4624
 congress: 119
-version: Engrossed Amendment Senate
+version: Enrolled Bill
 ---
 
 # H.R. 4624
@@ -74,3 +74,11 @@ Muhammad Ali American Boxing Revival Act of 2026
 - 2026-11-19 — Senate amendment agreed to: Amendment SA 7029 agreed to in Senate by Unanimous Consent.
 - 2026-11-19 — Senate amendment proposed (on the floor): Amendment SA 7029 proposed by Senator Gillibrand for Senator Cruz.
 - 2026-11-19 — Senate amendment submitted
+- 2026-11-20 — Message on Senate action sent to the House.
+- 2026-11-30 — DEBATE - The House proceeded with 40 minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 4624.
+- 2026-11-30 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-11-30 — Mr. Walberg moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6353-6359)
+- 2026-11-30 — On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)
+- 2026-11-30 — Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6353-6356)
+- 2026-12-03 — Presented to President.
+- 2026-12-03 — Presented to President.
