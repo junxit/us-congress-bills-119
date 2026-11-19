@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2347
 congress: 119
-version: Engrossed Amendment Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2347
@@ -257,7 +257,7 @@ Bipartisan American Affordability and Jobs Act of 2026
 
 - House — Ways and Means Committee
 
-## Recorded votes (7)
+## Recorded votes (8)
 
 - 2026-11-09 — [Senate 119-2-257](votes/senate-119-2-0257.md) — On Cloture on the Motion to Proceed — **Cloture on the Motion to Proceed Agreed to** (73–25)
 - 2026-11-10 — [Senate 119-2-258](votes/senate-119-2-0258.md) — On the Motion to Proceed — **Motion to Proceed Agreed to** (62–21)
@@ -266,6 +266,7 @@ Bipartisan American Affordability and Jobs Act of 2026
 - 2026-11-18 — [Senate 119-2-267](votes/senate-119-2-0267.md) — On the Amendment — **Amendment Agreed to** (69–27)
 - 2026-11-18 — [Senate 119-2-268](votes/senate-119-2-0268.md) — On the Cloture Motion — **Cloture Motion Agreed to** (65–31)
 - 2026-11-19 — [Senate 119-2-270](votes/senate-119-2-0270.md) — On Passage of the Bill — **Bill Passed** (62–33)
+- 2026-12-01 — [House 119-2-332](votes/house-119-2-0332.md) — On Motion to Concur in the Senate Amendment — **Passed** (249–176)
 
 ## Actions
 
@@ -713,3 +714,18 @@ Bipartisan American Affordability and Jobs Act of 2026
 - 2026-11-19 — Passed Senate with an amendment by Yea-Nay Vote. 62 - 33. Record Vote Number: 270.
 - 2026-11-19 — Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote. 62 - 33. Record Vote Number: 270.
 - 2026-11-19 — Senate amendment submitted
+- 2026-11-24 — Message on Senate action sent to the House.
+- 2026-12-01 — DEBATE - Pursuant to the provisions of H. Res. 1678, the House proceeded with one hour of debate on motion to agree to the Senate amendment to H.R. 2347.
+- 2026-12-01 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-01 — Mr. Westerman moved that the House agree to the Senate amendment. (consideration: CR H6379-6388)
+- 2026-12-01 — On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332). (text: CR H6379)
+- 2026-12-01 — POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 2347, the Chair put the question on agreeing to the Senate amendment and by voice vote, announced the ayes had prevailed. Mr. Huffman demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced. (consideration: CR H6457-6458)
+- 2026-12-01 — Pursuant to the provisions of H. Res. 1678, Mr. Westerman called up the Senate amendment to H.R. 2347.
+- 2026-12-01 — Resolving differences -- House actions: On motion that the House agree to the Senate amendment Agreed to by the Yeas and Nays: 249 - 176 (Roll no. 332). (text: CR H6379)
+- 2026-12-01 — The previous question was ordered pursuant to the rule. (consideration: CR H6394-6449)
+- 2026-12-03 — Became Public Law No: 119-155.
+- 2026-12-03 — Became Public Law No: 119-155.
+- 2026-12-03 — Presented to President.
+- 2026-12-03 — Presented to President.
+- 2026-12-03 — Signed by President.
+- 2026-12-03 — Signed by President.
