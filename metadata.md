@@ -1,7 +1,7 @@
 ---
 measure: S. 3321
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 3321
@@ -32,3 +32,14 @@ FAIR Leave Act
 - 2026-11-19 — Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.
 - 2026-11-19 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
 - 2026-11-19 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-11-20 — Held at the desk.
+- 2026-11-20 — Message on Senate action sent to the House.
+- 2026-11-20 — Received in the House.
+- 2026-12-14 — Considered under suspension of the rules. (consideration: CR H7064-7065)
+- 2026-12-14 — DEBATE - The House proceeded with forty minutes of debate on S. 3321.
+- 2026-12-14 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-14 — Mr. Mackenzie moved to suspend the rules and pass the bill.
+- 2026-12-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7064)
+- 2026-12-14 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7064)
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
