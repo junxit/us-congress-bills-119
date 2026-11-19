@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7934
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 7934
@@ -38,3 +38,8 @@ Settlement Agreement Information Database Act of 2026
 - 2026-11-18 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6270-6271)
 - 2026-11-18 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6270-6271)
 - 2026-11-19 — Received in the Senate, read twice.
+- 2026-12-14 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6506)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-15 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
