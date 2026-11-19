@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7934
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 7934
@@ -37,3 +37,4 @@ Settlement Agreement Information Database Act of 2026
 - 2026-11-18 — Mr. Palmer moved to suspend the rules and pass the bill.
 - 2026-11-18 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6270-6271)
 - 2026-11-18 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6270-6271)
+- 2026-11-19 — Received in the Senate, read twice.
