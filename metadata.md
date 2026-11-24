@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8957
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 8957
@@ -16,7 +16,7 @@ American Reserve Modernization Act of 2026
 
 - Rep. Begich, Nicholas J. [R-AK-At Large] (B001323)
 
-## Cosponsors (21)
+## Cosponsors (23)
 
 - Rep. Golden, Jared F. [D-ME-2] (G000592)
 - Rep. Van Epps, Matt [R-TN-7] (V000139)
@@ -39,6 +39,8 @@ American Reserve Modernization Act of 2026
 - Rep. McDowell, Addison P. [R-NC-6] (M001240)
 - Rep. Ogles, Andrew [R-TN-5] (O000175)
 - Rep. Fong, Vince [R-CA-20] (F000480)
+- Rep. Donalds, Byron [R-FL-19] (D000032)
+- Rep. Salazar, Maria Elvira [R-FL-27] (S000168)
 
 ## Committees (1)
 
@@ -49,3 +51,8 @@ American Reserve Modernization Act of 2026
 - 2026-05-21 — Introduced in House
 - 2026-05-21 — Introduced in House
 - 2026-05-21 — Referred to the House Committee on Financial Services.
+- 2026-09-16 — Committee Consideration and Mark-up Session Held
+- 2026-09-16 — Ordered to be Reported (Amended) by the Yeas and Nays: 28 - 21.
+- 2026-11-24 — Placed on the Union Calendar, Calendar No. 789.
+- 2026-11-24 — Reported (Amended) by the Committee on Financial Services. H. Rept. 119-894.
+- 2026-11-24 — Reported (Amended) by the Committee on Financial Services. H. Rept. 119-894.
