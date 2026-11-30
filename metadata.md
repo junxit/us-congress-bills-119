@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2332
 congress: 119
-version: Reported in House
+version: Engrossed in House
 ---
 
 # H.R. 2332
@@ -66,3 +66,9 @@ SHARE Act of 2026
 - 2026-09-28 — Placed on the Union Calendar, Calendar No. 734.
 - 2026-09-28 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-837, Part I.
 - 2026-09-28 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-837, Part I.
+- 2026-11-30 — Considered under suspension of the rules. (consideration: CR H6349-6351)
+- 2026-11-30 — DEBATE - The House proceeded with forty minutes of debate on H.R. 2332.
+- 2026-11-30 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-11-30 — Mr. Walberg moved to suspend the rules and pass the bill, as amended.
+- 2026-11-30 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)
+- 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)
