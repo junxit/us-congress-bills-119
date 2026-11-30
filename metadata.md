@@ -1,7 +1,7 @@
 ---
 measure: S. 921
 congress: 119
-version: Engrossed in Senate
+version: Engrossed Amendment House
 ---
 
 # S. 921
@@ -46,3 +46,12 @@ Tyler’s Law
 - 2026-01-28 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 307.
 - 2026-03-23 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S1559-1560; text: CR S1559-1560)
 - 2026-03-23 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-03-24 — Held at the desk.
+- 2026-03-24 — Message on Senate action sent to the House.
+- 2026-03-24 — Received in the House.
+- 2026-11-30 — Considered under suspension of the rules. (consideration: CR H6343-6345)
+- 2026-11-30 — DEBATE - The House proceeded with forty minutes of debate on S. 921.
+- 2026-11-30 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-11-30 — Mr. Griffith moved to suspend the rules and pass the bill, as amended.
+- 2026-11-30 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6343)
+- 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6343)
