@@ -1,7 +1,7 @@
 ---
 measure: S. 4573
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 derived: true
 ---
 
@@ -14,13 +14,33 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-1 amendatory instruction. 0 executed, 1 stated and not applied.
+4 amendatory instructions. 2 executed, 2 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
 document alone. Where a bill says *strike subsection (k)*, the words it
 removes are in the US Code and not in the bill, and no attempt is made
 to guess them.
+
+## Executed
+
+### 16 U.S.C. § 1468
+
+> by striking “A partnership established under this section” and inserting “The partnership designated under paragraph (3)(E)”; and
+
+| | |
+|---|---|
+| Removed | `A partnership established under this section` |
+| Inserted | `The partnership designated under paragraph (3)(E)` |
+
+### 16 U.S.C. § 1468
+
+> by striking “a Great Lake” and inserting “the Great Lakes”.
+
+| | |
+|---|---|
+| Removed | `a Great Lake` |
+| Inserted | `the Great Lakes` |
 
 ## Stated, not applied
 
@@ -32,3 +52,4 @@ complete account of the bill's effect, which it is not.
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
 | `16 U.S.C. § 1468` | add-at-end | Section 10202(b)(3) of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023 (16 U.S.C. 1468(b)(3)) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `16 U.S.C. § 1468` | add-at-end | in paragraph (3), by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
