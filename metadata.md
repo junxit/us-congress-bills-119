@@ -1,7 +1,7 @@
 ---
 measure: S. 921
 congress: 119
-version: Engrossed Amendment House
+version: Enrolled Bill
 ---
 
 # S. 921
@@ -55,3 +55,9 @@ Tyler’s Law
 - 2026-11-30 — Mr. Griffith moved to suspend the rules and pass the bill, as amended.
 - 2026-11-30 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6343)
 - 2026-11-30 — Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6343)
+- 2026-12-07 — Message on House action received in Senate and at desk: House amendment to Senate bill.
+- 2026-12-11 — Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 921 by Unanimous Consent.
+- 2026-12-11 — Senate agreed to the House amendment to S. 921 by Unanimous Consent. (consideration: CR S6402)
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
