@@ -1,7 +1,7 @@
 ---
 legis-num: H.R. 1669
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE HOUSE OF REPRESENTATIVES
 ---
 
@@ -11,4 +11,6 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 ## § 1. Reauthorization of the SOAR to Health and Wellness Training Program
 
-Section 1254(h) of the Public Health Service Act (42 U.S.C. 300d–54(h)) is amended by striking “fiscal years 2020 through 2024” and inserting “fiscal years 2026 through 2030”.
+Section 1254(h) of the Public Health Service Act (42 U.S.C. 300d–54(h)) is amended to read as follows:
+
+> - **(h)** *Authorization of appropriations* To carry out this section, there is authorized to be appropriated $1,640,859 for each of fiscal years 2027 and 2028.
