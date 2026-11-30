@@ -1,7 +1,7 @@
 ---
 measure: S.J.Res. 221
 congress: 119
-version: Introduced in Senate
+version: Placed on Calendar Senate
 ---
 
 # S.J.Res. 221
@@ -28,3 +28,6 @@ A joint resolution providing for congressional disapproval of the agreement for 
 
 - 2026-10-15 — Introduced in Senate
 - 2026-10-15 — Read twice and referred to the Committee on Foreign Relations under authority of the order of the Senate of 09/30/2026.
+- 2026-11-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 739.
+- 2026-11-30 — Senate Committee on Foreign Relations discharged pursuant to 42 U.S.C. 2159(i)(4).
+- 2026-11-30 — Senate Committee on Foreign Relations discharged pursuant to 42 U.S.C. 2159(i)(4).
