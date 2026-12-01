@@ -1,7 +1,7 @@
 ---
 measure: S. 2807
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-3 amendatory instructions. 1 executed, 2 stated and not applied.
+8 amendatory instructions. 2 executed, 6 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -33,6 +33,15 @@ to guess them.
 | Removed | `to be a tier III sex offender for purposes of the Sex Offender Registration and Notification Act (34 U.S.C. 20901 et seq.)` |
 | Inserted | `to meet the definition of a tier III sex offender under section 111 of the Sex Offender Registration and Notification Act (34 U.S.C. 20911)` |
 
+### 34 U.S.C. § 20901
+
+> in subsections (b)(4)(A), (b)(5)(A), (d)(2)(A)(ii), and (e)(1)(B), by striking “to be a tier III sex offender for purposes of the Sex Offender Registration and Notification Act (34 U.S.C. 20901 et seq.)” each place it appears and inserting “to meet the definition of a tier III sex offender under section 111 of the Sex Offender Registration and Notification Act (34 U.S.C. 20911)”; and
+
+| | |
+|---|---|
+| Removed | `to be a tier III sex offender for purposes of the Sex Offender Registration and Notification Act (34 U.S.C. 20901 et seq.)` |
+| Inserted | `to meet the definition of a tier III sex offender under section 111 of the Sex Offender Registration and Notification Act (34 U.S.C. 20911)` |
+
 ## Stated, not applied
 
 Each of these is reproduced as the bill writes it, with the reason
@@ -44,3 +53,7 @@ complete account of the bill's effect, which it is not.
 |---|---|---|---|
 | `34 U.S.C. § 20901` | insert | in subsection (d)(1), by inserting “made on or after June 18, 1973,” after “reconsider a decision”; and | the bill quotes the text inserted but describes where it goes |
 | `34 U.S.C. § 20901` | strike | Section 2 of the Alicia Dawn Koehl Respect for National Cemeteries Act (Public Law 113–65) is amended by striking subsection (c). | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `34 U.S.C. § 20901` | insert | in subsection (d)(1), by inserting “made on or after June 18, 1973,” after “reconsider a decision”; | the bill quotes the text inserted but describes where it goes |
+| `34 U.S.C. § 20901` | add-at-end | by adding at the end the following new subsection: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `34 U.S.C. § 20901` | strike | Section 2 of the Alicia Dawn Koehl Respect for National Cemeteries Act (Public Law 113–65) is amended by striking subsection (c). | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `34 U.S.C. § 20901` | strike | Section 1 of the Act entitled “An Act to amend title 38, United States Code, to prohibit interment or memorialization in certain cemeteries of persons committing Federal or State capital crimes”, approved November 21, 1997 (Public Law 10… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
