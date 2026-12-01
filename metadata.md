@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1669
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 1669
@@ -20,9 +20,10 @@ To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, an
 
 - Rep. Carter, Earl L. "Buddy" [R-GA-1] (C001103)
 
-## Committees (1)
+## Committees (2)
 
 - House — Energy and Commerce Committee
+- Senate — Health, Education, Labor, and Pensions Committee
 
 ## Actions
 
@@ -40,3 +41,4 @@ To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, an
 - 2026-11-30 — Mr. Griffith moved to suspend the rules and pass the bill, as amended.
 - 2026-11-30 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6348)
 - 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6348)
+- 2026-12-01 — Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
