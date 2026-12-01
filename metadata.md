@@ -1,7 +1,7 @@
 ---
 measure: S. 5239
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 ---
 
 # S. 5239
@@ -16,6 +16,10 @@ American Glove Act of 2026
 
 - Sen. Moreno, Bernie [R-OH] (M001242)
 
+## Cosponsors (1)
+
+- Sen. Graham, Darline [R-SC] (G000608)
+
 ## Committees (1)
 
 - Senate — Homeland Security and Governmental Affairs Committee
@@ -24,3 +28,7 @@ American Glove Act of 2026
 
 - 2026-08-04 — Introduced in Senate
 - 2026-08-04 — Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
+- 2026-12-01 — Committee on Homeland Security and Governmental Affairs. Ordered to be reported without amendment favorably.
+- 2026-12-01 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.
+- 2026-12-01 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.
+- 2026-12-01 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.
