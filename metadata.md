@@ -1,7 +1,7 @@
 ---
 measure: H.R. 185
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 185
@@ -81,3 +81,8 @@ Epstein Files Transparency Act II
 - 2026-12-01 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)
 - 2026-12-01 — Received in the Senate, read twice.
 - 2026-12-01 — The title of the measure was amended. Agreed to without objection.
+- 2026-12-02 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)
+- 2026-12-02 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-03 — Message on Senate action sent to the House.
+- 2026-12-04 — Presented to President.
+- 2026-12-04 — Presented to President.
