@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2332
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 2332
@@ -48,10 +48,11 @@ SHARE Act of 2026
 - Rep. Gill, Brandon [R-TX-26] (G000603)
 - Rep. Carey, Mike [R-OH-15] (C001126)
 
-## Committees (2)
+## Committees (3)
 
 - House — Judiciary Committee
 - House — Education and Workforce Committee
+- Senate — Judiciary Committee
 
 ## Actions
 
@@ -72,3 +73,4 @@ SHARE Act of 2026
 - 2026-11-30 — Mr. Walberg moved to suspend the rules and pass the bill, as amended.
 - 2026-11-30 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)
 - 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)
+- 2026-12-01 — Received in the Senate and Read twice and referred to the Committee on the Judiciary.
