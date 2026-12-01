@@ -20,26 +20,27 @@ It is the policy of the United States—
 - **(1)** to support the importance of the freedom of navigation, overflight, and unfettered commerce in the South China Sea, in a manner consistent with international law to preserve United States economic interests in the region;
 - **(2)** to commit to a rules-based approach to resolving maritime disputes;
 - **(3)** to counter efforts by the People’s Republic of China (PRC) to unilaterally change the status quo and treat the South China Sea as its unilateral dominion, undermining regional stability and contravening the PRC’s prior commitments to resolve disputes peacefully and through appropriate legal venues; and
-- **(4)** to engage with allies and partners in a concerted, coordinated manner to support a strategic, consistent approach to diplomatic engagement on issues and crises that arise that affect United States interests in the South China Sea, including to ensure the safety of United States citizens in the region.
+- **(4)** to engage with allies and partners in a concerted, coordinated manner to support a strategic, consistent approach to diplomatic engagement on issues and crises that affect United States interests in the South China Sea, including to ensure the safety of United States citizens in the region.
 
 ## § 3. South China Sea diplomatic engagement strategy
 
-- **(a)** *In general* Not later than 180 days after the date of the enactment of this Act, the Secretary of State shall, in consultation with the Secretary of Defense, submit to the appropriate congressional committees a Strategy for Diplomatic Engagement on the South China Sea to ensure that the United States Government is operating in a smart, strategic direction in line with United States interests to maximize our efficient engagement on South China Sea matters.
+- **(a)** *In general* Not later than 180 days after the date of the enactment of this Act, the Secretary of State shall, in consultation with the Secretary of Defense, submit to the appropriate congressional committees a Strategy for Diplomatic Engagement on the South China Sea to ensure that the United States Government is operating strategically to maximize our efficient engagement on South China Sea matters.
 - **(b)** *Elements* The Strategy listed in subsection (a) shall—
-  - **(1)** describe the overarching goals of United States engagement with littoral states, allies, and partners on security, diplomatic, legal, and economic matters in the South China Sea;
-  - **(2)** designate an office tasked with lead responsibility for coordinating execution of each goal described in paragraph (1);
-  - **(3)** analyze the successes of the Department of State’s existing mechanisms, programs, and forums for advancing United States goals in the South China Sea through bilateral, multilateral, subnational, civil society, and private sector avenues with littoral states, allies, and partners, and identifies gaps in engagement;
-  - **(4)** detail plans to deepen bilateral engagement with each littoral state around pressures, threats and opportunities in the South China Sea identified as priorities in previous bilateral engagements;
-  - **(5)** detail plans to convene and increase the frequency of collective engagements with littoral states, including additional allies and partners as appropriate, around themes of shared importance, including—
+  - **(1)** describe the overarching goals of United States engagement with allies and partners, including with littoral states, on security, diplomatic, legal, and economic matters in the South China Sea;
+  - **(2)** designate an office at the Department of State tasked with the lead responsibility for coordinating the execution of each goal described in paragraph (1);
+  - **(3)** analyze the successes of the Department of State’s existing mechanisms, programs, and forums for advancing United States goals in the South China Sea through bilateral, multilateral, subnational, civil society, and private sector avenues with allies and partners, including littoral states, and identify gaps in engagement;
+  - **(4)** detail plans to deepen bilateral engagement with each littoral state around pressures, threats, and opportunities in the South China Sea identified as priorities in previous bilateral engagements;
+  - **(5)** detail plans to convene and increase the frequency of collective engagements with littoral states, including Taiwan and additional allies and partners as appropriate, around themes of shared importance, including—
     - **(A)** bolstering defense capabilities;
     - **(B)** reinforcing maritime law enforcement capacity and governance;
     - **(C)** responding to grey-zone tactics, including coordinated illegal, unreported, and unregulated fishing;
-    - **(D)** managing maritime territorial disputes to reducing the likelihood of security crises and conflicts;
-    - **(E)** preparing crisis management and response mechanisms to avoid potential actions that could unnecessarily provoke or exacerbate a volatile or tense situation;
-    - **(F)** building resilience to foreign malign influence and interference;
-    - **(G)** supporting economic development and resilience to economic coercion; and
-    - **(H)** addressing additional factors assessed by the Secretary to be causing a direct risk to the United States national interests in the South China Sea; and
-  - **(6)** detail plans for coordination with the interagency and foreign governments to address crisis management for scenarios short of war that would require heightened interagency and international engagement.
+    - **(D)** managing maritime territorial disputes to reduce the likelihood of security crises and conflicts;
+    - **(E)** preparing crisis management and response mechanisms to avoid unnecessary escalation;
+    - **(F)** building resilience to foreign malign influence and interference in the South China Sea;
+    - **(G)** supporting economic development and resilience to economic coercion from foreign adversaries; and
+    - **(H)** addressing additional factors assessed by the Secretary of State to be causing a direct risk to United States interests in the South China Sea;
+  - **(6)** detail plans for coordination with the interagency and foreign governments to address crisis management for scenarios below the threshold of armed conflict that would require heightened interagency and international engagement; and
+  - **(7)** describe current and potential efforts of the Department of State to engage diplomatically with the Government of the People’s Republic of China, in coordination with allies and partners, in good faith to de-escalate tensions and avoid potential miscalculations.
 - **(c)** *Classification* The strategy submitted under subsection (a) shall be submitted in unclassified form but may include a classified annex.
 
 ## § 4. Strategy execution
@@ -60,3 +61,7 @@ In this Act:
   - **(C)** Malaysia;
   - **(D)** the Philippines; and
   - **(E)** Vietnam.
+
+## § 6. Rule of construction
+
+- **(a)** *Rule of construction regarding continued united states policy toward taiwan and the government of the PRC* Nothing in this Act may be construed as a change to the One China Policy of the United States, which is guided by the Taiwan Relations Act (22 U.S.C. 3301 et seq.), the three United States-People’s Republic of China Joint Communiqués, and the Six Assurances.
