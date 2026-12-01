@@ -11,7 +11,7 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 ## § 1. Short title
 
-This Act may be cited as the “Officer Leslie Coffelt U.S. Secret Service Police Act of 2026”.
+This Act may be cited as the “Officer Leslie Coffelt U.S. Secret Service Police Act”.
 
 ## § 2. United States Secret Service Police
 
