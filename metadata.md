@@ -1,7 +1,7 @@
 ---
 measure: H.R. 185
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 185
@@ -40,9 +40,11 @@ Epstein Files Transparency Act II
 - House — Armed Services Committee
 - House — Ways and Means Committee
 
-## Recorded votes (1)
+## Recorded votes (3)
 
 - 2026-12-01 — [House 119-2-333](votes/house-119-2-0333.md) — On Motion to Suspend the Rules and Pass, as Amended — **Passed** (419–4)
+- 2026-12-17 — [House 119-2-379](votes/house-119-2-0379.md) — Passage, Objections of the President To The Contrary Notwithstanding — **Passed** (415–5)
+- 2026-12-17 — [Senate 119-2-316](votes/senate-119-2-0316.md) — On Overriding the Veto — **Veto Overridden** (98–1)
 
 ## Actions
 
@@ -81,3 +83,25 @@ Epstein Files Transparency Act II
 - 2026-12-01 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)
 - 2026-12-01 — Received in the Senate, read twice.
 - 2026-12-01 — The title of the measure was amended. Agreed to without objection.
+- 2026-12-02 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)
+- 2026-12-02 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-03 — Message on Senate action sent to the House.
+- 2026-12-04 — Presented to President.
+- 2026-12-04 — Presented to President.
+- 2026-12-16 — POSTPONED CONSIDERATION OF VETO MESSAGE - The Chair announced that further consideration of the veto message and the bill, H.R. 185, is postponed until the legislative day of December 17, 2026; and that on that legislative day, the House shall proceed to the constitutional question of reconsideration and dispose of such question without intervening motion. Agreed to without objection.
+- 2026-12-16 — The Chair announced that the objections of the President to H.R. 185 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-216).
+- 2026-12-16 — Vetoed by President.
+- 2026-12-16 — Vetoed by President.
+- 2026-12-17 — Became Public Law No: 119-164.
+- 2026-12-17 — Became Public Law No: 119-164.
+- 2026-12-17 — DEBATE - Pursuant to a previous order of the House of December 16, 2026, the unfinished business is the further consideration of the veto message of the President on H.R. 185. The House proceeded with one hour of debate on the objections of the President to the contrary notwithstanding.
+- 2026-12-17 — Message on Senate action sent to the House.
+- 2026-12-17 — Passed House over veto Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).
+- 2026-12-17 — Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.
+- 2026-12-17 — Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 316.
+- 2026-12-17 — The Chair directed the Clerk to notify the Senate of the action of the House.
+- 2026-12-17 — The Chair laid before the House the veto message from the President.
+- 2026-12-17 — The previous question was ordered without objection.
+- 2026-12-17 — Two-thirds of the Members present having voted in the affirmative the bill is passed, the objections of the President to the contrary notwithstanding. Passed by the Yeas and Nays: (2/3 required): 415 - 5 (Roll no. 379).
+- 2026-12-17 — Veto Message considered in Senate.
+- 2026-12-17 — Veto message received in Senate. Ordered held at the desk.
