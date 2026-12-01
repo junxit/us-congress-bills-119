@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3100
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 3100
@@ -23,9 +23,10 @@ CHILD Act of 2026
 - Rep. Schmidt, Derek [R-KS-2] (S001228)
 - Rep. Nehls, Troy E. [R-TX-22] (N000026)
 
-## Committees (1)
+## Committees (2)
 
 - House — Judiciary Committee
+- Senate — Judiciary Committee
 
 ## Recorded votes (1)
 
@@ -49,3 +50,4 @@ CHILD Act of 2026
 - 2026-11-30 — Mr. Fry moved to suspend the rules and pass the bill, as amended.
 - 2026-11-30 — On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)
 - 2026-11-30 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 390 - 1 (Roll no. 329). (text: CR H6361)
+- 2026-12-01 — Received in the Senate and Read twice and referred to the Committee on the Judiciary.
