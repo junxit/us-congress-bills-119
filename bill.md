@@ -58,7 +58,9 @@ Congress finds the following:
   >       - **(iv)** establishing minimum training requirements for the employees of a franchisee.
   >     - **(H)** *Direction* A franchisor exercises direct and immediate control over direction by assigning particular employees of a franchisee their individual work schedules, positions, and tasks. Such direct and immediate control does not include offering resources and tools for a franchisee to consider using to direct the work schedules, positions, and tasks of the employees of the franchisee.
   >   - **(2)** *Essential terms and conditions of employment* The term essential terms and conditions of employment means wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction.
-  >   - **(3)** *Franchise; franchisee; franchisor* The terms franchise, franchisee, and franchisor have the meanings given such terms in section 436.1 of title 16, Code of Federal Regulations, as in effect on the date of enactment of this section.
+  >   - **(3)** *Franchise; franchisee; franchisor* The terms franchise, franchisee, and franchisor—
+  >     - **(A)** have the meanings given such terms in section 436.1 of title 16, Code of Federal Regulations, as in effect on the date of enactment of this section; and
+  >     - **(B)** notwithstanding subparagraph (A), include a franchise, franchisee, and franchisor, respectively, as defined in section 101 of the Petroleum Marketing Practices Act (15 U.S.C. 2801).
   >   - **(4)** *Substantial direct and immediate control* The term substantial direct and immediate control—
   >     - **(A)** means direct and immediate control that has a regular or continuous consequential effect on an essential term and condition of employment of a franchisee’s employees; and
   >     - **(B)** does not include direct and immediate control that is only exercised on a sporadic, isolated, or de minimis basis.

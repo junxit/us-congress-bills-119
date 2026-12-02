@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5267
 congress: 119
-version: Reported in House
+version: Engrossed in House
 ---
 
 # H.R. 5267
@@ -181,6 +181,10 @@ American Franchise Act
 
 - House — Education and Workforce Committee
 
+## Recorded votes (1)
+
+- 2026-12-02 — [House 119-2-337](votes/house-119-2-0337.md) — On Passage — **Passed** (231–187)
+
 ## Actions
 
 - 2025-09-10 — Introduced in House
@@ -191,3 +195,19 @@ American Franchise Act
 - 2026-09-08 — Placed on the Union Calendar, Calendar No. 702.
 - 2026-09-08 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-802.
 - 2026-09-08 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-802.
+- 2026-11-17 — Rules Committee Resolution H. Res. 1665 Reported to House. Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.
+- 2026-12-01 — Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.
+- 2026-12-02 — Amendment in the nature of a substitute reported by the House Committee on Rules.
+- 2026-12-02 — Considered as unfinished business. (consideration: CR H6510)
+- 2026-12-02 — Considered under the provisions of rule H. Res. 1665. (consideration: CR H6506-6510)
+- 2026-12-02 — DEBATE - The House proceeded with one hour of debate on H.R. 5267.
+- 2026-12-02 — House amendment considered as adopted: On agreeing to the Rules amendment (A001) Agreed to without objection.
+- 2026-12-02 — House amendment offered/reported by: Amendment in the nature of a substitute reported by the House Committee on Rules.
+- 2026-12-02 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-02 — On agreeing to the Rules amendment (A001) Agreed to without objection.
+- 2026-12-02 — On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)
+- 2026-12-02 — POSTPONED PROCEEDINGS - At the conclusion of debate on H.R. 5267, the Chair put the question on passage of the bill and by voice vote, announced that the ayes had prevailed. Mr. Scott (VA) demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.
+- 2026-12-02 — Passed/agreed to in House: On passage Passed by the Yeas and Nays: 231 - 187 (Roll no. 337). (text: CR H6506-6507)
+- 2026-12-02 — Rule H. Res. 1679 passed House.
+- 2026-12-02 — Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.
+- 2026-12-02 — The previous question was ordered pursuant to the rule.
