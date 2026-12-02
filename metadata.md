@@ -1,7 +1,7 @@
 ---
 measure: H.Res. 1679
 congress: 119
-version: Reported in House
+version: Engrossed in House
 ---
 
 # H.Res. 1679
@@ -20,6 +20,11 @@ Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of tit
 
 - House — Rules Committee
 
+## Recorded votes (2)
+
+- 2026-12-02 — [House 119-2-335](votes/house-119-2-0335.md) — On Ordering the Previous Question — **Passed** (210–207)
+- 2026-12-02 — [House 119-2-336](votes/house-119-2-0336.md) — On Agreeing to the Resolution — **Passed** (212–206)
+
 ## Actions
 
 - 2026-12-01 — Considered as privileged matter. (consideration: CR H6388-6394; text: CR H6388-6389)
@@ -29,3 +34,8 @@ Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of tit
 - 2026-12-01 — The House Committee on Rules reported an original measure, H. Rept. 119-901, by Mrs. Houchin.
 - 2026-12-01 — The House Committee on Rules reported an original measure, H. Rept. 119-901, by Mrs. Houchin.
 - 2026-12-01 — The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.
+- 2026-12-02 — Considered as unfinished business. (consideration: CR H6505-6506)
+- 2026-12-02 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-02 — On agreeing to the resolution Agreed to by recorded vote: 212 - 206 (Roll no. 336).
+- 2026-12-02 — On ordering the previous question Agreed to by the Yeas and Nays: 210 - 207 (Roll no. 335).
+- 2026-12-02 — Passed/agreed to in House: On agreeing to the resolution Agreed to by recorded vote: 212 - 206 (Roll no. 336).
