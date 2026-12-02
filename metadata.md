@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2317
 congress: 119
-version: Referred in Senate
+version: Reported to Senate
 ---
 
 # H.R. 2317
@@ -42,3 +42,7 @@ Northern Nevada Economic Development and Conservation Act of 2026
 - 2026-09-14 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5586-5596)
 - 2026-09-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2026-09-15 — Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-12-01 — Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.
+- 2026-12-02 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
+- 2026-12-02 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
+- 2026-12-02 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.
