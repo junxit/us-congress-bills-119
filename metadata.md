@@ -1,7 +1,7 @@
 ---
 measure: H.R. 4463
 congress: 119
-version: Referred in Senate
+version: Reported to Senate
 ---
 
 # H.R. 4463
@@ -46,3 +46,7 @@ To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act o
 - 2026-06-02 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)
 - 2026-06-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3751)
 - 2026-06-03 — Received in the Senate and Read twice and referred to the Committee on Indian Affairs.
+- 2026-11-18 — Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+- 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-174.
+- 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-174.
+- 2026-12-02 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 749.
