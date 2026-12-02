@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5682
 congress: 119
-version: Referred in Senate
+version: Reported to Senate
 ---
 
 # H.R. 5682
@@ -41,3 +41,7 @@ To take certain land in the State of California into trust for the benefit of th
 - 2026-06-02 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3745)
 - 2026-06-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3745)
 - 2026-06-03 — Received in the Senate and Read twice and referred to the Committee on Indian Affairs.
+- 2026-11-18 — Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+- 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-175.
+- 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-175.
+- 2026-12-02 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 750.
