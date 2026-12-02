@@ -1,7 +1,7 @@
 ---
 measure: S. 4631
 congress: 119
-version: Engrossed Amendment House
+version: Enrolled Bill
 ---
 
 # S. 4631
@@ -36,3 +36,7 @@ Expanding Whistleblower Protections for Contractors Act of 2026
 - 2026-12-02 — Motion to reconsider laid on the table Agreed to without objection.
 - 2026-12-02 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+- 2026-12-07 — Message on House action received in Senate and at desk: House amendment to Senate bill.
+- 2026-12-15 — Message on Senate action sent to the House.
+- 2026-12-15 — Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 4631 by Unanimous Consent.
+- 2026-12-15 — Senate agreed to the House amendment to S. 4631 by Unanimous Consent. (consideration: CR S6519)
