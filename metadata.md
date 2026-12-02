@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2916
 congress: 119
-version: Reported to Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2916
@@ -46,3 +46,8 @@ To authorize, ratify, and confirm the Agreement of Settlement and Compromise to 
 - 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-173.
 - 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-173.
 - 2026-12-02 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 748.
+- 2026-12-14 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6506)
+- 2026-12-14 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-15 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
