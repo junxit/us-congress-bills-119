@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9503
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 9503
@@ -22,9 +22,10 @@ Officer Leslie Coffelt U.S. Secret Service Police Act
 - Rep. Guest, Michael [R-MS-3] (G000591)
 - Rep. Moskowitz, Jared [D-FL-23] (M001217)
 
-## Committees (1)
+## Committees (2)
 
 - House — Judiciary Committee
+- Senate — Judiciary Committee
 
 ## Actions
 
@@ -39,3 +40,4 @@ Officer Leslie Coffelt U.S. Secret Service Police Act
 - 2026-12-01 — Mr. Jordan moved to suspend the rules and pass the bill, as amended.
 - 2026-12-01 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6449)
 - 2026-12-01 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6449)
+- 2026-12-02 — Received in the Senate and Read twice and referred to the Committee on the Judiciary.
