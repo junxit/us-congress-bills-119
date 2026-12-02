@@ -1,7 +1,7 @@
 ---
 measure: S.Res. 973
 congress: 119
-version: Introduced in Senate
+version: Agreed to Senate
 ---
 
 # S.Res. 973
@@ -30,3 +30,7 @@ A resolution designating November 2026 as "National Hospice and Palliative Care 
 
 - 2026-11-20 — Referred to the Committee on the Judiciary. (text: CR S5846)
 - 2026-11-20 — Submitted in Senate
+- 2026-12-02 — Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.
+- 2026-12-02 — Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929-5930)
+- 2026-12-02 — Senate Committee on the Judiciary discharged by Unanimous Consent.
+- 2026-12-02 — Senate Committee on the Judiciary discharged by Unanimous Consent.
