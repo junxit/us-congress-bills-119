@@ -1,7 +1,7 @@
 ---
 measure: S. 1552
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 1552
@@ -16,7 +16,7 @@ Living Donor Protection Act of 2025
 
 - Sen. Cotton, Tom [R-AR] (C001095)
 
-## Cosponsors (45)
+## Cosponsors (50)
 
 - Sen. Gillibrand, Kirsten E. [D-NY] (G000555)
 - Sen. Hyde-Smith, Cindy [R-MS] (H001079)
@@ -63,6 +63,11 @@ Living Donor Protection Act of 2025
 - Sen. Van Hollen, Chris [D-MD] (V000128)
 - Sen. Banks, Jim [R-IN] (B001299)
 - Sen. Padilla, Alex [D-CA] (P000145)
+- Sen. Welch, Peter [D-VT] (W000800)
+- Sen. Ossoff, Jon [D-GA] (O000174)
+- Sen. Heinrich, Martin [D-NM] (H001046)
+- Sen. Wicker, Roger F. [R-MS] (W000437)
+- Sen. Fetterman, John [D-PA] (F000479)
 
 ## Committees (1)
 
@@ -76,3 +81,5 @@ Living Donor Protection Act of 2025
 - 2026-03-11 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-03-11 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-03-11 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 352.
+- 2026-12-02 — Passed Senate with an amendment by Voice Vote. (consideration: CR S5917; text of amendment in the nature of a substitute: CR S5917)
+- 2026-12-02 — Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.
