@@ -1,7 +1,7 @@
 ---
 legis-num: H.R. 1628
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE HOUSE OF REPRESENTATIVES
 ---
 
@@ -46,7 +46,7 @@ The Secretary may strike and sell duplicates in bronze of the gold medal struck 
 ## § 5. Status of medals
 
 - **(a)** *National medals* The medals struck pursuant to this Act are national medals for purposes of chapter 51 of title 31, United States Code.
-- **(b)** *Numismatic items* For purposes of section 5134 of title 31, United States Code, all medals struck under this Act shall be considered to be numismatic items.
+- **(b)** *Numismatic items* For purposes of sections 5134 and 5136 of title 31, United States Code, all medals struck under this Act shall be considered to be numismatic items.
 
 ## § 6. Authority to use fund amounts; proceeds of sale
 
