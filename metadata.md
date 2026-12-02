@@ -1,7 +1,7 @@
 ---
 measure: H.R. 226
 congress: 119
-version: Referred in Senate
+version: Reported to Senate
 ---
 
 # H.R. 226
@@ -33,3 +33,8 @@ Eastern Band of Cherokee Historic Lands Reacquisition Act
 - 2025-02-04 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H447-448)
 - 2025-02-04 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H447-448)
 - 2025-02-05 — Received in the Senate and Read twice and referred to the Committee on Indian Affairs.
+- 2026-09-23 — Committee on Indian Affairs. Hearings held.
+- 2026-11-18 — Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+- 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-172.
+- 2026-12-02 — Committee on Indian Affairs. Reported by Senator Murkowski without amendment. With written report No. 119-172.
+- 2026-12-02 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 747.
