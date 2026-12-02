@@ -1,7 +1,7 @@
 ---
 measure: S. 2357
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 2357
@@ -35,3 +35,5 @@ Young Fishermen’s Development Program Reauthorization Act
 - 2026-03-11 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-115.
 - 2026-03-11 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-115.
 - 2026-03-11 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 351.
+- 2026-12-02 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S5917-5919; text of amendment in the nature of a substitute: CR S5919)
+- 2026-12-02 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
