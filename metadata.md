@@ -1,7 +1,7 @@
 ---
 measure: H.R. 4449
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 4449
@@ -21,9 +21,10 @@ Advocating for Small Business Act
 - Rep. Garbarino, Andrew R. [R-NY-2] (G000597)
 - Rep. Fitzpatrick, Brian K. [R-PA-1] (F000466)
 
-## Committees (1)
+## Committees (2)
 
 - House — Financial Services Committee
+- Senate — Banking, Housing, and Urban Affairs Committee
 
 ## Actions
 
@@ -41,3 +42,4 @@ Advocating for Small Business Act
 - 2026-12-02 — Mr. Lucas moved to suspend the rules and pass the bill, as amended.
 - 2026-12-02 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6503)
 - 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6503)
+- 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
