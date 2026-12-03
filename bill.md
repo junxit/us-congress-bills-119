@@ -1,7 +1,7 @@
 ---
 legis-num: S. 3501
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE SENATE OF THE UNITED STATES
 ---
 
@@ -69,6 +69,8 @@ Congress finds that—
   - **(G)** private businesses.
 
 ## § 3. Designation of Calumet National Heritage Area
+
+## § 2. Designation of Calumet National Heritage Area
 
 - **(a)** *Designation* Section 6001(a) of the John D. Dingell, Jr. Conservation, Management, and Recreation Act (Public Law 116–9; 133 Stat. 768; 136 Stat. 6163) is amended by adding at the end the following:
   > - **(14)** *Calumet National Heritage Area*
