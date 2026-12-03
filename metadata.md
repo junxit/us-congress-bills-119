@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2001
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 2001
@@ -50,3 +50,14 @@ Action for Dental Health Act
 - 2026-07-20 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4645)
 - 2026-07-20 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4645)
 - 2026-07-21 — Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+- 2026-12-03 — 
+- 2026-12-03 — Amendment SA 7041 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Amendment SA 7041 proposed by Senator Thune for Senator Budd. (consideration: CR S6003-6004) To improve the bill.
+- 2026-12-03 — Measure laid before Senate by unanimous consent. (consideration: CR S6003)
+- 2026-12-03 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-12-03 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-12-03 — Senate amendment agreed to: Amendment SA 7041 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7041 proposed by Senator Thune for Senator Budd.
+- 2026-12-03 — Senate amendment submitted
