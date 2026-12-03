@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2317
 congress: 119
-version: Reported to Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 2317
@@ -46,3 +46,13 @@ Northern Nevada Economic Development and Conservation Act of 2026
 - 2026-12-02 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-12-02 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-12-02 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.
+- 2026-12-03 — 
+- 2026-12-03 — Amendment SA 7039 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Amendment SA 7039 proposed by Senator Rosen. (consideration: CR S5967) In the nature of a substitute.
+- 2026-12-03 — Measure laid before Senate by unanimous consent. (consideration: CR S5950-5967)
+- 2026-12-03 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Senate amendment agreed to: Amendment SA 7039 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7039 proposed by Senator Rosen.
+- 2026-12-03 — Senate amendment submitted
+- 2026-12-03 — The committee substitute withdrawn by Unanimous Consent.
