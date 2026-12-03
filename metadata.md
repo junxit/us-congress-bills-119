@@ -1,7 +1,7 @@
 ---
 measure: H.R. 900
 congress: 119
-version: Referred in Senate
+version: Reported to Senate
 ---
 
 # H.R. 900
@@ -49,3 +49,8 @@ Sinkhole Mapping Act of 2025
 - 2025-07-14 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3223)
 - 2025-07-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2025-07-15 — Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-09-16 — Committee on Energy and Natural Resources. Hearings held.
+- 2026-12-01 — Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.
+- 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
+- 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
+- 2026-12-03 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 765.
