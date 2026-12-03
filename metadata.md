@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1493
 congress: 119
-version: Engrossed Amendment Senate
+version: Enrolled Bill
 ---
 
 # H.R. 1493
@@ -62,3 +62,9 @@ Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026
 - 2026-12-03 — Senate amendment agreed to: Amendment SA 7042 agreed to in Senate by Unanimous Consent.
 - 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7042 proposed by Senator Thune for Senator Cassidy.
 - 2026-12-03 — Senate amendment submitted
+- 2026-12-09 — DEBATE - The House proceeded with forty minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 1493.
+- 2026-12-09 — Message on Senate action sent to the House.
+- 2026-12-09 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-09 — Mr. Bilirakis moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6685-6687)
+- 2026-12-09 — On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H6685-6686)
+- 2026-12-09 — Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.
