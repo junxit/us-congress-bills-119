@@ -1,7 +1,7 @@
 ---
 measure: S. 4489
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 ---
 
 # S. 4489
@@ -28,3 +28,8 @@ Dry-Redwater Regional Water Authorization Act
 
 - 2026-05-12 — Introduced in Senate
 - 2026-05-12 — Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-09-16 — Committee on Energy and Natural Resources. Hearings held.
+- 2026-12-01 — Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.
+- 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
+- 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
+- 2026-12-03 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 762.
