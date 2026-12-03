@@ -1,7 +1,7 @@
 ---
 measure: H.R. 4382
 congress: 119
-version: Referred in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 4382
@@ -355,3 +355,8 @@ America’s Olympic and Paralympic Games Commemorative Coins Act
 - 2026-12-02 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338). (text: CR H6495-6497)
 - 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338). (text: CR H6495-6497)
 - 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+- 2026-12-15 — Message on Senate action sent to the House.
+- 2026-12-15 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6516)
+- 2026-12-15 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-15 — Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.
+- 2026-12-15 — Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.
