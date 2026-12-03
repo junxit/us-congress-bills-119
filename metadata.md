@@ -1,7 +1,7 @@
 ---
 measure: S. 4767
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 ---
 
 # S. 4767
@@ -16,9 +16,12 @@ Renewing the African American Civil Rights Network Act
 
 - Sen. Scott, Tim [R-SC] (S001184)
 
-## Cosponsors (1)
+## Cosponsors (4)
 
 - Sen. Blunt Rochester, Lisa [D-DE] (B001303)
+- Sen. Cantwell, Maria [D-WA] (C000127)
+- Sen. Coons, Christopher A. [D-DE] (C001088)
+- Sen. Warnock, Raphael G. [D-GA] (W000790)
 
 ## Committees (1)
 
@@ -28,3 +31,8 @@ Renewing the African American Civil Rights Network Act
 
 - 2026-06-11 — Introduced in Senate
 - 2026-06-11 — Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-07-21 — Committee on Energy and Natural Resources Subcommittee on National Parks. Hearings held.
+- 2026-12-01 — Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.
+- 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
+- 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
+- 2026-12-03 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 764.
