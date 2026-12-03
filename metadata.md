@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1628
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 1628
@@ -309,10 +309,11 @@ version: Engrossed in House
 - Rep. LaHood, Darin [R-IL-16] (L000585)
 - Rep. Hageman, Harriet M. [R-WY-At Large] (H001096)
 
-## Committees (2)
+## Committees (3)
 
 - House — Committee on House Administration
 - House — Financial Services Committee
+- Senate — Banking, Housing, and Urban Affairs Committee
 
 ## Actions
 
@@ -326,3 +327,4 @@ version: Engrossed in House
 - 2026-12-02 — Mr. Lucas moved to suspend the rules and pass the bill, as amended.
 - 2026-12-02 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6500-6501)
 - 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6500-6501)
+- 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
