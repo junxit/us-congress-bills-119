@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6652
 congress: 119
-version: Introduced in House
+version: Reported in House
 derived: true
 ---
 
@@ -14,13 +14,24 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-2 amendatory instructions. 0 executed, 2 stated and not applied.
+4 amendatory instructions. 1 executed, 3 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
 document alone. Where a bill says *strike subsection (k)*, the words it
 removes are in the US Code and not in the bill, and no attempt is made
 to guess them.
+
+## Executed
+
+### 48 U.S.C. § 1988
+
+> Section 111(h)(1) of title 38, United States Code, is amended by striking “the Secretary may make payments” and inserting “beginning not later than one year after the date of the enactment of the U.S. Vets of the FAS Act, the Secretary shall make payments”.
+
+| | |
+|---|---|
+| Removed | `the Secretary may make payments` |
+| Inserted | `beginning not later than one year after the date of the enactment of the U.S. Vets of the FAS Act, the Secretary shall make payments` |
 
 ## Stated, not applied
 
@@ -31,5 +42,6 @@ complete account of the bill's effect, which it is not.
 
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
-| `48 U.S.C. § 1988` | replace | by striking “Notwithstanding any other provision of law, the Secretary may make payments” and inserting | the bill quotes the text struck but describes what replaces it |
-| `48 U.S.C. § 1988` | add-at-end | by adding at the end the following new subparagraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| — | add-at-end | Subchapter I of chapter 74 of title 38, United States Code, is amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
+| — | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 7414 the following new item: | the bill names no machine-readable US Code section |
+| — | replace | Section 5503(d)(7) of title 38, United States Code, is amended by striking “January 31, 2033” and inserting “November 30, 2033”. | the bill names no machine-readable US Code section |

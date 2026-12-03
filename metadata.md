@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6652
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 6652
@@ -32,3 +32,12 @@ U.S. Vets of the FAS Act
 - 2025-12-11 — Introduced in House
 - 2025-12-11 — Introduced in House
 - 2025-12-11 — Referred to the House Committee on Veterans' Affairs.
+- 2026-01-13 — Referred to the Subcommittee on Health.
+- 2026-01-13 — Subcommittee Hearings Held
+- 2026-04-16 — Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.
+- 2026-04-16 — Subcommittee Consideration and Mark-up Session Held
+- 2026-05-14 — Committee Consideration and Mark-up Session Held
+- 2026-05-14 — Ordered to be Reported by Voice Vote.
+- 2026-12-03 — Placed on the Union Calendar, Calendar No. 791.
+- 2026-12-03 — Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-902.
+- 2026-12-03 — Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-902.
