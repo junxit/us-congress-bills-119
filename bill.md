@@ -1,0 +1,236 @@
+---
+legis-num: S. 5861
+congress: 119th CONGRESS
+session: 2d Session
+chamber: IN THE SENATE OF THE UNITED STATES
+---
+
+# S. 5861
+
+> To establish a fund within the Department of the Treasury for the establishment or expansion of financing and investment programs designed to support the development, commercialization, scaling, and domestic production of eligible advanced technologies and strategically important industries, and for other purposes.
+
+## § 1. Short title
+
+This Act may be cited as the “Innovation Hubs for America Act”.
+
+## § 2. Advanced Industries Financing Fund and Program Office
+
+- **(a)** *Establishment of Fund*
+  - **(1)** *In general* There is established within the Department of the Treasury a fund to be known as the “Advanced Industries Financing Fund” (in this section referred to as the “Fund”) to provide amounts for the establishment or expansion of financing and investment programs designed to support the development, commercialization, scaling, and domestic production of eligible advanced technologies and strategically important industries.
+  - **(2)** *Mission* The Fund is established under paragraph (1) to strategically support critical and emerging industries that have been unable to receive sufficient private capital funding and to ensure all areas of the United States have access to capital for investments in advanced industries.
+  - **(3)** *Structure* The Secretary shall structure the Fund as a revolving fund so that repayments, recoveries, investment proceeds, fees, interest, dividends, and other receipts may be retained and used for additional eligible financing and investment.
+- **(b)** *Advanced Industries Financing Program Office*
+  - **(1)** *In general* There is established within the Department of the Treasury an Advanced Industries Financing Program Office (in this section referred to as the “Office”) to carry out this section.
+  - **(2)** *Duties* The Office shall be responsible for developing program guidance, reviewing and approving State financing and investment programs, monitoring compliance, and overseeing the administration of the Fund.
+  - **(3)** *Director*
+    - **(A)** *Appointment* The Secretary shall appoint a Director of the Office (in this subsection referred to as the “Director”), who shall report directly to the Under Secretary of the Treasury for Domestic Finance.
+    - **(B)** *Responsibilities* The Director shall be responsible for the day-to-day administration of the Office and for ensuring compliance with the deadlines established under this subsection.
+  - **(4)** *Personnel and direct-hire authority*
+    - **(A)** *In general* The Secretary may appoint, without regard to the provisions of subchapter I of chapter 33 of title 5, United States Code, governing appointments in the competitive service, such personnel of the Office as the Secretary determines necessary to carry out this section, including individuals with expertise in commercial finance, venture capital, project finance, engineering, advanced technologies, manufacturing, and economic development.
+    - **(B)** *Pay-setting authority* Notwithstanding section 3104 of title 5, United States Code, or any other provision of law relating to the classification or compensation of Federal employees, the Secretary may establish and fix the rates of basic pay for personnel appointed under this paragraph at rates determined by the Secretary to be necessary to recruit and retain individuals with specialized expertise, except that such rates shall not exceed the maximum total annual compensation payable to the Vice President under section 104 of title 3, United States Code.
+  - **(5)** *Program guidance*
+    - **(A)** *In general* Not later than 180 days after the date of the enactment of this Act, the Director shall publish guidance establishing the application procedures, eligibility and selection criteria, underwriting and risk-management standards, and any other requirements applicable to programs funded under this section.
+    - **(B)** *Use of comparable guidance, procedures, and best practices* In developing guidance under subparagraph (A), the Director shall, to the extent reasonably practicable, draw upon existing guidance, procedures, and best practices established under comparable Federal financing and investment programs managed by the Secretary of the Treasury, except that the Director shall adapt such guidance, procedures, and criteria, as applicable, to account for the unique financing needs, technological characteristics, commercialization challenges, and national security needs related to the eligible advanced technologies and strategically important industries set forth under this section, including the extent to which proposed programs address demonstrated gaps in access to private capital.
+    - **(C)** *Furtherance of purposes and requirements* In establishing guidance under subparagraph (A), the Director shall ensure that the requirements, procedures, selection criteria, and other guidance established under this subsection further the purposes of and requirements set forth in this section, including by promoting the eligible activities described in subsection (f), facilitating investment in eligible advanced technologies and strategically important industries, expanding access to private capital in economically distressed regions, and supporting workforce development, the creation of high-quality, well-paying jobs, and long-term regional economic growth.
+  - **(6)** *Application decisions*
+    - **(A)** *Deadline*
+      - **(i)** *In general* Not later than 90 days after receiving a complete application from a State for approval of a financing or investment program under subsection (e), the Director shall approve or deny the application and provide the State written notice of the decision.
+      - **(ii)** *Beginning of period* The 90-day period under clause (i) shall begin on the date on which the Director receives all information determined for completeness under subparagraph (B) and required under published application guidance.
+    - **(B)** *Completeness determination* Not later than 60 days after receiving an application from a State for approval of a financing or investment program under subsection (e), the Director shall notify the State whether the application is complete or identify the additional information required for completeness.
+    - **(C)** *Denial* A notice denying an application under this paragraph shall state the reasons for the denial and describe the process for resubmission.
+    - **(D)** *No deemed approval* An application shall not be considered approved under this paragraph solely because the Director fails to issue a decision within the period specified in subparagraph (A).
+- **(c)** *Administration*
+  - **(1)** *In general* The Secretary shall administer the Fund and shall establish requirements governing the allocation and use of amounts within the Fund.
+  - **(2)** *Administrative expenses*
+    - **(A)** *In general* Of the amounts appropriated to carry out this section, the Secretary may use not more than 5 percent for the administration of the Fund and the Office, including personnel, staffing, technical and financial review, oversight, information technology, and costs incurred under interagency agreements under subsection (d).
+    - **(B)** *Availability of amounts* Amounts available under subparagraph (A) shall remain available until expended.
+- **(d)** *Interagency technical assistance*
+  - **(1)** *Agreements required* Not later than 90 days after the date of the enactment of this Act, the Secretary shall enter into written interagency agreements with—
+    - **(A)** the Secretary of Energy;
+    - **(B)** the Secretary of Commerce;
+    - **(C)** the Secretary of Defense, acting through the Director of the Office of Strategic Capital;
+    - **(D)** the Director of the National Science Foundation;
+    - **(E)** the Secretary of Health and Human Services; and
+    - **(F)** the Administrator of the National Aeronautics and Space Administration.
+  - **(2)** *Scope* Each agreement under paragraph (1) shall establish procedures by which the relevant agency, upon a request by the Secretary, provides technical assistance for the review of applications and programs under this section, including expertise relating to technological feasibility, commercialization, manufacturing scale-up, project development, or other relevant technical or financial risks within the expertise of that agency.
+  - **(3)** *Strategic industry roadmaps*
+    - **(A)** *In general* The Secretary, in coordination with the heads of Federal agencies specified in paragraph (1), shall develop and periodically update strategic investment roadmaps for each of the eligible advanced technologies and strategically important industries.
+    - **(B)** *Contents* Each roadmap required under subparagraph (A) shall identify—
+      - **(i)** existing and emerging gaps in domestic production capacity, supply chains, and access to financing;
+      - **(ii)** opportunities for private and public investment across the relevant industry supply chain, including in research and development, commercialization, production facilities, equipment, machinery, tooling, and other critical inputs;
+      - **(iii)** interdependencies among technologies, industries, and supply chains that may affect the commercial viability or successful deployment of proposed investments; and
+      - **(iv)** opportunities to support regional economic development, workforce development, and the expansion of domestic manufacturing capacity, particularly in economically distressed regions.
+    - **(C)** *Use of roadmaps by States* The Secretary and the heads of Federal agencies specified in paragraph (1) shall make the roadmaps required under subparagraph (A) available to States applying or receiving amounts from the Fund to inform the development and implementation of financing and investment programs under this section.
+    - **(D)** *Deadline and annual updates*
+      - **(i)** *Initial roadmaps* Not later than one year after the date of the enactment of this Act, the Secretary, in coordination with the heads of Federal agencies specified in paragraph (1), shall complete and publicly release the initial roadmaps required under subparagraph (A).
+      - **(ii)** *Annual update* Not less frequently than annually following the public release of the initial roadmaps under clause (i), the Secretary, in coordination with the heads of Federal agencies specified in paragraph (1), shall complete and publicly release updated roadmaps required under subparagraph (A).
+  - **(4)** *Interstate coordination*
+    - **(A)** *In general* The Secretary shall facilitate coordination and information sharing among States receiving amounts from the Fund to identify common investment priorities, promote collaboration across regional innovation ecosystems, and address financing gaps and supply chain challenges that extend across State boundaries.
+    - **(B)** *Regular consultations* In carrying out subparagraph (A), the Secretary shall convene regular consultations among State officials and entities administering financing and investment programs under this section to exchange best practices, identify opportunities for coordinated investments, and facilitate partnerships among States with shared technological or industrial interests.
+    - **(C)** *Multi-state initiatives* The Secretary shall encourage and facilitate, as appropriate, the development of joint or complementary financing and investment programs among two or more States, including programs supporting shared supply chains, research and commercialization partnerships, and regional advanced manufacturing ecosystems, particularly in economically distressed regions.
+  - **(5)** *Treasury decision authority*
+    - **(A)** *In general* Subject to the provisions of this section, the Secretary shall retain sole authority to approve or deny applications, determine allocations in accordance with subsection (j), and make all other financing and investment program decisions under this section.
+    - **(B)** *No veto authority* No head of a Federal agency specified in paragraph (1) shall have concurrence, approval, or veto authority with respect to decisions under subparagraph (A).
+  - **(6)** *No mandatory referral or delay*
+    - **(A)** *In general* The Secretary may request technical assistance under this subsection as the Secretary reasonably determines appropriate.
+    - **(B)** *No impact on deadlines* Neither the absence of a request nor the failure of another agency to provide assistance under this subsection shall suspend or extend any deadline established under subsection (b).
+- **(e)** *Financing and investment programs*
+  - **(1)** *In general* The Secretary may provide amounts from the Fund to States for the establishment or expansion of financing and investment programs approved by the Secretary.
+  - **(2)** *Designation of entities to administer programs*
+    - **(A)** *Eligible entities* A State receiving amounts from the Fund may designate State agencies, investment entities sponsored by the State, regional economic-development entities, qualified investment funds, financial institutions, or other qualified intermediaries to administer financing and investment programs funded with those amounts.
+    - **(B)** *Selection and transparency* A State shall—
+      - **(i)** use a competitive or open and publicly disclosed selection procedure for the designation of nongovernmental entities under subparagraph (A), unless the Secretary approves a written justification for an alternative; and
+      - **(ii)** with respect to nongovernmental entities designated under subparagraph (A)—
+        - **(I)** disclose material management fees, carried interests, and other compensation arrangements; and
+        - **(II)** require standardized financial and performance reporting.
+    - **(C)** *Structuring flexibility* Consistent with applicable State law and requirements promulgated by the Secretary pursuant to this section, a State may use independent nonprofit organizations or public bodies corporate, combine amounts provided under this section with non-Federal and non-State capital, and establish or rely on contingent financing commitments, including guarantees and subordinated commitments.
+    - **(D)** *State accountability* Designation of a nongovernmental entity under subparagraph (A) shall not relieve a State of its responsibility to comply with the requirements promulgated by the Secretary pursuant to this section, including with respect to compliance, oversight, audit access, and recovery of misspent funds.
+  - **(3)** *University research partnerships*
+    - **(A)** *In general* As a condition of receiving amounts from the Fund, each State shall ensure that not less than 5 percent of the total amounts allocated to the State from the Fund are used to support research and development or related commercialization partnerships between entities receiving financing under a program established or expanded under paragraph (1) and one or more institutions of higher education located in the State.
+    - **(B)** *Eligible activities*
+      - **(i)** *In general* Partnerships supported under subparagraph (A) shall support activities that are eligible for financing under subsection (f) or that are substantially similar to, or further the purposes of, the activities described in that subsection.
+      - **(ii)** *Eligible financing* Amounts used to satisfy the requirements under clause (i) shall be provided through the financing authorities under paragraph (5) and shall be subject to repayment, recovery, and recycling requirements established under subsection (h).
+    - **(C)** *Regional economic development* In implementing this paragraph, each State shall prioritize partnerships that further the purposes described in subsection (f) and promote the commercialization of emerging technologies, related workforce development, and the growth of advanced industries within the State.
+    - **(D)** *Supplement not supplant* Each State shall ensure that any amounts disbursed from the Fund under subparagraph (A) support new or expanded research and development or related commercialization partnerships and do not merely replace or supplant expenditures or financial commitments that would otherwise have been made by an entity receiving financing under a program established or expanded under paragraph (1) or an institution of higher education in the absence of the disbursement of such amounts.
+    - **(E)** *Flexibility in disbursement of amounts* Nothing in this paragraph shall be construed to require a recipient of amounts from a State pursuant to this section to dedicate a specified percentage of its financing to a research and development or related commercialization partnership.
+    - **(F)** *Waiver*
+      - **(i)** *In general* Upon written request from a State, the Secretary may waive, in whole or in part, the requirement under this paragraph if the Secretary reasonably determines that—
+        - **(I)** the waiver is necessary to account for the economic conditions, industrial base, research capacity, or other reasonable circumstances of the State; or
+        - **(II)** the State is unable to satisfy the requirement despite reasonable efforts.
+      - **(ii)** *Annual disclosure* Not less frequently than annually, the Secretary shall disclose to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives any waivers made under clause (i).
+    - **(G)** *Definitions* In this paragraph, the term institution of higher education has the meaning given that term in section 101(a) of the Higher Education Act of 1965 (20 U.S.C. 1001(a)).
+  - **(4)** *Financing gap*
+    - **(A)** *In general* Programs established or expanded under paragraph (1) shall demonstrate a material financing gap affecting eligible advanced technologies and strategically important industries, which may include gaps relating to project development, technology performance risk, commercialization, manufacturing scale-up, or investment capital, that necessitates the provision of amounts from the Fund.
+    - **(B)** *Evaluation criteria*
+      - **(i)** *In general* Not later than 180 days after the date of the enactment of this Act, the Secretary shall publish on a publicly available website criteria indicating how a material financing gap shall be evaluated for purposes of subparagraph (A), including whether such a material financing gap can be demonstrated on a sector, technology, commercialization-stage, or ecosystem basis.
+      - **(ii)** *Update* Not less frequently than annually, the Secretary shall update the criteria required under clause (i).
+  - **(5)** *Financing authorities*
+    - **(A)** *In general* Programs established or expanded under paragraph (1) may use financing, investment, credit enhancement, risk-transfer, or contingent-commitment instruments that the Secretary determines appropriate through mechanisms modeled on those authorized under the State Small Business Credit Initiative, including the following:
+      - **(i)** Loan participation programs.
+      - **(ii)** Loan guarantee programs.
+      - **(iii)** Collateral support programs.
+      - **(iv)** Capital access programs.
+      - **(v)** Equity and venture-capital programs.
+      - **(vi)** Project-development financing for site evaluation, permitting, interconnection, engineering, offtake arrangements, and other pre-financial-close activities.
+      - **(vii)** Technology-performance insurance, guarantees, or other risk-transfer arrangements, including instruments linked to independently verifiable performance criteria.
+      - **(viii)** Subordinated, junior, or first-loss catalytic financing tranches.
+      - **(ix)** Financing for shared facilities, test beds, and other capability infrastructure.
+      - **(x)** Revenue-sharing, royalty-based, or milestone-contingent financing.
+      - **(xi)** Other financing structures the Secretary determines further the purposes of this section.
+    - **(B)** *Technology- and instrument-specific guidance* The Secretary shall issue and periodically update guidance concerning eligible instruments, underwriting, loss reserves, performance standards, and appropriate risk allocation for different technology and project categories, without limiting approved programs to the instruments expressly listed in subparagraph (A).
+    - **(C)** *State program decisions* A State or an entity designated under paragraph (2), and not the Secretary, shall select recipients of particular company- or project-level financing under approved State programs, subject to Federal eligibility and compliance requirements.
+  - **(6)** *Private capital leverage and catalytic investment requirement*
+    - **(A)** *Reasonable expectation* Subject to subparagraph (B), each program established or expanded under paragraph (1) shall demonstrate, as a condition of receiving amounts from the Fund, a reasonable expectation that—
+      - **(i)** $1 of Federal investment by the program would reasonably expect to result in not less than $2 of new private financing; and
+      - **(ii)** when considered with all other financing programs of the State, such programs together have the ability to use amounts of new Federal contributions to, or for the account of, all such programs in the State to cause and result in amounts of new financing for advanced technologies and strategically important industries at least 10 times the new Federal contribution amount.
+    - **(B)** *Instrument-specific targets*
+      - **(i)** *In general* The Secretary may establish different prospective leverage targets, including targets below the ratios specified in subparagraph (A), for project-development capital, technology-performance risk transfer, junior catalytic tranches, and other instruments for which a uniform ratio would impair the purposes of this section, as determined by the Secretary in its reasonable discretion.
+      - **(ii)** *Support for variation* Any variation established under clause (i) shall be supported by a written finding and published criteria established by the Secretary.
+    - **(C)** *Measurement* Prospective leverage targets for an investment under this section shall be assessed on a program-level basis and each State shall report to the Secretary annually the actual dollar amounts of Federal financing deployed and new private financing mobilized, by financial instrument.
+    - **(D)** *New private financing defined*
+      - **(i)** *In general* In this paragraph, the term new private financing, with respect to a program approved under this section, means any new financing from nongovernmental sources attributable to the approved program, as determined under applicable guidance issued by the Secretary pursuant to this section.
+      - **(ii)** *Determination by the Secretary* The Secretary shall determine whether and to what extent philanthropic financing, private guaranteed-loan principal, and other amounts committed but not disbursed may be counted as new private financing for purposes of this paragraph, and shall prohibit double counting of amounts.
+  - **(7)** *Requirements* The Secretary shall establish requirements governing the structure, risk, management, private-capital participation, conflicts of interest, oversight, and operation of programs established or expanded under paragraph (1) consistent with the purposes of this section.
+  - **(8)** *Preapplication support* The Office shall make available reasonable preapplication guidance and technical assistance to States, including States proposing regional or multi-state arrangements.
+- **(f)** *Eligible activities* Financing provided through programs supported by the Fund may support companies, investment funds, commercialization efforts led by or partnered with institutions of higher education, and other similar projects in the United States that are engaged in the development, commercialization, workforce development (including reskilling, upskilling, or training partnerships between institutions of higher education and private industry), scaling, manufacturing, or deployment of eligible advanced technologies and strategically important industries, including eligible pre-financial-close activities, projects with milestone-based revenue or repayment arrangements, or investments supporting shared research, testing, or other innovation-related infrastructure, including pilot-scale manufacturing facilities, test beds, prototyping facilities, shared laboratories, photonics infrastructure, advanced manufacturing facilities, artificial intelligence computing infrastructure, cybersecurity ranges, or quantum research environments.
+- **(g)** *No direct investment*
+  - **(1)** *In general* In carrying out this section, the Secretary may not select or make direct investments in individual companies or projects.
+  - **(2)** *Rule of construction* Nothing in this subsection prohibits the Secretary from approving State program criteria or monitoring the use of funds, or prohibits an approved State program or entity designated under subsection (e)(2) from providing company- or project-level financing.
+- **(h)** *Revolving fund mechanics*
+  - **(1)** *In general* Subject to the provisions of this subsection, the Secretary shall establish requirements governing the retention, recycling, redeployment, and return of amounts provided from the Fund and any proceeds of programs administered with those amounts.
+  - **(2)** *Equal sharing of recovered amounts*
+    - **(A)** *In general* A State or entity designated under subsection (e)(2) administering an approved program shall allocate 50 percent of net program proceeds to the United States and 50 percent to the applicable State.
+    - **(B)** *Use of share* Of the net program proceeds specified under subparagraph (A)—
+      - **(i)** the Federal share shall be remitted to the Secretary for deposit in the Fund; and
+      - **(ii)** the State share may be retained and redeployed for eligible purposes under the approved program during the program term.
+  - **(3)** *Remittance of Federal share*
+    - **(A)** *In general* The Secretary shall prescribe a uniform schedule, not less frequently than annually, for remitting the Federal share of proceeds under paragraph (1), and may require more frequent remittance based on program size or risk.
+    - **(B)** *Crediting of amounts* Amounts remitted under subparagraph (A) shall be credited to the Fund and made available for further eligible uses to the extent authorized by applicable law.
+  - **(4)** *State recycling term*
+    - **(A)** *In general* A State and any entity designated under subsection (e)(2) may retain and redeploy the State share of net program proceeds for a period of 25 years beginning on the date of the initial award to the State under this section, except that all such net program proceeds remain subject to the requirements under this section and any regulations prescribed in connection therewith.
+    - **(B)** *Availability of amounts* Amounts retained and deployed under subparagraph (A) shall remain subject to applicable program requirements and oversight.
+  - **(5)** *Records and segregation*
+    - **(A)** *In general* Each State shall maintain accounting, audit, and tracing procedures sufficient to distinguish the Federal and State shares of proceeds under paragraph (1), document allowable costs, identify proceeds attributable to Federal amounts, and prevent diversion of amounts to unrelated uses.
+    - **(B)** *Audit* The Secretary may audit compliance by a State with subparagraph (A) and require corrective action.
+  - **(6)** *Noncompliance* The Secretary in its sole discretion may suspend disbursements, require corrective action, or recover misspent, uncommitted, or improperly used amounts and associated proceeds of a program under this section, following notice and an opportunity to respond, consistent with applicable law.
+  - **(7)** *Wind-down*
+    - **(A)** *In general* At the expiration of the applicable period or earlier termination for cause, the State shall return to the Fund any uncommitted Federal award amounts under this section and remaining program proceeds attributable to such Federal award amounts, including any undistributed State share, as determined under rules established by the Secretary.
+    - **(B)** *Exception* Amounts attributable exclusively to State or private capital shall not be subject to return under this paragraph.
+  - **(8)** *Disbursement milestones* The Secretary shall establish reasonable initial obligation and drawdown deadlines and may provide extensions for a State that demonstrates a qualifying financing pipeline or a project requiring extended development and underwriting.
+  - **(9)** *Net program proceeds*
+    - **(A)** *In general* In this subsection, the term net program proceeds means repayments of principal, recoveries, interest, fees, dividends, distributions, investment proceeds, proceeds from the sale or redemption of equity investments, and other cash receipts attributable to amounts provided pursuant to this section, less reasonable and documented third-party collection, disposition, and servicing costs expressly permitted by the Secretary.
+    - **(B)** *Uniform accounting rules* The Secretary shall establish uniform accounting rules for purposes of this paragraph to prevent double counting and to address mixed Federal, State, and private investments.
+- **(i)** *Limitation on using amounts for stock buybacks or the payment of dividends*
+  - **(1)** *In general* A person receiving amounts from the Fund may not use those amounts—
+    - **(A)** to purchase an equity security that is listed on a national securities exchange of such person or any parent company of such person; or
+    - **(B)** to pay dividends or make other capital distributions with respect to the common stock (or equivalent interest) of the person.
+  - **(2)** *Rule of construction* Nothing in this subsection prohibits an approved State program from receiving dividends, distributions, or investment proceeds as returns on an otherwise permissible financing instrument and recycling those amounts under subsection (h).
+- **(j)** *Allocation of funds and expanding geographic access*
+  - **(1)** *Allocation of funds* The Secretary shall allocate amounts available for awards to States under this section through—
+    - **(A)** a baseline allocation component, using a formula based on the population of each State that shall be determined and published by the Secretary to provide eligible States a minimum opportunity to establish or expand financing capacity; and
+    - **(B)** a competitive allocation component, based on demonstrated financing gaps, eligible financing pipeline, program design, execution capacity, existing industry clusters, research assets, workforce capacity, commercialization pipelines, innovation-related infrastructure, expected private-capital mobilization and domestic economic impact, and other similar factors as the Secretary may reasonably determine further the purpose of this section.
+  - **(2)** *Percentage of allocation* Of amounts available for award to a State under this section, 30 percent shall be reserved for the baseline component under paragraph (1)(A) and 70 percent for the competitive component under paragraph (1)(B), subject to adjustments necessary to avoid awarding amounts for which there are no qualifying applications.
+  - **(3)** *Priority investments in economically distressed regions and high-wage job creation*
+    - **(A)** *In general* In distributing amounts from the Fund, the Secretary and any State in receipt of those amounts shall provide priority consideration to the following projects or activities:
+      - **(i)** Projects or activities in areas of the United States that are that are located in an economically distressed region.
+      - **(ii)** Projects or activities that directly benefit such a region.
+      - **(iii)** Projects or activities under which more than 70 percent of the jobs created by the project or activity are expected to pay more than 110 percent of the mean pay for the county in which the project or activity is located.
+    - **(B)** *Prioritization of people and communities*
+      - **(i)** *In general* Each State receiving amounts from the Fund shall ensure that not less than 30 percent of the aggregate amounts disbursed from the Fund and deployed by such State through financing and investment programs supported by the Fund in a given year are invested in projects or activities described in subparagraph (A).
+      - **(ii)** *Annual adjustment of minimum investment requirement*
+        - **(I)** *In general* Subject to subclause (II), the Secretary may, not more frequently than once annually, increase the minimum percentage requirement established under clause (i) if the Secretary first publishes in the Federal Register—
+          - **(aa)** a notice of that increase; and
+          - **(bb)** a written explanation of the rationale for the increase and how the increase would further the purposes of this section.
+        - **(II)** *Limitation* The Secretary may not reduce the minimum percentage requirement established under clause (i) below 30 percent.
+    - **(C)** *Economically distressed region defined* In this paragraph, the term economically distressed region means a region—
+      - **(i)** described in—
+        - **(I)** section 301 of the Public Works and Economic Development Act of 1965 (42 U.S.C. 3161);
+        - **(II)** section 29(j)(1) of the Stevenson-Wydler Technology Innovation Act of 1980 (15 U.S.C. 3722b(j)(1)); or
+        - **(III)** section 6702(a)(1) of title 49, United States Code; or
+      - **(ii)** that meets the definition of “persistent poverty county” in section 736 of division A of the Consolidated Appropriations Act, 2023 (Public Law 117–328; 136 Stat. 4503).
+- **(k)** *Ethics and conflicts of interest*
+  - **(1)** *In general* Notwithstanding any other provision of this section or any other provision of law, a covered entity is not eligible for assistance authorized under this section.
+  - **(2)** *Definitions* In this subsection:
+    - **(A)** *Covered entity* The term covered entity means an entity in which a covered individual directly or indirectly holds a significant interest. For purposes of determining whether an entity is a covered entity, if securities of the entity are owned, controlled, or held by 2 or more individuals who are related as described in subparagraph (B), such securities shall be aggregated.
+    - **(B)** *Covered individual* The term covered individual means—
+      - **(i)** the President, the Vice President, or a member of the Defense Production Act Committee;
+      - **(ii)** the spouse, child, son-in-law, or daughter-in-law of an individual described in clause (i); and
+      - **(iii)** any officer or employee of the executive branch, including any special Government employee as defined in section 202 of title 18, United States Code, who participates in the consideration, negotiation, approval, or administration of any assistance authorized under this section.
+    - **(C)** *De minimis interest* The term de minimis interest means an equity interest in an entity that—
+      - **(i)** does not exceed $15,000;
+      - **(ii)** is purchased and owned as part of an Excepted Investment Fund (as defined in section 988 of title 10, United States Code) or a mutual fund; or
+      - **(iii)** is purchased and owned as part of a widely diversified employee benefit plan or a pension established and maintained by a Federal, State, or local government.
+    - **(D)** *Equity interest* The term equity interest means—
+      - **(i)** a share in an entity, without regard to whether the share is transferable or classified as stock or anything similar;
+      - **(ii)** a capital or profit interest in a limited liability company or partnership;
+      - **(iii)** a capital or profit interest in a venture capital fund, private equity fund, fund of funds, or other pooled investment fund; and
+      - **(iv)** a warrant or right (other than a right to convert) to purchase, sell, or subscribe to a share or interest described in clause (i), (ii), or (iii), respectively.
+    - **(E)** *Excepted Investment Fund* The term Excepted Investment Fund means a widely-held investment fund described in section 13104(f)(8) of title 5, United States Code.
+    - **(F)** *Significant interest* The term significant interest, with respect to an entity, means owning, controlling, or holding any equity interest, other than a de minimis interest, in the entity.
+- **(l)** *Reporting* Not later than one year after the first award of amounts from the Fund pursuant to this section, and not less frequently than annually thereafter, the Secretary shall submit to the Chairs and Ranking Members of the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives a report describing—
+  - **(1)** applications received, approved, denied, and pending under this section, and median time from receipt of a complete application to decision;
+  - **(2)** awards and amounts deployed by State, geographic region, eligible technology area, and financing instrument under this section;
+  - **(3)** expected and actual private financing leveraged, calculated under subsection (e)(6);
+  - **(4)** repayments, recoveries, recycled proceeds, outstanding commitments, losses, and amounts returned to the Fund;
+  - **(5)** private and public domestic capital expenditures, domestic production activity, and jobs created or retained pursuant to this section, to the extent reasonably measurable; and
+  - **(6)** compliance findings and corrective actions, subject to protection of confidential business information.
+- **(m)** *Definitions* In this section:
+  - **(1)** *Eligible advanced technologies and strategically important industries*
+    - **(A)** *In general* The term eligible advanced technologies and strategically important industries shall include the following:
+      - **(i)** The key technology focus areas identified under subsections (a)(2) and (c) of section 10387 of the Research and Development, Competition, and Innovation Act (42 U.S.C. 19107).
+      - **(ii)** Related activities integral to the development, commercialization, scaling, domestic production, or deployment of any such technology or the technologies or strategically important industries specified in subparagraph (B).
+    - **(B)** *Included technologies and industries* The technologies or strategically important industries specified in this subparagraph are the following:
+      - **(i)** Artificial intelligence and related technologies.
+      - **(ii)** High-performance computing and semiconductors.
+      - **(iii)** Quantum information science.
+      - **(iv)** Robotics, automation, and advanced manufacturing.
+      - **(v)** Advanced communications.
+      - **(vi)** Biotechnology and biomanufacturing.
+      - **(vii)** Cybersecurity and related technologies.
+      - **(viii)** Advanced energy and industrial-efficiency technologies.
+      - **(ix)** Critical and advanced materials.
+      - **(x)** Heavy manufacturing, metalworking, and industrial components.
+      - **(xi)** Such other strategically important emerging technologies as reasonably determined by the Secretary.
+    - **(C)** *Prospective updates* An amendment to section 10387 of the Research and Development, Competition, and Innovation Act (42 U.S.C. 19107) that modifies the key technology focus areas identified under subsection (a)(2) or (c) of that section shall apply to applications approved after the effective date of the amendment, but shall not, solely by reason of the amendment, invalidate an approved State program or financing commitment made while the relevant area was eligible.
+  - **(2)** *Secretary* The term Secretary means the Secretary of the Treasury.
+- **(n)** *Authorization of appropriations* There is authorized to be appropriated to the Fund $10,000,000,000, to remain available until expended.
