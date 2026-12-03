@@ -1,0 +1,28 @@
+---
+legis-num: H.R. 11205
+congress: 119th CONGRESS
+session: 2d Session
+chamber: IN THE HOUSE OF REPRESENTATIVES
+---
+
+# H.R. 11205
+
+> To direct the Secretary of Defense to provide a briefing to Congress on mechanisms to reduce costs to small defense contractors that employ workers with pending security clearance adjudications.
+
+## § 1. Short Title
+
+This Act may be cited as the “Small Defense Contractor Cost Relief Act of 2026”.
+
+## § 2. Briefing on reduction of costs to certain small defense contractors
+
+- **(a)** *Requirement* Not later than March 30, 2027, the Secretary of Defense, in coordination with the Under Secretary of Defense for Acquisition and Sustainment and the Under Secretary of Defense for Intelligence and Security, shall provide to the Committees on Armed Services of the House of Representatives and the Senate a briefing on mechanisms that may be used by the Secretary to offset or reduce costs incurred by small defense contractors that employ workers with pending security clearance adjudications.
+- **(b)** *Matters Included* The briefing under subsection (a) shall include the following:
+  - **(1)** With respect to the preceding 1-year period, the average cost to small defense contractors that employ workers that have pending security clearance adjudications.
+  - **(2)** The feasibility of establishing cost-share arrangements between the Department of Defense and small defense contractors using existing contract modification or indirect cost authorities to assist small defense contractors to offset or reduce costs associated with employing workers with pending security clearance adjudications.
+  - **(3)** Potential fee structures or overhead adjustments for small defense contractors that could allow for such cost-share arrangements with no additional appropriations.
+  - **(4)** Any barriers to such cost-share arrangements imposed by acquisition regulations.
+  - **(5)** Any implementation guidance for small defense contractors if the Secretary of Defense identifies feasible mechanisms for assisting small defense contractors with such cost-share arrangements pursuant to existing authorities.
+  - **(6)** Any recommendations for implementation of such cost-share arrangements.
+- **(c)** *Small Defense Contractor Defined* In this section, the term small defense contractor means an entity that—
+  - **(1)** has an annual revenue of less than $100,000,000; and
+  - **(2)** has been awarded a contract by the Secretary of Defense, is performing a contract with the Department of Defense, or could not perform a contract awarded by the Secretary of Defense because of a pending security clearance adjudication.
