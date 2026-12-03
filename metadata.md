@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5267
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 5267
@@ -177,9 +177,10 @@ American Franchise Act
 - Rep. Griffith, H. Morgan [R-VA-9] (G000568)
 - Rep. Carter, John R. [R-TX-31] (C001051)
 
-## Committees (1)
+## Committees (2)
 
 - House — Education and Workforce Committee
+- Senate — Health, Education, Labor, and Pensions Committee
 
 ## Recorded votes (1)
 
@@ -211,3 +212,4 @@ American Franchise Act
 - 2026-12-02 — Rule H. Res. 1679 passed House.
 - 2026-12-02 — Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.
 - 2026-12-02 — The previous question was ordered pursuant to the rule.
+- 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
