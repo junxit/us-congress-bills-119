@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3495
 congress: 119
-version: Reported in House
+version: Engrossed in House
 ---
 
 # H.R. 3495
@@ -50,9 +50,14 @@ Direct Seller and Real Estate Agent Harmonization Act
 - Rep. Finstad, Brad [R-MN-1] (F000475)
 - Rep. Harder, Josh [D-CA-9] (H001090)
 
-## Committees (1)
+## Committees (2)
 
 - House — Education and Workforce Committee
+- Senate — Health, Education, Labor, and Pensions Committee
+
+## Recorded votes (1)
+
+- 2026-12-03 — [House 119-2-339](votes/house-119-2-0339.md) — On Passage — **Passed** (237–180)
 
 ## Actions
 
@@ -64,3 +69,19 @@ Direct Seller and Real Estate Agent Harmonization Act
 - 2026-02-11 — Placed on the Union Calendar, Calendar No. 420.
 - 2026-02-11 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-494.
 - 2026-02-11 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-494.
+- 2026-09-08 — Supplemental report filed by the Committee on Education and Workforce, H. Rept. 119-494, Part II.
+- 2026-09-08 — Supplemental report filed by the Committee on Education and Workforce, H. Rept. 119-494, Part II.
+- 2026-11-17 — Rules Committee Resolution H. Res. 1665 Reported to House. Rule provides for consideration of H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 3495 and H.R. 5267 under a closed rule with one hour of debate and one motion to recommit on each bill.
+- 2026-12-01 — Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.
+- 2026-12-03 — Amendment in the nature of a substitute reported by the House Committee on Rules.
+- 2026-12-03 — Considered under the provisions of rule H. Res. 1679. (consideration: CR H6523-6525)
+- 2026-12-03 — DEBATE - The House proceeded with one hour of debate on H.R. 3495.
+- 2026-12-03 — House amendment considered as adopted: On agreeing to the Rules amendment (A001) Agreed to without objection.
+- 2026-12-03 — House amendment offered/reported by: Amendment in the nature of a substitute reported by the House Committee on Rules.
+- 2026-12-03 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-03 — On agreeing to the Rules amendment (A001) Agreed to without objection.
+- 2026-12-03 — On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)
+- 2026-12-03 — Passed/agreed to in House: On passage Passed by the Yeas and Nays: 237 - 180 (Roll no. 339). (text: CR H6523)
+- 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+- 2026-12-03 — Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.
+- 2026-12-03 — The previous question was ordered pursuant to the rule.
