@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2001
 congress: 119
-version: Engrossed Amendment Senate
+version: Enrolled Bill
 ---
 
 # H.R. 2001
@@ -61,3 +61,9 @@ Action for Dental Health Act
 - 2026-12-03 — Senate amendment agreed to: Amendment SA 7041 agreed to in Senate by Unanimous Consent.
 - 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7041 proposed by Senator Thune for Senator Budd.
 - 2026-12-03 — Senate amendment submitted
+- 2026-12-09 — DEBATE - The House proceeded with forty minutes of debate on the motion to suspend the rules and agree to the Senate amendment to H.R. 2001.
+- 2026-12-09 — Message on Senate action sent to the House.
+- 2026-12-09 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-09 — Mr. Bilirakis moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H6684-6685)
+- 2026-12-09 — On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.
+- 2026-12-09 — Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote.
