@@ -1,7 +1,7 @@
 ---
 measure: S. 388
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 388
@@ -32,3 +32,5 @@ Promoting Resilient Buildings Act
 - 2026-09-15 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.
 - 2026-09-15 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.
 - 2026-09-15 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 616.
+- 2026-12-03 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6002; text of amendment in the nature of a substitute: CR S6002)
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
