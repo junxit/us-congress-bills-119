@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3514
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 3514
@@ -333,10 +333,11 @@ Improving Seniors’ Timely Access to Care Act of 2026
 - Rep. Min, Dave [D-CA-47] (M001241)
 - Rep. Kaptur, Marcy [D-OH-9] (K000009)
 
-## Committees (2)
+## Committees (3)
 
 - House — Ways and Means Committee
 - House — Energy and Commerce Committee
+- Senate — Finance Committee
 
 ## Actions
 
@@ -355,3 +356,4 @@ Improving Seniors’ Timely Access to Care Act of 2026
 - 2026-12-02 — Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.
 - 2026-12-02 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6489-6490)
 - 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6489-6490)
+- 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Finance.
