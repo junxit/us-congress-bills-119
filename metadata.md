@@ -1,7 +1,7 @@
 ---
 measure: H.R. 4382
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 4382
@@ -332,9 +332,10 @@ America’s Olympic and Paralympic Games Commemorative Coins Act
 - Rep. Pallone, Frank [D-NJ-6] (P000034)
 - Rep. Mrvan, Frank J. [D-IN-1] (M001214)
 
-## Committees (1)
+## Committees (2)
 
 - House — Financial Services Committee
+- Senate — Banking, Housing, and Urban Affairs Committee
 
 ## Recorded votes (1)
 
@@ -353,3 +354,4 @@ America’s Olympic and Paralympic Games Commemorative Coins Act
 - 2026-12-02 — Mr. Lucas moved to suspend the rules and pass the bill.
 - 2026-12-02 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338). (text: CR H6495-6497)
 - 2026-12-02 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 410 - 0 (Roll no. 338). (text: CR H6495-6497)
+- 2026-12-03 — Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
