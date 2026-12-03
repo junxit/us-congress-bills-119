@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1493
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 1493
@@ -16,7 +16,7 @@ Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026
 
 - Rep. Pallone, Frank [D-NJ-6] (P000034)
 
-## Cosponsors (6)
+## Cosponsors (10)
 
 - Rep. Bacon, Don [R-NE-2] (B001298)
 - Rep. Menendez, Robert [D-NJ-8] (M001226)
@@ -24,6 +24,10 @@ Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026
 - Rep. Deluzio, Christopher R. [D-PA-17] (D000530)
 - Rep. Rutherford, John H. [R-FL-5] (R000609)
 - Rep. Vindman, Eugene Simon [D-VA-7] (V000138)
+- Sen. Kim, Andy [D-NJ] (K000394)
+- Sen. Cornyn, John [R-TX] (C001056)
+- Sen. Cortez Masto, Catherine [D-NV] (C001113)
+- Sen. Padilla, Alex [D-CA] (P000145)
 
 ## Committees (2)
 
@@ -47,3 +51,14 @@ Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026
 - 2026-07-20 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4646-4647)
 - 2026-07-20 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4646-4647)
 - 2026-07-21 — Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+- 2026-12-03 — 
+- 2026-12-03 — Amendment SA 7042 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Amendment SA 7042 proposed by Senator Thune for Senator Cassidy. In the nature of a substitute. (consideration: CR S6003-6004)
+- 2026-12-03 — Measure laid before Senate by unanimous consent. (consideration: CR S6003-6004)
+- 2026-12-03 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-12-03 — Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.
+- 2026-12-03 — Senate amendment agreed to: Amendment SA 7042 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7042 proposed by Senator Thune for Senator Cassidy.
+- 2026-12-03 — Senate amendment submitted
