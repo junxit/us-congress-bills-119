@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8463
 congress: 119
-version: Received in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 8463
@@ -16,11 +16,14 @@ Pre-Payment Fraud Prevention and Treasury Data Access Act
 
 - Rep. Comer, James [R-KY-1] (C001108)
 
-## Cosponsors (3)
+## Cosponsors (6)
 
 - Rep. Arrington, Jodey C. [R-TX-19] (A000375)
 - Rep. Garcia, Robert [D-CA-42] (G000598)
 - Rep. Calvert, Ken [R-CA-41] (C000059)
+- Sen. Peters, Gary C. [D-MI] (P000595)
+- Sen. Lankford, James [R-OK] (L000575)
+- Sen. Ernst, Joni [R-IA] (E000295)
 
 ## Committees (2)
 
@@ -47,3 +50,12 @@ Pre-Payment Fraud Prevention and Treasury Data Access Act
 - 2026-06-08 — Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-688, Part I.
 - 2026-06-08 — Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-688, Part I.
 - 2026-06-09 — Received in the Senate, read twice.
+- 2026-12-03 — 
+- 2026-12-03 — Amendment SA 7040 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Amendment SA 7040 proposed by Senator Thune for Senator Kennedy. (consideration: CR S6003) In the nature of a substitute.
+- 2026-12-03 — Measure laid before Senate by unanimous consent. (consideration: CR S6003)
+- 2026-12-03 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-03 — Senate amendment agreed to: Amendment SA 7040 agreed to in Senate by Unanimous Consent.
+- 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7040 proposed by Senator Thune for Senator Kennedy.
+- 2026-12-03 — Senate amendment submitted
