@@ -98,7 +98,7 @@ That it shall be in order to move to proceed to the en bloc consideration of the
 - **(85)** Calendar Number 1043: Scott Krueger, of Indiana, to be United States Marshal for the Northern District of Indiana for the term of four years.
 - **(86)** Calendar Number 1044: Ashley Stow, of Texas, to be a Member of the Federal Election Commission for a term expiring April 30, 2029.
 - **(87)** Calendar Number 1045: Andrew Woodson, of Virginia, to be a Member of the Federal Election Commission for a term expiring April 30, 2031.
-- **(88)** Calendar Number 1047: Maria D' Avanzo, of New York, to be Inspector General, General Services Administration.
+- **(88)** Calendar Number 1047: Maria D'Avanzo, of New York, to be Inspector General, General Services Administration.
 - **(89)** Calendar Number 1048: Mark Priebe, of Virginia, to be Inspector General, Department of Education.
 - **(90)** Calendar Number 1049: Robert Steinau, of Maryland, to be Inspector General, National Aeronautics and Space Administration.
 - **(91)** Calendar Number 1051: Fernando Campoamor-Sanchez, of the District of Columbia, to be an Associate Judge of the Superior Court of the District of Columbia for the term of fifteen years.
