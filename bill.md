@@ -16,64 +16,74 @@ chamber: IN THE SENATE OF THE UNITED STATES
 
 ## § 2. Transparency of the FAA type certification process
 
-- **(a)** *In general* To support innovation in aviation and the development of new and novel technologies and to ensure global leadership in aviation, not later than 180 days after the date of enactment of this section, the Administrator shall publish on the official website of the FAA a publicly available plan for—
-  - **(1)** improving the issue paper process associated with applications for a type certificate or supplemental type certificate under section 44704 of title 49, United States Code;
-  - **(2)** determining, in any given certification project, the maximum extent possible to which an industry consensus standard can be used as an acceptable means or method of compliance, to the extent consistent with the public interest in aviation safety, and in the Administrator’s sole discretion;
-  - **(3)** creating stable policy, to the extent practicable, regarding subjects that the Administrator determines are commonly addressed in issue papers, special conditions, special airworthiness criteria, or findings on equivalent levels of safety; and
-  - **(4)** ensuring consideration of performance-based standards when promulgating requirements applicable to the type certification of aircraft, aircraft engine, or propeller.
-- **(b)** *Standard expected timelines* Not later than 270 days after the date of enactment of this section, and subject to subsection (c), the Administrator shall amend FAA order 8110.112A (or any successor document), and shall make conforming amendments to other applicable FAA orders and related documents, to establish a range of standard expected timelines for—
-  - **(1)** achievement of major milestones established in the type certification process, including the development of issue papers and memoranda regarding certification basis, certification plan means of compliance, and equivalent levels of safety, including the anticipated FAA response time at applicable stages of the issue paper process;
-  - **(2)** the amount of time that passes between—
+- **(a)** *In general* To support innovation in aviation and the development of new and novel technologies and to ensure global leadership in aviation, not later than 180 days after the date of enactment of this section, the Administrator shall—
+  - **(1)** develop a plan with respect to the type certification of aircraft designed for use in advanced air mobility missions or operations for—
+    - **(A)** improving the issue paper process associated with applications for a type certificate or supplemental type certificate under section 44704 of title 49, United States Code;
+    - **(B)** determining, in any given certification project, the extent to which an industry consensus standard can be used as an acceptable means or method of compliance, to the extent consistent with the public interest in aviation safety and the preservation of the FAA's safety continuum, in the Administrator’s sole discretion;
+    - **(C)** creating stable policy, to the extent practicable, regarding subjects that the Administrator determines are commonly addressed in issue papers, special conditions, special airworthiness criteria, or findings on equivalent levels of safety; and
+    - **(D)** ensuring consideration of performance-based standards when promulgating requirements applicable to the type certification of aircraft, aircraft engine, or propeller; and
+  - **(2)** publish the plan developed in paragraph (1) on the official internet website of the FAA.
+- **(b)** *Non-binding, standard, expected timelines* Not later than 270 days after the date of enactment of this section, and subject to subsection (c), the Administrator shall amend FAA order 8110.112A (or any successor document), and shall make conforming amendments to other applicable FAA orders and related documents, to establish a range of non-binding, standard, expected timelines for achievement of major milestones established in the type certification process for aircraft designed for use in advanced air mobility missions or operations, including—
+  - **(1)** the development of issue papers and memoranda regarding certification basis, certification plan means of compliance, and equivalent levels of safety;
+  - **(2)** the anticipated FAA response time at applicable stages of the issue paper process;
+  - **(3)** the amount of time that passes between—
     - **(A)** closure of an issue paper that contains a special condition; and
-    - **(B)** publication of the respective notice of proposed rulemaking and final rule regarding such special condition, if the FAA decides to publish a proposed special condition;
-  - **(3)** responses by the Administrator to—
+    - **(B)** publication of the respective notice of proposed special conditions and final special conditions (if the FAA decides to publish a proposed special condition);
+  - **(4)** responses by the Administrator to—
     - **(A)** applicant petitions for exemptions; and
     - **(B)** applicant proposals setting forth means of compliance with applicable performance-based design standards; and
-  - **(4)** substantive responses by an applicant to the Administrator’s requests for information the Administrator deems necessary to close out petitions and proposals covered under paragraph (3).
-- **(c)** *Exclusion* Subsection (b) shall not apply with respect to complex issues that, in the Administrator’s sole determination, present an unsafe condition.
+  - **(5)** substantive responses by an applicant to the Administrator’s requests for information the Administrator deems necessary to close out petitions and proposals covered under paragraph (3).
+- **(c)** *Exclusion* Subsection (b) shall not apply with respect to such complex issues as the Administrator, in the Administrator’s sole discretion, may identify.
 - **(d)** *Consultation requirement* In carrying out the requirements under subsections (a) and (b), the Administrator shall consult with—
-  - **(1)** trade associations and advanced air mobility stakeholders that represent prior and prospective applicants for type certificates, including, but not limited to, type certificates for powered-lift or other aircraft designed for operation in advanced air mobility use cases;
-  - **(2)** trade associations and prospective infrastructure providers that represent airports or vertiports that serve the aircraft covered where the certification process would require changes to the infrastructure design of such airports or vertiports;
-  - **(3)** the certified bargaining representatives of aviation safety inspectors, aviation safety specialists, technicians, and engineers of the Administration; and
+  - **(1)** trade associations that represent prior and prospective applicants for type certificates, including, but not limited to, type certificates for powered-lift or other aircraft designed for operation in advanced air mobility use cases;
+  - **(2)** the respective bargaining representatives, as certified under section 7111 of title 5, United States Code, of—
+    - **(A)** FAA aviation safety inspectors and technicians; and
+    - **(B)** FAA aviation safety engineers;
+  - **(3)** representatives of the principal organization representing the largest certified collective bargaining representative of airline pilots; and
   - **(4)** any other relevant organizations and stakeholders, as determined by the Administrator.
-- **(e)** *Report to Congress* Not later than 180 days after the Administrator establishes standard expected timelines under subsection (b), and annually thereafter, the Administrator, in consultation with the FAA’s Executive Director of the Aircraft Certification Service, shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives, a report on the status of the implementation of this section, including—
-  - **(1)** metrics on the FAA’s performance in meeting standard expected timelines under subsection (b);
-  - **(2)** a description of processes under which the Administrator reviews internal performance and addresses deficiencies as needed;
-  - **(3)** details on any instance where standard expected timelines were exceeded and changes to staffing levels, administration, processes, or capabilities that could improve performance to align with standard expected timelines; and
-  - **(4)** the Administrator’s progress in creating stable policy with respect to matters commonly covered in issue papers.
+- **(e)** *Briefing to Congress* Not later than 180 days after the Administrator establishes non-binding, standard, expected timelines under subsection (b), and annually thereafter, the Administrator, in consultation with the FAA’s Executive Director of the Aircraft Certification Service, shall brief the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives, on the status of the implementation of this section, including—
+  - **(1)** metrics on the FAA’s performance in meeting timelines established under subsection (b);
+  - **(2)** any changes under consideration to implementation of subsection (a) that are likely to improve the FAA’s performance to align with such timelines; and
+  - **(3)** the Administrator’s progress in creating stable policy with respect to matters commonly covered in issue papers.
+- **(f)** *Savings clause* Nothing in this section shall limit the authority of the Administrator to ensure the safety continuum for certification of aircraft, including performance and redundancy.
 
 ## § 3. Criteria for FAA issue papers
 
-- **(a)** *In general* To support the FAA type certification process, and therefore innovation in aviation, including the development of new and novel technologies related to advanced air mobility, and to ensure global leadership in aviation, not later than 180 days after the date of enactment of this section, the Administrator shall amend FAA order 8110.112A (or a successor document) and other applicable FAA documents to—
+- **(a)** *In general* Not later than 180 days after the date of enactment of this section, the Administrator shall amend FAA order 8110.112A (or a successor document) and other applicable FAA documents with respect to the type certification of aircraft designed for use in advanced air mobility missions or operations to—
   - **(1)** include specific criteria to be used to determine—
-    - **(A)** when an issue is so significant that it rises to the level that it warrants the establishment of an issue paper; and
+    - **(A)** when an issue warrants the establishment of an issue paper; and
     - **(B)** which roles within the FAA will be responsible for evaluating whether each criterion is met;
   - **(2)** account for performance-based rule projects that require issue papers regarding both means and methods of compliance; and
-  - **(3)** improve efficiency and timelines by eliminating recurring issue papers by—
+  - **(3)** improve efficiency and compliance with the timelines established under section 2(b) by—
     - **(A)** converting stable means of compliance issue papers into published policy or advisory circulars; and
-    - **(B)** incorporating stable issue papers for special conditions, exemptions, equivalent level of safety findings, and other requirements through annual updates to product airworthiness standards issued under title 14, Code of Federal Regulations.
+    - **(B)** incorporating stable issue papers for special conditions, exemptions, equivalent level of safety findings, and other requirements through periodic updates to product airworthiness standards issued under title 14, Code of Federal Regulations.
 - **(b)** *Subsequent orders* In the event such FAA order 8110.112A is superseded or canceled, the Administrator shall ensure that the matters described in paragraphs (1), (2), and (3) of subsection (a) are included in a subsequent order governing issue papers.
 
 ## § 4. FAA delegation guidance
 
-- **(a)** *In general* Not later than 90 days after the date of enactment of this section, the Administrator shall publish on the official website of the FAA updated delegation guidance for type certification of aircraft and aircraft engines under section 44704(a) of title 49, United States Code.
-- **(b)** *Requirements* The updated delegation guidance required by subsection (a) shall include each of the following:
+- **(a)** *In general* Not later than 180 days after the date of enactment of this section, the Administrator shall—
+  - **(1)** update delegation guidance for the use of designated engineering representatives and other similarly assigned designees in the type certification of aircraft, aircraft engines, and propellers for use in advanced air mobility missions or operations under section 44704(a) of title 49, United States Code; and
+  - **(2)** publish such updated guidance on the official internet website of the FAA.
+- **(b)** *Requirements* Subject to section 44702(d) of such title 49, the updated delegation guidance required by subsection (a) shall include each of the following:
   - **(1)** Criteria for applicant eligibility for delegation.
   - **(2)** Criteria for classification of compliance findings that are considered routine and those that are considered safety-critical.
-  - **(3)** Processes for documentation and management review when FAA elects not to use authorized representatives of the Administrator or the applicant to perform routine and type certification activities.
-  - **(4)** The extent to which the FAA’s implementation of delegation authority considers how to ensure safety and foster predictable and routine type certification processes for new and novel technologies.
-  - **(5)** The extent to which the FAA’s implementation of delegation authority considers how a type certification process, as described in paragraph (4), impacts United States global leadership in the development and production of these technologies.
+  - **(3)** The extent to which the FAA’s implementation of delegation authority considers how to ensure safety and foster predictable and routine type certification processes for new and novel technologies.
+  - **(4)** Processes for documentation when the FAA elects not to permit an applicant to utilize authorized representatives of the Administrator to perform type certification activities.
 
-## § 5. Sense of Congress on United States leadership in aviation
+## § 5. AAM type certification workforce improvements
 
-In accordance with the Federal Aviation Administration Act of 2024 (Public Law 118–63), it is the Sense of Congress that the United States should continue its support for advanced air mobility, United States innovation, and global leadership in the development and safe deployment of new and novel aviation technologies.
+- **(a)** *Briefing* Not later than 180 days after the enactment of this section, the Administrator shall brief the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives on workforce staffing and training efforts to advance the type certification process for advanced air mobility, including methods to improve safety and increase the capacity of the Federal workforce to support certification efforts. Such briefing shall include the following:
+  - **(1)** An identification of current capabilities within the Federal workforce and competency gaps in current workforce development programs for work described in this subsection.
+  - **(2)** A determination of whether existing career training and education schemes on type certification are sufficient to support emerging aviation technology.
+  - **(3)** An update on plans to collaborate across government, industry, and academia to anticipate impacts of competency training and education and determine training needs required to sustain global leadership in the advanced air mobility sector.
+- **(b)** *Direct hiring authorization* The Administrator shall utilize direct hire authorities to hire individuals on a non-competitive basis for positions related to aircraft certification and aviation safety. In utilizing such authorities, the Administrator shall take into consideration any staffing gaps in positions supporting the type certification of advanced air mobility.
 
 ## § 6. Rule of construction
 
-Notwithstanding any other provision of law—
+Notwithstanding any other provision of law:
 
-- **(1)** the Administrator’s establishment of standard expected timelines or expected ranges of time for certain actions under section 2(b) shall not create any new legal right that did not exist on the day before the date of enactment of this Act; and
-- **(2)** the Administrator’s adherence, or failure to adhere, to such a timeline or range of time in any given instance shall not be subject to judicial review.
+- **(1)** The Administrator’s establishment of non-binding, standard, expected timelines or expected ranges of time for certain actions under section 2(b) shall not create any new legal right that did not exist on the day before the date of enactment of this Act.
+- **(2)** The Administrator’s adherence, or failure to adhere, to any non-binding, standard, expected timelines established under section 2(b) in any given instance shall not be subject to judicial review.
 
 ## § 7. Definitions
 

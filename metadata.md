@@ -1,7 +1,7 @@
 ---
 measure: S. 3885
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 3885
@@ -42,3 +42,13 @@ Aviation Innovation and Global Competitiveness Act
 - 2026-11-19 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-166.
 - 2026-11-19 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-166.
 - 2026-11-19 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 722.
+- 2026-12-07 — 
+- 2026-12-07 — Amendment SA 7044 agreed to in Senate by Unanimous Consent.
+- 2026-12-07 — Amendment SA 7044 proposed by Senator Welch for Senator Budd. (consideration: CR S6013-6015) In the nature of a substitute.
+- 2026-12-07 — Measure laid before Senate by unanimous consent. (consideration: CR S6012-6015)
+- 2026-12-07 — Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6013-6015)
+- 2026-12-07 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-07 — Senate amendment agreed to: Amendment SA 7044 agreed to in Senate by Unanimous Consent.
+- 2026-12-07 — Senate amendment proposed (on the floor): Amendment SA 7044 proposed by Senator Welch for Senator Budd.
+- 2026-12-07 — Senate amendment submitted
+- 2026-12-07 — The committee substitute withdrawn by Unanimous Consent.
