@@ -1,7 +1,7 @@
 ---
 measure: H.R. 4931
 congress: 119
-version: Received in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 4931
@@ -40,3 +40,12 @@ National Park System Long-Term Lease Investment Act
 - 2026-09-14 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5562)
 - 2026-09-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
 - 2026-09-15 — Received in the Senate, read twice.
+- 2026-12-07 — 
+- 2026-12-07 — Amendment SA 7046 agreed to in Senate by Unanimous Consent.
+- 2026-12-07 — Amendment SA 7046 proposed by Senator Tillis. (consideration: CR S6015-6016) In the nature of a substitute.
+- 2026-12-07 — Measure laid before Senate by unanimous consent. (consideration: CR S6015-6016)
+- 2026-12-07 — Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6015-6016)
+- 2026-12-07 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-07 — Senate amendment agreed to: Amendment SA 7046 agreed to in Senate by Unanimous Consent.
+- 2026-12-07 — Senate amendment proposed (on the floor): Amendment SA 7046 proposed by Senator Tillis.
+- 2026-12-07 — Senate amendment submitted
