@@ -1,7 +1,7 @@
 ---
 measure: S. 3175
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 3175
@@ -16,9 +16,10 @@ CIPZIP Act of 2025
 
 - Sen. Lankford, James [R-OK] (L000575)
 
-## Cosponsors (1)
+## Cosponsors (2)
 
 - Sen. Ernst, Joni [R-IA] (E000295)
+- Sen. Peters, Gary C. [D-MI] (P000595)
 
 ## Committees (1)
 
@@ -32,3 +33,5 @@ CIPZIP Act of 2025
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.
 - 2026-09-14 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 578.
+- 2026-12-07 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6027-6028; text: CR S6027)
+- 2026-12-07 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
