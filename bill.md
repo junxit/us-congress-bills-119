@@ -1,7 +1,7 @@
 ---
 legis-num: S. 572
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE SENATE OF THE UNITED STATES
 ---
 
@@ -20,7 +20,9 @@ This Act may be cited as the “Shadow Wolves Improvement Act”.
   >
   > - **(a)** *Mission and goals* The Director of U.S. Immigration and Customs Enforcement (referred to in this section as the “Director”), in coordination with appropriate representatives of partnering Tribal governments, including the Tohono O'odham Nation, shall specify the mission and goals of the Shadow Wolves Program.
   > - **(b)** *Staffing* The Director shall determine—
-  >   - **(1)** the number of special agents needed to staff the Shadow Wolves Program nationally; and
+  >   - **(1)** the number of special agents needed to staff the Shadow Wolves Program—
+  >     - **(A)** on the Tohono O'odham Nation reservation; and
+  >     - **(B)** subject to subsection (f), on the Turtle Mountain Band of Chippewa Indians reservation; and
   >   - **(2)** the knowledge, skills, and abilities that such special agents shall be required to possess.
   > - **(c)** *Strategy* Not later than 180 days after the date of the enactment of the Shadow Wolves Improvement Act, the Director, in consultation with appropriate representatives of partnering Tribal governments, including the Tohono O'odham Nation, shall update the strategy required under section 3 of the Shadow Wolves Enhancement Act (Public Law 117–113) by adding—
   >   - **(1)** measurable objectives to achieve the retention and recruitment of law enforcement officers, and the expansion goals set forth in the strategy;
@@ -35,9 +37,11 @@ This Act may be cited as the “Shadow Wolves Improvement Act”.
   >     - **(D)** whether they are eligible for overtime pay during such training; and
   >   - **(3)** any other relevant information that the Director believes would help such officers make an informed decision regarding such reclassification.
   > - **(e)** *Succession plan* The Director shall develop a plan for the timely recruitment of qualified individuals to fill vacant special agent positions in the Shadow Wolves Program that will result from anticipated retirements.
-  > - **(f)** *Program expansion* The Director shall—
-  >   - **(1)** develop criteria for evaluating and selecting additional tribal lands on which additional Shadow Wolves units may be located, including the amount of additional funding necessary and potential sources for such funding; and
-  >   - **(2)** in developing such criteria, give consideration to tribal lands located in proximity to existing facilities that provide Federal law enforcement training.
+  > - **(f)** *Program expansion*
+  >   - **(1)** *In general* The Director shall—
+  >     - **(A)** expand the Shadow Wolves Program to the Turtle Mountain Band of Chippewa Indians reservation after obtaining the Tribe’s voluntary and express written consent; and
+  >     - **(B)** before such expansion and implementation, consult with the Tribe regarding the design of the Shadow Wolves Program to ensure the effective delivery of public safety services and interdiction activities.
+  >   - **(2)** *Update* After expanding the Shadow Wolves Program to the Turtle Mountain Band of Chippewa Indians reservation, in accordance with paragraph (1), the Director shall update the mission, goals, staffing levels, strategy, and succession plan required under subsections (a), (b), (c), and (e).
 
 - **(b)** *Clerical amendment* The table of contents for the Homeland Security Act of 2002 (6 U.S.C. 101 et seq.) is amended by inserting after the item relating to section 447 the following:
 
@@ -62,3 +66,7 @@ Section 2 of the Shadow Wolves Enhancement Act (Public Law 117–113) is amended
 - **(2)** in paragraph (3), by striking the period at the end and inserting “; and”; and
 - **(3)** by adding at the end the following:
   > - **(4)** to noncompetitively convert Shadow Wolves, after their successful completion of three years as Shadow Wolves, regardless of location assigned, from the excepted service to career or career conditional appointments in the competitive service.
+
+## § 5. No additional funds
+
+No additional funds are authorized to be appropriated for the purpose of carrying out this Act.
