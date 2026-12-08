@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5470
 congress: 119
-version: Introduced in House
+version: Reported in House
 derived: true
 ---
 
@@ -31,5 +31,5 @@ complete account of the bill's effect, which it is not.
 
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
-| `16 U.S.C. § 1244` | redesignate | by redesignating the second paragraph (31) (relating to Butterfield Overland National Historic Trail) as paragraph (32); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `16 U.S.C. § 1244` | redesignate | by redesignating the second paragraph (31) (relating to the Butterfield Overland National Historic Trail) as paragraph (32); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 5301` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
