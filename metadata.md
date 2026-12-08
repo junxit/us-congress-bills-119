@@ -1,7 +1,7 @@
 ---
 measure: S. 1051
 congress: 119
-version: Reported in House
+version: Enrolled Bill
 ---
 
 # S. 1051
@@ -51,3 +51,7 @@ Historic Greenwood District—Black Wall Street National Monument Establishment 
 - 2026-12-08 — Placed on the Union Calendar, Calendar No. 811.
 - 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.
 - 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.
+- 2026-12-09 — Message on House action received in Senate and at desk: House amendment to Senate bill.
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 1051 by Unanimous Consent.
+- 2026-12-10 — Senate agreed to the House amendment to S. 1051 by Unanimous Consent. (CR S6132)
