@@ -1,7 +1,7 @@
 ---
 legis-num: H.R. 2785
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE HOUSE OF REPRESENTATIVES
 ---
 
@@ -19,7 +19,7 @@ In this Act:
 
 - **(1)** *Community user* The term community user means an heir (as defined under the laws of the State) of a qualified land grant-merced.
 - **(2)** *Federal land*
-  - **(A)** *In general* The term Federal land means any land or interest in land owned by the United States.
+  - **(A)** *In general* The term Federal land means land under the jurisdiction of the Secretary concerned.
   - **(B)** *Exclusions* The term Federal land does not include—
     - **(i)** land within the boundary of an Indian reservation;
     - **(ii)** land held in trust or in restricted status by the United States for the benefit of—
@@ -55,7 +55,7 @@ In this Act:
 ## § 3. Memorandum of understanding on permit requirements and other land use authorizations for historical or traditional uses of qualified land grant-mercedes; reduction or waiver of certain fees
 
 - **(a)** *Memorandum of understanding*
-  - **(1)** *In general* The Secretary concerned, acting through the appropriate officials of the Department of Agriculture and the Department of the Interior in the State, in consultation with Indian Tribes, shall—
+  - **(1)** *In general* The Secretary concerned, acting through the appropriate officials of their respective Departments in the State, jointly or separately, in consultation with Indian Tribes, shall—
     - **(A)** not later than 2 years after the date of enactment of this Act, enter into an initial memorandum of understanding with the New Mexico Land Grant Council; and
     - **(B)** subject to the requirements of this section, on the expiration of the initial memorandum of understanding entered into under subparagraph (A) or any successor memorandum of understanding entered into under this subparagraph—
       - **(i)** enter into a successor memorandum of understanding with the New Mexico Land Grant Council; or
@@ -63,7 +63,7 @@ In this Act:
   - **(2)** *Applicable requirements and authorizations*
     - **(A)** *In general* A memorandum of understanding shall—
       - **(i)** provide for enhanced cooperation and coordination between the Secretary concerned and qualified land grant-mercedes;
-      - **(ii)** provide for the Secretary concerned, acting through the appropriate officials of the Department of Agriculture and the Department of the Interior, to enter into subsidiary agreements with qualified land grant-mercedes for specific projects consistent with the memorandum of understanding; and
+      - **(ii)** provide a framework for the Secretary concerned, acting through the appropriate officials of the Department of Agriculture and the Department of the Interior, to enter into or issue project-specific agreements, authorizations, or other instruments, as appropriate, involving qualified land grant-mercedes for specific projects consistent with the memorandum of understanding; and
       - **(iii)** be consistent with, and subject to—
         - **(I)** applicable Federal laws (including regulations);
         - **(II)** applicable land use plans; and
@@ -72,16 +72,16 @@ In this Act:
       - **(i)** a description of the types of historical or traditional uses that—
         - **(I)** a community user or a governing body of a qualified land grant-merced may conduct for noncommercial benefit on Federal land under the jurisdiction of the Secretary concerned; and
         - **(II)** require a permit or other land use authorization from the Secretary concerned;
-      - **(ii)** a citation to, and description of, any administrative procedures for obtaining the permit or other land use authorization under clause (i);
+      - **(ii)** a process to provide information on applicable administrative procedures for obtaining the permit or other land use authorization under clause (i);
       - **(iii)** a description of—
-        - **(I)** the types of fees, including cost recovery fees and land use fees, that may be associated with a permit or other land use authorization under clause (i); and
-        - **(II)** if applicable, the process to request a reduction or waiver of the fees described in subclause (I) under regulations promulgated by the Secretary concerned;
-      - **(iv)** a description of the process for determining the permissible use of motorized and nonmotorized vehicles and equipment by a community user or the governing body of a qualified land grant-merced for noncommercial historical or traditional use on Federal land under the jurisdiction of the Secretary concerned;
-      - **(v)** a description of the process for determining the permissible use of mechanized vehicles or equipment by a community user or governing body of a qualified land grant-merced for historical or traditional use on Federal land under the jurisdiction of the Secretary concerned;
-      - **(vi)** a description of the process for determining the permissible use of nonnative material by a community user or the governing body of a qualified land grant-merced for any of the uses described in subparagraphs (C) and (D) on Federal land under the jurisdiction of the Secretary concerned;
-      - **(vii)** a description of any applicable restrictions and prohibitions on historical or traditional uses conducted by a qualified land grant-merced on Federal land under the jurisdiction of the Secretary concerned; and
-      - **(viii)** a description of the process, in accordance with applicable law, for consulting with 1 or more Indian Tribes that would be directly affected by a proposed historical or traditional use on Federal land by a qualified land grant-merced.
-    - **(C)** *Routine maintenance and minor improvements* A memorandum of understanding shall address authorization of routine maintenance and minor improvements of infrastructure used by a qualified land grant-merced in connection with a historical or traditional use on Federal land under the jurisdiction of the Secretary concerned, including—
+        - **(I)** the types of fees, including cost recovery fees and land use fees, that may be associated with a permit or other land use authorization under clause (i);
+        - **(II)** if applicable, the process to request a reduction or waiver of the fees described in subclause (I) under regulations promulgated by the Secretary concerned; and
+        - **(III)** a process to provide information on any changes to fees and waivers described in subclause (I);
+      - **(iv)** a description of the process for determining the permissible use of motor vehicles, motorized equipment, and mechanical transport by a community user or the governing body of a qualified land grant-merced for noncommercial historical or traditional use on Federal land under the jurisdiction of the Secretary concerned;
+      - **(v)** a description of the process for determining the permissible use of materials brought onto Federal land by a community user or the governing body of a qualified land grant-merced for any of the uses described in subparagraphs (C) and (D) on Federal land under the jurisdiction of the Secretary concerned;
+      - **(vi)** a description of any applicable restrictions and prohibitions on historical or traditional uses conducted by a qualified land grant-merced on Federal land under the jurisdiction of the Secretary concerned; and
+      - **(vii)** a description of the process, in accordance with applicable law, for consulting with 1 or more Indian Tribes that would be directly affected by a proposed historical or traditional use on Federal land by a qualified land grant-merced.
+    - **(C)** *Routine maintenance and minor improvements* A memorandum of understanding shall describe the process for authorizing routine maintenance and minor improvements of infrastructure used by a qualified land grant-merced in connection with a historical or traditional use on Federal land under the jurisdiction of the Secretary concerned, including—
       - **(i)** cleaning, repair, or replacement-in-kind of infrastructure;
       - **(ii)** maintenance of a trail, road, cattle guard, culvert, or fence;
       - **(iii)** maintenance of a monument or shrine;
@@ -96,7 +96,7 @@ In this Act:
       - **(v)** construction of a trail, road, or fence;
       - **(vi)** construction or expansion of a community cemetery by a qualified land grant-merced; and
       - **(vii)** any other major improvement associated with historical or traditional uses, as determined by the Secretary concerned.
-    - **(E)** *Notice and comment* A memorandum of understanding shall describe the policies and procedures for notice and comment on land management planning decisions and major Federal actions that could affect historical or traditional uses of Federal land by a qualified land grant-merced, and methods of providing the notice, including notice—
+    - **(E)** *Public input* A memorandum of understanding shall describe applicable opportunities for public participation, including by governing bodies, on land management planning decisions and major Federal actions that could affect historical or traditional uses of Federal land by a qualified land grant-merced, and methods of providing the notice, including notice—
       - **(i)** online;
       - **(ii)** in print; and
       - **(iii)** by mail or email to the New Mexico Land Grant Council and Indian Tribes, including through a listserv that would include qualified land grant-mercedes, the New Mexico Land Grant Council, and Indian Tribes.
@@ -121,5 +121,5 @@ Nothing in this Act—
 - **(1)** modifies, limits, expands, or otherwise affects any treaty-reserved right, or any other right of, or obligation to, any Indian Tribe, including treaties or agreements with the United States, Executive orders, statutes, regulations, or case law, that is recognized on or after the date of enactment of this Act by any other means;
 - **(2)** affects the authority of the State to regulate water use in accordance with all Federal and State laws (including regulations);
 - **(3)** affects the authority of the State to regulate the management of game and fish, in accordance with all Federal and State laws (including regulations);
-- **(4)** affects any valid existing rights, or valid permitted authorized uses of, Federal land; or
+- **(4)** affects any valid existing rights, or existing authorized uses of, Federal land; or
 - **(5)** creates any implicit or explicit right to any type of use of Federal land.
