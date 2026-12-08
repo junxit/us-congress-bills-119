@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8419
 congress: 119
-version: Introduced in House
+version: Engrossed in House
 ---
 
 # H.R. 8419
@@ -41,3 +41,11 @@ To designate the facility of the United States Postal Service located at 3255 No
 - 2026-04-21 — Introduced in House
 - 2026-04-21 — Referred to the House Committee on Oversight and Government Reform.
 - 2026-04-21 — Sponsor introductory remarks on measure. (CR H3004)
+- 2026-07-22 — Committee Consideration and Mark-up Session Held
+- 2026-07-22 — Ordered to be Reported by Voice Vote.
+- 2026-12-08 — Considered under suspension of the rules. (consideration: CR H6563-6564)
+- 2026-12-08 — DEBATE - The House proceeded with forty minutes of debate on H.R. 8419.
+- 2026-12-08 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-08 — Mr. Sessions moved to suspend the rules and pass the bill.
+- 2026-12-08 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6563)
+- 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6563)
