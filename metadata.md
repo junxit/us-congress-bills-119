@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8409
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 8409
@@ -16,11 +16,25 @@ Post-Disaster Protection Act
 
 - Rep. Frost, Maxwell [D-FL-10] (F000476)
 
-## Cosponsors (3)
+## Cosponsors (17)
 
 - Rep. Ezell, Mike [R-MS-4] (E000235)
 - Del. King-Hinds, Kimberlyn [R-MP-At Large] (K000404)
 - Rep. Moskowitz, Jared [D-FL-23] (M001217)
+- Rep. Donalds, Byron [R-FL-19] (D000032)
+- Rep. Mills, Cory [R-FL-7] (M001216)
+- Rep. Wasserman Schultz, Debbie [D-FL-25] (W000797)
+- Rep. Luna, Anna Paulina [R-FL-13] (L000596)
+- Rep. Webster, Daniel [R-FL-11] (W000806)
+- Rep. Haridopolos, Mike [R-FL-8] (H001099)
+- Rep. Frankel, Lois [D-FL-22] (F000462)
+- Rep. Soto, Darren [D-FL-9] (S001200)
+- Rep. Wilson, Frederica S. [D-FL-24] (W000808)
+- Rep. Lee, Laurel M. [R-FL-15] (L000597)
+- Rep. Castor, Kathy [D-FL-14] (C001066)
+- Rep. Franklin, Scott [R-FL-18] (F000472)
+- Rep. Mast, Brian J. [R-FL-21] (M001199)
+- Rep. Patronis, Jimmy [R-FL-1] (P000622)
 
 ## Committees (1)
 
@@ -31,3 +45,10 @@ Post-Disaster Protection Act
 - 2026-04-21 — Introduced in House
 - 2026-04-21 — Introduced in House
 - 2026-04-21 — Referred to the House Committee on Transportation and Infrastructure.
+- 2026-04-22 — Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.
+- 2026-09-15 — Committee Consideration and Mark-up Session Held
+- 2026-09-15 — Ordered to be Reported by Voice Vote.
+- 2026-09-15 — Subcommittee on Economic Development, Public Buildings, and Emergency Management Discharged
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 792.
+- 2026-12-08 — Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-904.
+- 2026-12-08 — Reported by the Committee on Transportation and Infrastructure. H. Rept. 119-904.
