@@ -17,7 +17,7 @@ This Act may be cited as the “Ocmulgee Mounds National Park Redesignation Act�
 
 In this Act:
 
-- **(1)** *Indian tribe* The term Indian tribe means an Indian tribe, as defined in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304), that has a cultural affiliation, as defined in section 2 of the Native American Graves Protection and Repatriation Act (25 U.S.C. 3001), to the Ocmulgee Mounds region, to be determined by the Secretary after appropriate tribal consultation.
+- **(1)** *Indian Tribe* The term Indian Tribe means an Indian Tribe, as defined in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304), that has a cultural affiliation, as defined in section 2 of the Native American Graves Protection and Repatriation Act (25 U.S.C. 3001), to the Ocmulgee Mounds region, to be determined by the Secretary after appropriate Tribal consultation.
 - **(2)** *Map* The term Map means map titled “Ocmulgee Mounds National Park”, numbered 363/193026, and dated May 2026.
 - **(3)** *Secretary* The term Secretary means the Secretary of the Interior.
 - **(4)** *State* The term State means the State of Georgia.
@@ -42,14 +42,14 @@ In this Act:
   - **(3)** *Consultation* The Secretary shall ensure any regulations prescribing restrictions under this subsection shall be put into effect only after consultation with the State.
   - **(4)** *Private land* Nothing in this subsection prohibits hunting, fishing, or trapping on private land in accordance with applicable State and Federal laws.
   - **(5)** *Congressional intent* Nothing in this Act shall be construed to enlarge or diminish the authority, jurisdiction, or responsibility of the State to manage, control, or regulate fish and wildlife on lands and waters, including Federal lands and waters, within the State.
-- **(c)** *Hiring preference* The Secretary shall, to the maximum extent practicable and consistent with applicable law, seek to increase employment opportunities for members of Indian tribes in the Ocmulgee Mounds National Park.
-- **(d)** *Tribal consultation* Nothing in this Act prevents continued consultation with Indian tribes pursuant to Executive Order 13175 (25 U.S.C. 5301 note; relating to consultation and coordination with Indian tribal governments) and other applicable laws.
-- **(e)** *Sacred and cultural sites* The Secretary shall ensure the protection of traditional cultural and religious sites within the Ocmulgee Mounds National Park and provide access to the sites by members of Indian tribes who have ancestral connections to the Ocmulgee River Corridor, in accordance with the laws (including regulations) applicable to the Secretary concerned.
+- **(c)** *Hiring preference* The Secretary shall, to the maximum extent practicable and consistent with applicable law, seek to increase employment opportunities for members of Indian Tribes in the Ocmulgee Mounds National Park.
+- **(d)** *Tribal consultation* Nothing in this Act prevents continued consultation with Indian Tribes pursuant to Executive Order 13175 (25 U.S.C. 5301 note; relating to consultation and coordination with Indian Tribal Governments) and other applicable laws.
+- **(e)** *Sacred and cultural sites* The Secretary shall ensure the protection of traditional cultural and religious sites within the Ocmulgee Mounds National Park and provide access to the sites by members of Indian Tribes who have ancestral connections to the Ocmulgee River Corridor, in accordance with the laws (including regulations) applicable to the Secretary concerned.
 
 ## § 5. Agreements
 
-- **(a)** *In general* The Secretary may seek to enter into memoranda of understanding, cooperative agreements, or other legally authorized agreements with the Muscogee (Creek) Nation and other interested Indian tribes to address issues pertaining to the management, conservation, and preservation of natural and cultural resources within the Ocmulgee Mounds National Park.
-- **(b)** *Notification* The Secretary shall promptly notify the parties to an agreement described in subsection (a) of any requests received from other Indian tribes seeking similar agreements concerning the management, conservation, and preservation of natural and cultural resources within the Ocmulgee Mounds National Park.
+- **(a)** *In general* The Secretary may seek to enter into memoranda of understanding, cooperative agreements, or other legally authorized agreements with the Muscogee (Creek) Nation and other federally recognized Tribes that are culturally affiliated to address issues pertaining to the management, conservation, and preservation of natural and cultural resources within the Ocmulgee Mounds National Park.
+- **(b)** *Notification* The Secretary shall promptly notify the parties to an agreement described in subsection (a) of any requests received from other Indian Tribes seeking similar agreements concerning the management, conservation, and preservation of natural and cultural resources within the Ocmulgee Mounds National Park.
 
 ## § 6. Land to be held in trust for the Tribe
 
