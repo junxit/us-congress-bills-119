@@ -1,7 +1,7 @@
 ---
 measure: S. 1939
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 1939
@@ -35,3 +35,14 @@ BARK Act of 2025
 - 2026-12-08 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
 - 2026-12-08 — Senate Committee on the Judiciary discharged by Unanimous Consent.
 - 2026-12-08 — Senate Committee on the Judiciary discharged by Unanimous Consent.
+- 2026-12-09 — Held at the desk.
+- 2026-12-09 — Message on Senate action sent to the House.
+- 2026-12-09 — Received in the House.
+- 2026-12-16 — Considered under suspension of the rules. (consideration: CR H7279-7281)
+- 2026-12-16 — DEBATE - The House proceeded with forty minutes of debate on S. 1939.
+- 2026-12-16 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-16 — Ms. Lee (FL) moved to suspend the rules and pass the bill.
+- 2026-12-16 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7279)
+- 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
