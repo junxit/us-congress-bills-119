@@ -45,21 +45,18 @@ In this Act:
   - **(2)** estimated costs to purchase Next Generation 9–1–1 systems for emergency communications centers in units of the National Park System that have not begun to implement Next Generation 9–1–1 systems; and
   - **(3)** estimated costs to maintain and operate Next Generation 9–1–1 systems across all emergency communications centers in units of the National Park System.
 - **(b)** *Report* On completion of the assessment under subsection (a), the Secretary shall submit to the appropriate committees of Congress, and make available on the website of the Department of the Interior, a report—
-  - **(1)** describing the results of the assessment; and
+  - **(1)** describing the results of the assessment;
   - **(2)** identifying issues that may affect the implementation of Next Generation 9–1–1 systems across all emergency communications centers in units of the National Park System, including—
     - **(A)** jurisdictional issues;
     - **(B)** technological issues;
     - **(C)** issues relating to relevant authorities; and
-    - **(D)** issues relating to legal agreements.
-
-## § 4. Plan to install Next Generation 9–1–1 systems in units of the National Park System
-
-- **(a)** *In general* Not later than 1 year after the date on which the report under section 3(b) is submitted, the Secretary shall develop a plan, based on the results of the assessment completed under section 3(a) and subject to subsection (c), to install Next Generation 9–1–1 systems at identified emergency communications centers in units of the National Park System.
-- **(b)** *Consultation* In developing the plan under subsection (a), the Secretary shall consult with—
+    - **(D)** issues relating to legal agreements; and
+  - **(3)** that includes a plan to install Next Generation 9–1–1 systems at identified emergency communications centers in units of the National Park System.
+- **(c)** *Consultation* In developing the assessment under subsection (a), the Secretary shall consult with—
   - **(1)** State and local emergency operations officials to ensure interoperability of the Next Generation 9–1–1 systems;
   - **(2)** State and local stakeholders that the superintendent of the applicable unit of the National Park System determines to be appropriate; and
   - **(3)** relevant Federal agencies, including—
     - **(A)** the Department of Commerce;
     - **(B)** the Department of Transportation; and
     - **(C)** the Federal Communications Commission.
-- **(c)** *Limitation* Notwithstanding subsection (a), a plan developed under that subsection shall not be required to address emergency communications centers in any unit of the National Park System at which the superintendent of the unit of the National Park System determines that sufficient Next Generation 9–1–1 systems have already been installed or are being installed, as applicable.
+- **(d)** *Limitation* The assessment conducted under subsection (a) shall not be required to address emergency communications centers in any unit of the National Park System at which the superintendent of the unit of the National Park System determines that sufficient Next Generation 9–1–1 systems have already been installed or are being installed, as applicable.
