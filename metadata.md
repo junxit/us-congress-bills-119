@@ -1,7 +1,7 @@
 ---
 measure: S. 1051
 congress: 119
-version: Engrossed Amendment House
+version: Reported in House
 ---
 
 # S. 1051
