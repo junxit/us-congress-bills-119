@@ -51,7 +51,7 @@ In this Act:
 
 ## § 4. Lower Presidio Historic Park Special Resource Study
 
-- **(a)** *In general* The Secretary shall conduct a special resource study of the study area.
+- **(a)** *In general* The Secretary, in consultation with the Department of Defense, shall conduct a special resource study of the study area.
 - **(b)** *Contents* In conducting the study under subsection (a), the Secretary shall—
   - **(1)** evaluate the national significance of the study area;
   - **(2)** determine the suitability and feasibility of designating the study area as a unit of the National Park System;
@@ -62,3 +62,4 @@ In this Act:
 - **(d)** *Report* Not later than 3 years after the date on which funds are first made available to carry out the study under subsection (a), the Secretary shall submit to the Committee on Natural Resources of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report that describes—
   - **(1)** the results of the study; and
   - **(2)** any conclusions and recommendations of the Secretary.
+- **(e)** *Consideration of previous studies and reports* In preparing the study under subsection (a), the Secretary shall consider and may include information from previous studies and reports prepared by the National Park Service or other interested individuals or entities, as appropriate.

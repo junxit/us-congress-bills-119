@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8735
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 8735
@@ -26,3 +26,10 @@ American Sovereignty and Monterey Historic Military Site Study Act
 - 2026-05-12 — Introduced in House
 - 2026-05-12 — Referred to the House Committee on Natural Resources.
 - 2026-05-12 — Referred to the Subcommittee on Federal Lands.
+- 2026-05-21 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported (Amended) by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Federal Lands Discharged
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 808.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-920.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-920.
