@@ -35,4 +35,4 @@ Section 511 of the Rehabilitation Act of 1973 (29 U.S.C. 794g) is amended—
 
 ## § 3. Application
 
-The amendments made by this Act shall apply with respect to the employment of an individual on or after the date of enactment of this Act.
+The amendments made by section 2 shall apply with respect to the employment of an individual on or after the date of enactment of this Act.

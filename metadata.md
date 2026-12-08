@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8736
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 8736
@@ -16,10 +16,13 @@ Restoration of Employment Choice for Adults with Disabilities Act
 
 - Rep. Grothman, Glenn [R-WI-6] (G000576)
 
-## Cosponsors (2)
+## Cosponsors (5)
 
 - Rep. Wagner, Ann [R-MO-2] (W000812)
 - Rep. Owens, Burgess [R-UT-4] (O000086)
+- Rep. Fitzgerald, Scott [R-WI-5] (F000471)
+- Rep. Steil, Bryan [R-WI-1] (S001213)
+- Rep. Bergman, Jack [R-MI-1] (B001301)
 
 ## Committees (1)
 
@@ -30,3 +33,8 @@ Restoration of Employment Choice for Adults with Disabilities Act
 - 2026-05-12 — Introduced in House
 - 2026-05-12 — Introduced in House
 - 2026-05-12 — Referred to the House Committee on Education and Workforce.
+- 2026-05-21 — Committee Consideration and Mark-up Session Held
+- 2026-05-21 — Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 15.
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 813.
+- 2026-12-08 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-925.
+- 2026-12-08 — Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-925.
