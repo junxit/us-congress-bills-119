@@ -7,7 +7,7 @@ chamber: IN THE SENATE OF THE UNITED STATES
 
 # S. 5691
 
-> To authorize certain death-related commemorative uses of the Peace Corps seal, emblem, logo, and name.
+> To authorize certain death-related commemorative uses of the Peace Corps logo and name.
 
 ## § 1. Short title
 
@@ -26,4 +26,4 @@ Section 19 of the Peace Corps Act (22 U.S.C. 2518) is amended—
     - **(ii)** by striking “or emblem” and inserting “, emblem, or logo”;
   - **(B)** in paragraph (2), by striking “Whoever” and inserting “Except as provided in paragraph (3), whoever”; and
   - **(C)** by adding at the end the following:
-    > - **(3)** Notwithstanding paragraphs (1) and (2), the official seal, emblem, logo, and name of the Peace Corps may be used for death-related commemorative uses on any death announcement, gravestone, plaque, or other grave marker of any person who served as a volunteer or as an officer or employee of the Peace Corps, in accordance with such rules as may be prescribed by the Director.
+    > - **(3)** Notwithstanding paragraphs (1) and (2), the official logo and name of the Peace Corps may be used for death-related commemorative uses on any death announcement, gravestone, plaque, or other grave marker of any person who served as a volunteer or as an officer or employee of the Peace Corps, in accordance with such rules as may be prescribed by the Director.
