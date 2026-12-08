@@ -1,7 +1,7 @@
 ---
 measure: S. 1051
 congress: 119
-version: Referred in House
+version: Engrossed Amendment House
 ---
 
 # S. 1051
@@ -38,3 +38,16 @@ Historic Greenwood District—Black Wall Street National Monument Establishment 
 - 2025-05-26 — Received in the House.
 - 2026-09-10 — Referred to the House Committee on Natural Resources.
 - 2026-09-10 — Referred to the Subcommittee on Federal Lands.
+- 2026-09-16 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Federal Lands Discharged
+- 2026-12-08 — Considered under suspension of the rules. (consideration: CR H6585-6587)
+- 2026-12-08 — DEBATE - The House proceeded with forty minutes of debate on S. 1051.
+- 2026-12-08 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-08 — Mr. Westerman moved to suspend the rules and pass the bill, as amended.
+- 2026-12-08 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)
+- 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 811.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-923.
