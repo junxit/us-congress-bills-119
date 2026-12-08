@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8597
 congress: 119
-version: Introduced in House
+version: Reported in House
 derived: true
 ---
 
@@ -32,6 +32,6 @@ complete account of the bill's effect, which it is not.
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
 | — | amend | Section 47124(f)(2) of title 49, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
-| — | insert | in subparagraph (B), by inserting “and” after the semicolon; and | the bill names no machine-readable US Code section |
-| — | replace | by striking subparagraphs (C) through (E) and inserting the following: | the bill names no machine-readable US Code section |
+| — | insert | in subparagraph (C), by inserting “and” after the semicolon; and | the bill names no machine-readable US Code section |
+| — | replace | by striking subparagraphs (D) through (E) and inserting the following: | the bill names no machine-readable US Code section |
 | — | add-at-end | Section 48101(c) of title 49, United States Code, is amended by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
