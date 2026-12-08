@@ -32,6 +32,7 @@ In this Act:
   - **(4)** consult with interested Federal agencies, State or local governmental entities, Tribes, private and nonprofit organizations, or any other interested individuals; and
   - **(5)** identify cost estimates for any Federal acquisition, development, interpretation, operation, and maintenance associated with the alternatives.
 - **(c)** *Applicable Law* The study required under subsection (a) shall be conducted in accordance with section 100507 of title 54, United States Code, except that the study shall not consider any options that involve Federal acquisition of lands, interests in lands, or any other property related to the study area.
-- **(d)** *Report* Not later than 3 years after the date on which funds are first made available to carry out the study under subsection (a), the Secretary shall submit to the Committee on Natural Resources of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report that describes—
+- **(d)** *Consideration of previous studies and reports* In preparing the study under subsection (a), the Secretary shall consider and may include information from previous studies and reports prepared by the National Park Service or other interested individuals or entities, as appropriate.
+- **(e)** *Report* Not later than 3 years after the date on which funds are first made available to carry out the study under subsection (a), the Secretary shall submit to the Committee on Natural Resources of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report that describes—
   - **(1)** the results of the study; and
   - **(2)** any conclusions and recommendations of the Secretary.

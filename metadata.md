@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9148
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 9148
@@ -25,3 +25,11 @@ Scipio Jones House Assessment Act
 - 2026-06-04 — Introduced in House
 - 2026-06-04 — Introduced in House
 - 2026-06-04 — Referred to the House Committee on Natural Resources.
+- 2026-09-10 — Referred to the Subcommittee on Federal Lands.
+- 2026-09-16 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Federal Lands Discharged
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 809.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-921.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-921.
