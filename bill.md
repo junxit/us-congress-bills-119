@@ -1,7 +1,7 @@
 ---
 legis-num: H.R. 5645
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE HOUSE OF REPRESENTATIVES
 ---
 
@@ -31,7 +31,7 @@ In this Act:
 
 - **(a)** *Federal Clearinghouse*
   - **(1)** *Establishment*
-    - **(A)** *In general* Not later than 270 days after the date of enactment of this Act, the Secretary, in consultation with the Attorney General, the Executive Director of the White House Office of Faith-Based and Neighborhood Partnerships, and the head of any other agency the Secretary determines appropriate, shall establish within the Department a Federal Clearinghouse on Safety and Security Best Practices for Nonprofit Organizations, Faith-based Organizations, and Houses of Worship.
+    - **(A)** *In general* Not later than 270 days after the date of enactment of this Act, the Secretary, in consultation with the Attorney General, the White House Faith Office or any successor office, and the head of any other agency the Secretary determines appropriate, shall establish within the Department a Federal Clearinghouse on Safety and Security Best Practices for Nonprofit Organizations, Faith-based Organizations, and Houses of Worship.
     - **(B)** *Purpose* The Clearinghouse shall be the primary resource of the Federal Government to—
       - **(i)** educate and publish online best practices and recommendations for safety and security for nonprofit organizations, including faith-based organizations, and houses of worship; and
       - **(ii)** provide information relating to Federal grant programs available to nonprofit organizations, including faith-based organizations, and houses of worship.
@@ -44,7 +44,7 @@ In this Act:
       - **(iv)** *Qualification* To the maximum extent possible, any personnel assigned or detailed to the Clearinghouse under this subparagraph should be familiar with nonprofit organizations, including faith-based organizations, and houses of worship and with physical and online security measures to identify and prevent safety and security risks.
   - **(2)** *Clearinghouse contents*
     - **(A)** *Evidence-based tiers*
-      - **(i)** *In general* The Secretary, in consultation with the Attorney General, the Executive Director of the White House Office of Faith-Based and Neighborhood Partnerships, and the head of any other agency the Secretary determines appropriate, shall develop tiers for determining evidence-based best practices and recommendations that demonstrate a significant effect on improving safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.
+      - **(i)** *In general* The Secretary, in consultation with the Attorney General, the White House Faith Office or any successor office, and the head of any other agency the Secretary determines appropriate, shall develop tiers for determining evidence-based best practices and recommendations that demonstrate a significant effect on improving safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.
       - **(ii)** *Requirements* The tiers required to be developed under clause (i) shall—
         - **(I)** prioritize—
           - **(aa)** strong evidence from not fewer than 1 well-designed and well-implemented experimental study; and
@@ -68,7 +68,7 @@ In this Act:
         - **(I)** Clearinghouse data analytics;
         - **(II)** user feedback on the implementation of resources, best practices, and recommendations identified by the Clearinghouse; and
         - **(III)** any evaluations conducted regarding implementation of such best practices and recommendations;
-      - **(ii)** in coordination with the Faith-Based Security Advisory Council of the Department, the Department of Justice, the Executive Director of the White House Office of Faith-Based and Neighborhood Partnerships, and any other agency the Secretary determines appropriate—
+      - **(ii)** in coordination with the Faith-Based Security Advisory Council of the Department, the Department of Justice, the White House Faith Office or any successor office, and any other agency the Secretary determines appropriate—
         - **(I)** assess and identify Clearinghouse best practices and recommendations for which there are no resources available through Federal Government programs for implementation;
         - **(II)** provide feedback on the implementation of such best practices and recommendations; and
         - **(III)** propose additional best practices and recommendations for inclusion in the Clearinghouse; and
@@ -88,7 +88,7 @@ In this Act:
     - **(G)** Every Homeland Security Fusion Center.
     - **(H)** Every State or territorial Governor or other chief executive.
     - **(I)** The Committee on Homeland Security and Governmental Affairs and the Committee on the Judiciary of the Senate.
-    - **(J)** The Committee on Homeland Security and the Committee on the Judiciary of the House of Representatives.
+    - **(J)** The Committee on Transportation and Infrastructure, the Committee on Homeland Security, and the Committee on the Judiciary of the House of Representatives.
 - **(c)** *Federal grants and resources overview*
   - **(1)** *In general* To the extent practicable, the Secretary, when carrying out subsection (a)(2)(C), shall include a grants program overview on the website of the Clearinghouse that shall—
     - **(A)** be a location for all information regarding Federal grant programs that are open to nonprofit organizations, including faith-based organizations, and houses of worship for the purposes of safety and security;
