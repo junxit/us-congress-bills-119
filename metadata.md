@@ -1,7 +1,7 @@
 ---
 measure: S. 917
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 917
@@ -32,3 +32,5 @@ A bill to designate the facility of the United States Postal Service located at 
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul without amendment. Without written report.
 - 2026-09-14 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 575.
+- 2026-12-08 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6050; text: CR S6050)
+- 2026-12-08 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
