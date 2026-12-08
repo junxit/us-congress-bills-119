@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6869
 congress: 119
-version: Introduced in House
+version: Engrossed in House
 ---
 
 # H.R. 6869
@@ -25,3 +25,17 @@ To amend the Aamodt Litigation Settlement Act to modify a provision relating to 
 - 2025-12-18 — Introduced in House
 - 2025-12-18 — Introduced in House
 - 2025-12-18 — Referred to the House Committee on Natural Resources.
+- 2026-09-10 — Referred to the Subcommittee on Water, Wildlife and Fisheries.
+- 2026-09-16 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Water, Wildlife and Fisheries Discharged
+- 2026-12-08 — Considered under suspension of the rules. (consideration: CR H6584-6585)
+- 2026-12-08 — DEBATE - The House proceeded with forty minutes of debate on H.R. 6869.
+- 2026-12-08 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-08 — Mr. Westerman moved to suspend the rules and pass the bill.
+- 2026-12-08 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6584)
+- 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6584)
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 801.
+- 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-913.
+- 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-913.
