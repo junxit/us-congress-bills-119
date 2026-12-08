@@ -1,7 +1,7 @@
 ---
 legis-num: H.R. 1031
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE HOUSE OF REPRESENTATIVES
 ---
 
@@ -45,9 +45,10 @@ In this Act:
   - **(3)** *Acquisition of land*
     - **(A)** *In general* Subject to subparagraph (B), the Secretary may acquire land and interests in land located within the boundary of the National Historical Park by—
       - **(i)** donation;
-      - **(ii)** purchase with donated or appropriated funds; or
+      - **(ii)** purchase from a willing seller with donated or appropriated funds; or
       - **(iii)** exchange.
     - **(B)** *Limitation* Any land owned by the State or a political subdivision of the State may be acquired for inclusion in the National Historical Park only by donation.
+    - **(C)** *No use of condemnation or eminent domain* Land or interests in land may not be acquired by condemnation or eminent domain under this Act.
   - **(4)** *Management plan* Not later than 3 fiscal years after the date on which funds are made available to carry out this section, the Secretary, in consultation with the State, shall complete a general management plan for the National Historical Park in accordance with—
     - **(A)** section 100502 of title 54, United States Code; and
     - **(B)** any other applicable laws.
