@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7495
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 7495
@@ -16,13 +16,15 @@ To authorize the establishment of memorials to the Wisconsin infantry officers a
 
 - Rep. Fitzgerald, Scott [R-WI-5] (F000471)
 
-## Cosponsors (5)
+## Cosponsors (7)
 
 - Rep. Steil, Bryan [R-WI-1] (S001213)
 - Rep. Van Orden, Derrick [R-WI-3] (V000135)
 - Rep. Grothman, Glenn [R-WI-6] (G000576)
 - Rep. Tiffany, Thomas P. [R-WI-7] (T000165)
 - Rep. Wied, Tony [R-WI-8] (W000829)
+- Rep. Pocan, Mark [D-WI-2] (P000607)
+- Rep. Moore, Gwen [D-WI-4] (M001160)
 
 ## Committees (1)
 
@@ -33,3 +35,11 @@ To authorize the establishment of memorials to the Wisconsin infantry officers a
 - 2026-02-11 — Introduced in House
 - 2026-02-11 — Introduced in House
 - 2026-02-11 — Referred to the House Committee on Natural Resources.
+- 2026-09-10 — Referred to the Subcommittee on Federal Lands.
+- 2026-09-16 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported in the Nature of a Substitute by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Federal Lands Discharged
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 803.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-915.
+- 2026-12-08 — Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-915.
