@@ -1,7 +1,7 @@
 ---
 measure: S. 1377
 congress: 119
-version: Referred in House
+version: Reported in House
 derived: true
 ---
 

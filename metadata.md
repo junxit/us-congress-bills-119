@@ -1,7 +1,7 @@
 ---
 measure: S. 1377
 congress: 119
-version: Referred in House
+version: Reported in House
 ---
 
 # S. 1377
@@ -40,3 +40,10 @@ Theodore Roosevelt National Park Wild Horses Protection Act
 - 2026-06-15 — Received in the House.
 - 2026-09-10 — Referred to the House Committee on Natural Resources.
 - 2026-09-10 — Referred to the Subcommittee on Federal Lands.
+- 2026-09-16 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Federal Lands Discharged
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 812.
+- 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-924.
+- 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-924.
