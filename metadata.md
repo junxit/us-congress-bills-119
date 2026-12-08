@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8546
 congress: 119
-version: Introduced in House
+version: Reported in House
 ---
 
 # H.R. 8546
@@ -29,3 +29,11 @@ Pechanga Band of Indians Water Rights Settlement Technical Amendments Act
 - 2026-04-28 — Introduced in House
 - 2026-04-28 — Introduced in House
 - 2026-04-28 — Referred to the House Committee on Natural Resources.
+- 2026-09-10 — Referred to the Subcommittee on Water, Wildlife and Fisheries.
+- 2026-09-16 — Subcommittee Hearings Held
+- 2026-11-18 — Committee Consideration and Mark-up Session Held
+- 2026-11-18 — Ordered to be Reported by Unanimous Consent.
+- 2026-11-18 — Subcommittee on Water, Wildlife and Fisheries Discharged
+- 2026-12-08 — Placed on the Union Calendar, Calendar No. 806.
+- 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-918.
+- 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-918.
