@@ -11,8 +11,11 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 ## § 1. Leasing of certain deposits of minerals located within City of Carlsbad, New Mexico
 
-- **(a)** *In general* Notwithstanding the exclusion in the first section of the Mineral Leasing Act (30 U.S.C. 181) or the first sentence of section 3 of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 352) with respect to incorporated cities, towns, and villages, and subject to written consent provided by the City of Carlsbad, New Mexico, to the Secretary of the Interior, the Secretary may lease deposits of the minerals described in such section and such sentence that are located on covered land in accordance with the Mineral Leasing Act (30 U.S.C. 181 et seq.) or Mineral Leasing Act for Acquired Lands (30 U.S.C. 351 et seq.), as applicable, and any other applicable Federal mineral leasing law.
-- **(b)** *Definitions* In this section:
+- **(a)** *In general* Notwithstanding the exclusion in the first section of the Mineral Leasing Act (30 U.S.C. 181) with respect to incorporated cities, towns, and villages or the first sentence of section 3 of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 352) with respect to incorporated cities, towns, and villages, and subject to written consent provided by the City of Carlsbad, New Mexico, to the Secretary of the Interior, the Secretary may lease deposits of the minerals described in such section and such sentence that are located on covered land in accordance with the Mineral Leasing Act (30 U.S.C. 181 et seq.) or Mineral Leasing Act for Acquired Lands (30 U.S.C. 351 et seq.), as applicable, and any other applicable Federal mineral leasing law.
+- **(b)** *No surface occupancy* Each lease issued pursuant to subsection (a) shall include a no surface occupancy stipulation.
+- **(c)** *Bonding* As a condition of any lease issued pursuant to subsection (a) and prior to commencing operations pursuant to such a lease, the lessee or operator of such a lease shall provide financial assurances consistent with subpart 3104 of title 43, Code of Federal Regulations, as in effect on June 22, 2024.
+- **(d)** *Rule of construction* Nothing in this Act may be construed to exempt any activity conducted pursuant to a lease issued pursuant to subsection (a) from the requirements of any applicable Federal, State, Tribal, or local law or regulation concerning the protection of public health, safety, the environment, groundwater, or drinking water.
+- **(e)** *Definitions* In this section:
   - **(1)** *Acquired land* The term acquired land has the meaning given the term acquired lands in section 2 of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 351).
   - **(2)** *Covered land* The term covered land means land that—
     - **(A)** is—
