@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6685
 congress: 119
-version: Introduced in House
+version: Engrossed in House
 derived: true
 ---
 
@@ -26,18 +26,18 @@ to guess them.
 
 ### 26 U.S.C. § 414A
 
-> in the heading, by striking “and church plans” and inserting “church plans, and multiemployer plans”, and
+> in the heading, by striking “and church plans” and inserting “, church plans, and multiemployer plans”, and
 
 | | |
 |---|---|
 | Removed | `and church plans` |
-| Inserted | `church plans, and multiemployer plans` |
+| Inserted | `, church plans, and multiemployer plans` |
 
 ### 26 U.S.C. § 414A
 
-> by striking “or any church plan (within the meaning of section 414(e))” and inserting “any church plan (within the meaning of section 414(e)), or any multiemployer plan (as defined in section 414(f)).”.
+> by striking “or any church plan (within the meaning of section 414(e))” and inserting “, any church plan (within the meaning of section 414(e)), or any multiemployer plan (within the meaning of section 414(f))”.
 
 | | |
 |---|---|
 | Removed | `or any church plan (within the meaning of section 414(e))` |
-| Inserted | `any church plan (within the meaning of section 414(e)), or any multiemployer plan (as defined in section 414(f)).` |
+| Inserted | `, any church plan (within the meaning of section 414(e)), or any multiemployer plan (within the meaning of section 414(f))` |
