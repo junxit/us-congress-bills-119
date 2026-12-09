@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6869
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.R. 6869
@@ -40,3 +40,8 @@ To amend the Aamodt Litigation Settlement Act to modify a provision relating to 
 - 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-913.
 - 2026-12-08 — Reported by the Committee on Natural Resources. H. Rept. 119-913.
 - 2026-12-09 — Received in the Senate, read twice.
+- 2026-12-11 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402)
+- 2026-12-11 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-14 — Message on Senate action sent to the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
