@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9489
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 9489
@@ -143,3 +143,4 @@ GRACE for Military Survivors Act
 - 2026-12-08 — Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.
 - 2026-12-08 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)
 - 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)
+- 2026-12-09 — Received in the Senate, read twice.
