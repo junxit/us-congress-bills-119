@@ -1,7 +1,7 @@
 ---
 measure: S. 1175
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 1175
@@ -40,3 +40,5 @@ Small County PILT Parity Act
 - 2026-07-23 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-07-23 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-07-23 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 474.
+- 2026-12-09 — Passed Senate with an amendment by Voice Vote. (consideration: CR S6104-6105; text: CR S6104-6105)
+- 2026-12-09 — Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.
