@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1520
 congress: 119
-version: Engrossed Amendment Senate
+version: Engrossed Amendment House
 ---
 
 # H.R. 1520
@@ -81,3 +81,32 @@ Further Continuing Appropriations, Legislative Branch, Military Construction and
 - 2026-11-19 — Senate amendment agreed to: Amendment SA 7028 agreed to in Senate by Unanimous Consent.
 - 2026-11-19 — Senate amendment proposed (on the floor): Amendment SA 7028 proposed by Senator Moody.
 - 2026-11-19 — Senate amendment submitted
+- 2026-11-20 — Message on Senate action sent to the House.
+- 2026-12-09 — 
+- 2026-12-09 — 
+- 2026-12-09 — 
+- 2026-12-09 — 
+- 2026-12-09 — 
+- 2026-12-09 — Amendment SA 7051 proposed by Senator Thune. To improve the bill. (consideration: CR S6092)
+- 2026-12-09 — Amendment SA 7052 proposed by Senator Thune to Amendment SA 7051. To improve the bill. (consideration: CR S6092)
+- 2026-12-09 — Amendment SA 7053 proposed by Senator Thune. To improve the bill. (consideration: CR S6092)
+- 2026-12-09 — Amendment SA 7054 proposed by Senator Thune to Amendment SA 7053 (the instructions of the motion to refer). To improve the bill. (consideration: CR S6092)
+- 2026-12-09 — Amendment SA 7055 proposed by Senator Thune to Amendment SA 7054. To improve the bill. (consideration: CR S6092)
+- 2026-12-09 — Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)
+- 2026-12-09 — House agreed to Senate amendment with amendment pursuant to H. Res. 1689
+- 2026-12-09 — Measure laid before Senate by unanimous consent. (consideration: CR S6092)
+- 2026-12-09 — Message on House action received in Senate and at desk: House amendment to Senate amendment.
+- 2026-12-09 — Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 made in Senate. (CR S6092)
+- 2026-12-09 — Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) made in Senate. (CR S6092)
+- 2026-12-09 — Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)
+- 2026-12-09 — Resolving differences -- House actions: House agreed to Senate amendment with amendment pursuant to H. Res. 1689
+- 2026-12-09 — Senate amendment proposed (on the floor): Amendment SA 7051 proposed by Senator Thune.
+- 2026-12-09 — Senate amendment proposed (on the floor): Amendment SA 7052 proposed by Senator Thune to Amendment SA 7051.
+- 2026-12-09 — Senate amendment proposed (on the floor): Amendment SA 7053 proposed by Senator Thune.
+- 2026-12-09 — Senate amendment proposed (on the floor): Amendment SA 7054 proposed by Senator Thune to Amendment SA 7053 (the instructions of the motion to refer).
+- 2026-12-09 — Senate amendment proposed (on the floor): Amendment SA 7055 proposed by Senator Thune to Amendment SA 7054.
+- 2026-12-09 — Senate amendment submitted
+- 2026-12-09 — Senate amendment submitted
+- 2026-12-09 — Senate amendment submitted
+- 2026-12-09 — Senate amendment submitted
+- 2026-12-09 — Senate amendment submitted
