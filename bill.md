@@ -7,7 +7,7 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 # H.R. 8730
 
-> To prohibit the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of connected vehicles and related software and hardware associated with foreign adversaries.
+> To prohibit the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction into interstate commerce in the United States of motor vehicles and related software and hardware associated with foreign adversaries.
 
 ## § 1. Short title
 
@@ -17,9 +17,9 @@ This Act may be cited as the “Connected Vehicle Security Act of 2026”.
 
 Congress makes the following findings:
 
-- **(1)** The United States automotive industry is critical to the national economy, supporting millions of jobs, supply chains, and advanced manufacturing. The introduction of vehicles and components controlled by foreign adversaries threatens United States economic security, industrial competitiveness, and technological leadership.
-- **(2)** The People’s Republic of China has rapidly expanded its automotive manufacturing capacity and is increasingly targeting export markets. Despite having the largest market in the world, the People's Republic of China exports nearly 8,000,000 vehicles annually, approximately twice the volume exported by any other country, demonstrating the scale at which vehicles and components controlled by a foreign adversary may enter global markets, including the United States.
-- **(3)** Connected vehicles incorporate advanced information and communications technologies that collect, process, and transmit vast amounts of sensitive data, including geolocation, operational, and personal information, and are capable of being remotely accessed and controlled.
+- **(1)** The United States automotive industry is critical to the national economy, supporting millions of jobs, supply chains, and advanced manufacturing. The introduction of vehicles and components controlled by foreign adversaries threatens the industrial competitiveness and technological leadership of the United States.
+- **(2)** The People’s Republic of China has rapidly expanded its automotive manufacturing capacity and is increasingly targeting export markets. Despite having the largest market in the world, the People’s Republic of China exports nearly 8,000,000 vehicles annually, approximately twice the volume exported by any other country, demonstrating the scale at which vehicles and components controlled by a foreign adversary may enter global markets, including the United States.
+- **(3)** Motor vehicles incorporate advanced information and communications technologies that collect, process, and transmit vast amounts of sensitive data, including geolocation, operational, and personal information, and are capable of being remotely accessed and controlled.
 - **(4)** In Executive Order 13873 (50 U.S.C. 1701 note; relating to securing the information and communications technology and services supply chain), the President declared a national emergency with respect to the threat posed by foreign adversaries creating and exploiting vulnerabilities in information and communications technology and services.
 - **(5)** The access, control, or influence of vehicle connectivity systems or automated driving systems by foreign adversaries creates substantial economic and national security risks to the United States, including risks of surveillance, espionage, cyber intrusion, and disruption of critical infrastructure. Such risks fall within the scope of the national emergency described in Executive Order 13873 and pose an unacceptable threat to the security and resilience of the United States.
 
@@ -27,154 +27,337 @@ Congress makes the following findings:
 
 In this Act:
 
-- **(1)** *Automated driving system* The term automated driving system means hardware and software that, collectively, are capable of performing the entire dynamic driving task for a connected vehicle on a sustained basis, regardless of whether it is limited to a specific operational design domain.
-- **(2)** *Connected vehicle*
-  - **(A)** *In general* Except as provided by subparagraph (B), the term connected vehicle means a vehicle driven or drawn by mechanical power and manufactured primarily for use on public streets, roads, and highways, that—
-    - **(i)** integrates onboard networked hardware with automotive software systems to communicate via dedicated short-range communication, cellular telecommunications connectivity, satellite communication, or other wireless spectrum connectivity with any other network or device; or
-    - **(ii)** is designed, manufactured, or originally equipped to communicate via such methods, regardless of whether such capability is enabled, disabled, or removed at the time of importation, manufacture, sale, resale, or introduction of the vehicle into interstate commerce in the United States.
-  - **(B)** *Exclusion* The term connected vehicle does not include a vehicle operated only on a rail line.
-- **(3)** *Connected vehicle hardware* The term connected vehicle hardware means—
-  - **(A)** a vehicle connectivity system; and
-  - **(B)** vehicle connectivity system hardware.
-- **(4)** *Country of origin* The term country of origin, with respect to an item, means the country—
-  - **(A)** in which the item is manufactured; or
-  - **(B)** the government of which owns or controls, or has jurisdiction or direction over—
-    - **(i)** the entity manufacturing the item; or
-    - **(ii)** the entity supplying the item.
-- **(5)** *Covered country* The term covered country means—
-  - **(A)** the Democratic People's Republic of North Korea;
-  - **(B)** the People's Republic of China;
+- **(1)** *Appropriate congressional committees* The term appropriate congressional committees means—
+  - **(A)** the Committee on Commerce, Science, and Transportation of the Senate;
+  - **(B)** the Committee on Energy and Commerce of the House of Representatives;
+  - **(C)** the Committee on Ways and Means of the House of Representatives;
+  - **(D)** the Committee on Finance of the Senate;
+  - **(E)** the Committee on Banking, Housing, and Urban Affairs of the Senate; and
+  - **(F)** the Committee on Foreign Affairs of the House of Representatives.
+- **(2)** *Automated driving system* The term automated driving system means hardware and software that, collectively, are capable of performing the entire dynamic driving task for a motor vehicle on a sustained basis, regardless of whether the system is limited to a specific operational design domain.
+- **(3)** *Covered country* The term covered country means—
+  - **(A)** the Democratic People’s Republic of North Korea;
+  - **(B)** the People’s Republic of China;
   - **(C)** the Russian Federation; and
   - **(D)** the Islamic Republic of Iran.
-- **(6)** *Covered software* The term covered software—
-  - **(A)** means the software-based components installed in or on a connected vehicle, or designed to be installed in or on a connected vehicle, including application, middleware, and system software, executed by the primary processing unit or units of an item that directly enables the function of a vehicle connectivity system or automated driving system at the vehicle level; and
-  - **(B)** includes any machine-learning model or other artificial intelligence component that directly enables decisionmaking or control of an automated driving system at the vehicle level.
-- **(7)** *Electric vehicle* The term electric vehicle has the meaning given that term in section 3 of the Electric and Hybrid Vehicle Research, Development, and Demonstration Act of 1976 (15 U.S.C. 2502).
-- **(8)** *Importation* The term importation has the meaning given the term import in section 1001 of the Controlled Substances Import and Export Act (21 U.S.C. 951).
-- **(9)** *Resale*
-  - **(A)** *In general* The term resale, with respect to an item, means the transfer of ownership of the item by an individual or entity that acquired the item for the purpose of transfer in the ordinary course of business, and not for the use of or consumption by the individual or entity.
-  - **(B)** *Exclusion* The term resale does not include the transfer of a connected vehicle that was previously titled or registered to, and used by, a consumer or end-user or was acquired for bona fide use, lease, or operation by the individual or entity transferred the vehicle.
-- **(10)** *Safety equipment* The term safety equipment, with respect to a vehicle, means air bags, air bag inflators, and seatbelt systems.
-- **(11)** *Secretary* The term Secretary means the Secretary of Commerce, acting through the Under Secretary of Commerce for Industry and Security.
-- **(12)** *Transaction* The term transaction—
-  - **(A)** means any acquisition, importation, transfer, installation, dealing in, or use of any item subject to a prohibition under section 4(a), including ongoing activities, such as managed services, data transmission, software updates, repairs, or the platforming or data hosting of applications for consumer download; and
+- **(4)** *Covered software*
+  - **(A)** *In general* Except as provided in subparagraph (B), the term covered software means a software-based component, including any application, middleware, system software, and any machine-learning model or other artificial intelligence component, that is installed in or on a motor vehicle, or designed to be installed in or on a motor vehicle, and that is executed by the primary processing unit or units of an item that directly enables, at the vehicle level, the function of a vehicle connectivity system or automated driving system, including decision-making or control of an automated driving system.
+  - **(B)** *Exclusions* The term covered software does not include—
+    - **(i)** open-source software, unless that open-source software has been modified for proprietary purposes and not redistributed or shared; or
+    - **(ii)** software subcomponents that were designed, developed, manufactured, or supplied prior to March 17, 2026, as long as those software subcomponents are not maintained, augmented, or otherwise altered by a foreign entity of concern after March 17, 2026.
+- **(5)** *Electric vehicle battery* The term electric vehicle battery means a rechargeable battery designed to store and supply electrical energy for the propulsion of a hybrid or electric vehicle.
+- **(6)** *Foreign entity of concern* The term foreign entity of concern means—
+  - **(A)** any individual, wherever located, who—
+    - **(i)** acts as an agent, representative, or employee, or acts in any other capacity at the order, request, or under the direction or control, of a covered country or of a person whose activities are directly or indirectly supervised, directed, controlled, financed, or subsidized in whole or in majority part by a covered country; or
+    - **(ii)** is a citizen or resident of a covered country or a country controlled by a covered country, and is not a United States citizen or alien lawfully admitted for permanent residence in the United States; or
+  - **(B)** an entity—
+    - **(i)** with a principal place of business in, headquartered in, incorporated in, or otherwise organized under the laws of a covered country or a country controlled by a covered country;
+    - **(ii)** that is a subsidiary of an entity described in clause (i); or
+    - **(iii)** wherever organized or doing business, that is owned or controlled by a covered country, or that is subject to other circumstances, such as through participation in a partnership or joint venture or other formal or informal relationship, in which an individual described in subparagraph (A) or an entity described in clause (i), or a combination of such individuals or entities, possesses the power, direct or indirect, whether or not exercised, through—
+      - **(I)** ownership of a majority or a dominant minority of the total outstanding voting or financial interest in the entity, board representation, proxy voting, a special share, contractual arrangements, formal or informal arrangements to act in concert, or other means, to determine, direct, or decide important matters affecting the entity;
+      - **(II)** with respect to an entity that manufactures or designs a motor vehicle, ownership or control of—
+        - **(aa)** during the period beginning on the date of the enactment of this Act and ending on December 31, 2029, more than 20 percent of the total outstanding equity interest, voting interest, board representation, or other indicia of control; and
+        - **(bb)** on or after January 1, 2030, more than 15 percent of the total outstanding equity interest, voting interest, board representation, or other indicia of control;
+      - **(III)** with respect to an entity that manufactures, develops, designs, or supplies covered software, ownership or control of more than 25 percent of the total outstanding equity interest, voting interest, board representation, or other indicia of control; or
+      - **(IV)** with respect to an entity that manufactures or supplies vehicle connectivity system hardware, ownership or control of more than 25 percent of the total outstanding equity interest, voting interest, board representation, or other indicia of control.
+- **(7)** *Importation*
+  - **(A)** *In general* Except as provided by subparagraph (B), the term importation has the meaning given the term import in section 1001 of the Controlled Substances Import and Export Act (21 U.S.C. 951).
+  - **(B)** *Exclusion* The term importation does not include admission of an article from outside the United States into a foreign-trade zone established under the Act of June 18, 1934 (commonly known as the “Foreign Trade Zones Act”) (48 Stat. 998, chapter 590; 19 U.S.C. 81a et seq.) for storage pending further assembly in the foreign-trade zone or shipment to a foreign country.
+- **(8)** *Interstate commerce; manufacturer* The terms interstate commerce and manufacturer have the meanings given those terms in section 30102 of title 49, United States Code.
+- **(9)** *Low-speed vehicle* The term low-speed vehicle means a vehicle which meets the definition of a low-speed vehicle in section 571.3 of title 49, Code of Federal Regulations.
+- **(10)** *Motor vehicle*
+  - **(A)** *In general* Except as provided by subparagraph (B), the term motor vehicle means a vehicle driven or drawn by mechanical power and manufactured primarily for use on public streets, roads, and highways.
+  - **(B)** *Exclusion* The term motor vehicle does not include a vehicle operated only on a rail line.
+- **(11)** *Personal transportation vehicle* The term personal transportation vehicle—
+  - **(A)** means a vehicle that meets the requirements of ANSI/OPEI Z135-2020, Personal Transport Vehicles–Safety and Performance Specification; and
+  - **(B)** does not include a golf cart.
+- **(12)** *Resale*
+  - **(A)** *In general* The term resale, with respect to a vehicle, software, or hardware, means the transferring of ownership of the vehicle, software, or hardware by an individual or entity that acquired the vehicle, software, or hardware for the purpose of transfer in the ordinary course of business, and not for the use of or consumption by the individual or entity.
+  - **(B)** *Exclusion* The term resale does not include the transfer of a motor vehicle that was previously titled or registered to, and used by, a consumer or end-user or was acquired for bona fide use, lease, or operation by the individual or entity that was transferred the vehicle or by a dealer (as defined in section 30102(a) of title 49, United States Code).
+- **(13)** *Secretary* The term Secretary means the Secretary of Commerce.
+- **(14)** *Transaction* The term transaction—
+  - **(A)** means any acquisition, importation, transfer, installation, dealing in, or use of any vehicle, software, or hardware subject to a prohibition described in section 4(a), including ongoing activities, such as managed services, data transmission, software updates, repairs, or provision of platform services or data hosting of applications for consumer download; and
   - **(B)** includes—
-    - **(i)** any other transaction, the structure of which is designed or intended to evade or circumvent this Act; and
+    - **(i)** any other transaction, arrangement, practice, or course of conduct, the structure or purpose of which is designed or intended to evade or circumvent this Act; and
     - **(ii)** a class of transactions.
-- **(13)** *Vehicle connectivity system* The term vehicle connectivity system means a vehicle connectivity system hardware or covered software item installed in or on a connected vehicle, or designed to be installed in or on a connected vehicle, that directly enables the function of transmission, receipt, conversion, or processing of radio frequency communications at a frequency over 450 megahertz.
-- **(14)** *Vehicle connectivity system hardware* The term vehicle connectivity system hardware—
-  - **(A)** means software-enabled or programmable components that—
-    - **(i)** are installed in or on a connected vehicle or designed to be installed in or on a connected vehicle;
-    - **(ii)** are directly connected to a vehicle connectivity system; and
-    - **(iii)** directly enable the function of a vehicle connectivity system or are part of an item that directly enables the function of a vehicle connectivity system; and
-  - **(B)** includes—
-    - **(i)** microcontrollers, microcomputers or modules, systems on a chip, networking or telematics units, cellular modem/modules, Wi-Fi microcontrollers or modules, Bluetooth microcontrollers or modules, satellite communication systems, other wireless communication microcontrollers or modules, external antennas, digital signal processors, and field-programmable gate arrays;
-    - **(ii)** electronic systems integrated into a battery that directly enable or control the monitoring, management, security, or external communication of battery performance or operation, including any transmitter or interface component that performs such functions; and
-    - **(iii)** safety equipment.
+- **(15)** *Vehicle connectivity system* The term vehicle connectivity system means vehicle connectivity system hardware or a covered software item installed in or on a motor vehicle, or designed to be installed in or on a motor vehicle, that directly enables the function of transmission, receipt, conversion, or processing of radio frequency communications at a frequency over 450 megahertz.
+- **(16)** *Vehicle connectivity system hardware*
+  - **(A)** *In general* The term vehicle connectivity system hardware—
+    - **(i)** means software-enabled or programmable components that—
+      - **(I)** are installed in or on a motor vehicle or designed to be installed in or on a motor vehicle;
+      - **(II)** are directly connected to a vehicle connectivity system; and
+      - **(III)** directly enable the connectivity functions of a vehicle connectivity system or are part of an item that directly enables the function of a vehicle connectivity system; and
+    - **(ii)** includes—
+      - **(I)** microcontrollers, microcomputers or modules, systems on a chip, networking or telematics units, cellular modems or modules, Wi-Fi microcontrollers or modules, Bluetooth microcontrollers or modules, satellite communication systems, other wireless communication microcontrollers or modules, external antennas, digital signal processors, and field-programmable gate arrays; and
+      - **(II)** electronic systems integrated into an electric vehicle battery that directly enable or control the monitoring, management, security, or external communication of battery performance or operation, including any transmitter or interface component that performs such functions.
+  - **(B)** *Exclusion* The term vehicle connectivity system hardware does not include component parts that do not contribute to the connectivity function of vehicle connectivity system hardware, which may include items such as brackets, fasteners, plastics, passive electronics, diodes, field effect transistors, and bipolar junction transistors.
 
-## § 4. Prohibition on connected vehicles and other transactions that threaten economic or national security
+## § 4. Prohibition on motor vehicles and other transactions that threaten national security
 
 - **(a)** *Prohibitions*
-  - **(1)** *Connected vehicles* On and after January 1, 2027, the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of a connected vehicle is prohibited if—
-    - **(A)** the country of origin of the connected vehicle is a covered country or the connected vehicle is designed within a covered country, without regard to whether—
-      - **(i)** at the time of importation, sale, resale, or introduction, the vehicle is equipped with any covered software or connected vehicle hardware subject to a prohibition under paragraph (2) or (3); or
-      - **(ii)** any such covered software or connected vehicle hardware—
-        - **(I)** is removed from the vehicle before importation, sale, resale, or introduction; or
-        - **(II)** will be installed after importation, sale, resale, or introduction; or
-    - **(B)** the manufacturer of the connected vehicle is a joint venture, subsidiary, or other entity in which more than 15 percent of the equity interest, voting interest, board representation, or other indicia of control, whether directly or indirectly, is owned or controlled by an entity, or combination of entities, organized under the laws of, or with its principal place of business in, a covered country.
-  - **(2)** *Covered software* On and after January 1, 2027, the integration of covered software into a connected vehicle that is imported, manufactured, sold, resold, or introduced into interstate commerce into the United States is prohibited if—
-    - **(A)** the country of origin of the covered software is a covered country; or
-    - **(B)** the developer of the software—
-      - **(i)** is organized under the laws of, or has its principal place of business in, a covered country; or
-      - **(ii)** is a joint venture, subsidiary, or other entity in which more than 25 percent of the equity interest, voting interest, board representation, or other indicia of control, whether directly or indirectly, is owned or controlled by an entity, or combination of entities, described in clause (i).
-  - **(3)** *Connected vehicle hardware*
-    - **(A)** *In general* On and after January 1, 2030, the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of any connected vehicle hardware is prohibited if—
-      - **(i)** the country of origin of the hardware is a covered country; or
-      - **(ii)** the manufacturer of the hardware—
-        - **(I)** is organized under the laws of, or has its principal place of business in, a covered country; or
-        - **(II)** is a joint venture, subsidiary, or other entity in which more than 25 percent of the equity interest, voting interest, board representation, or other indicia of control, whether directly or indirectly, is owned or controlled by an entity, or combination of entities, described in subclause (I).
-    - **(B)** *Repair and warranty* The prohibition under subparagraph (A) shall not apply to connected vehicle hardware that is imported, manufactured, sold, resold, or introduced into interstate commerce in the United States for the purpose of repair or under warranty for a connected vehicle with a model year before model year 2030.
-  - **(4)** *Additional items* Subject to an applicable ruling or advisory opinion issued under subsection (d), a prohibition under paragraph (1), (2), or (3) applies with respect to a connected vehicle, covered software, or connected vehicle hardware, as the case may be, that is renamed, rebranded, restructured, or altered to circumvent the prohibition.
-  - **(5)** *Exception* The prohibitions under paragraphs (1), (2), and (3) shall not apply to the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of a connected vehicle, covered software, or connected vehicle hardware, as the case may be, for the sole purpose of testing and evaluation by an entity that—
-    - **(A)** is organized under the laws of a State in the United States;
-    - **(B)** does not have its principal place of business in a covered country; and
-    - **(C)** is not 25 percent or more, whether directly or indirectly, owned or controlled by an entity, or combination of entities, organized under the laws of, or with its principal place of business in, a covered country.
-- **(b)** *Related transactions*
-  - **(1)** *In general* The Secretary shall prescribe regulations, pursuant to section 553 of title 5, United States Code, to prohibit any specific transaction relating to connected vehicles, including the importation, sale, distribution, integration, or use of a connected vehicle, covered software, connected vehicle hardware, or any other item subject to a prohibition under subsection (a), that the Secretary determines poses an undue or unacceptable threat to the economic or national security of the United States.
-  - **(2)** *Notice* If the Secretary prohibits a transaction under paragraph (1), the Secretary shall deliver, by certified United States mail, to the parties to the transaction a notice of the prohibition that includes an identification, by name, of the specific item that the Secretary determines poses an undue or unacceptable threat to the economic or national security of the United States.
-- **(c)** *Authorizations*
+  - **(1)** *Motor vehicles* On and after January 1, 2027—
+    - **(A)** a foreign entity of concern may not manufacture, sell, offer for sale, resell, introduce or deliver for introduction in interstate commerce, or import into the United States, directly or through a subsidiary, joint venture, agent, dealer, or other affiliated or unaffiliated third party, any motor vehicle; and
+    - **(B)** no person may sell, offer for sale, resell, introduce or deliver for introduction into interstate commerce, or import into the United States, directly or through a subsidiary, joint venture, agent, dealer, or other affiliated or unaffiliated third party, any motor vehicle that is primarily designed or manufactured in a covered country or by a foreign entity of concern.
+  - **(2)** *Covered software* The integration of covered software into a motor vehicle that is imported, manufactured, sold, resold, or introduced into interstate commerce in the United States is prohibited if—
+    - **(A)** the motor vehicle into which the covered software is integrated was manufactured for model year 2027 or later; and
+    - **(B)**
+      - **(i)** the covered software is designed, developed, or manufactured in, or supplied from, a covered country; or
+      - **(ii)** the manufacturer, developer, designer, or supplier of the software is a foreign entity of concern.
+  - **(3)** *Vehicle connectivity system hardware*
+    - **(A)** *In general* On and after January 1, 2030, the integration of any vehicle connectivity system hardware into a motor vehicle that is imported, manufactured, sold, resold, or introduced into interstate commerce in the United States is prohibited if—
+      - **(i)** the hardware is manufactured in, or supplied from, a covered country; or
+      - **(ii)** the manufacturer or supplier of the hardware is a foreign entity of concern.
+    - **(B)** *Repair and warranty* The prohibition described in subparagraph (A) does not apply to vehicle connectivity system hardware that is—
+      - **(i)** integrated into a vehicle that is manufactured for a model year before model year 2030; or
+      - **(ii)** imported, manufactured, sold, resold, or introduced into interstate commerce in the United States for the purpose of repair, or under warranty, for a motor vehicle of a model year before model year 2030.
+  - **(4)** *Additional items* The prohibitions described in paragraphs (1), (2), and (3)(A) apply with respect to a motor vehicle, covered software, or vehicle connectivity system hardware, as the case may be, that is renamed, rebranded, restructured, or altered to circumvent the prohibition.
+  - **(5)** *Exceptions* The prohibitions described in paragraphs (1), (2), and (3)(A) do not apply to the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction into interstate commerce in the United States of a motor vehicle, covered software, or vehicle connectivity system hardware, as the case may be, for the sole purpose of testing and evaluation if—
+    - **(A)** in the case of a motor vehicle, the vehicle is not intended to be driven on public roads; or
+    - **(B)** in the case of a motor vehicle, covered software, or vehicle connectivity system hardware, the testing or evaluation is by—
+      - **(i)** an entity that—
+        - **(I)** is organized under the laws of a State in the United States;
+        - **(II)** does not have its principal place of business in a covered country; and
+        - **(III)** is not a foreign entity of concern; or
+      - **(ii)** a Federal agency.
+  - **(6)** *Treatment of individuals* For purposes of this subsection, a motor vehicle, covered software, or vehicle connectivity system hardware may not be considered to be designed, developed, manufactured in, or supplied by a foreign entity of concern based solely on the country of citizenship of 1 or more individuals who are employed by, contracted by, or otherwise similarly engaged in design, development, manufacturing, or supply activities through an entity that is not a foreign entity of concern.
+- **(b)** *Authorizations*
   - **(1)** *Issuance*
-    - **(A)** *In general* The Secretary, in consultation with the Secretary of Defense, the Secretary of Transportation, the Secretary of State, and the Secretary of Energy, may issue a general or specific authorization for the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of an item that would otherwise be subject to the prohibitions under subsection (a) if—
-      - **(i)** the Secretary determines, based on clear and convincing evidence and a written risk assessment, that the importation, manufacture, sale, resale, or introduction of the item does not pose, and is not reasonably likely to pose—
-        - **(I)** an undue risk of data exfiltration from, or remote manipulation or operation of, a connected vehicle;
-        - **(II)** a risk to critical infrastructure or the integrity of the industrial base of the United States; or
+    - **(A)** *In general* The Secretary may issue a general or specific authorization for the importation, manufacture, sale, offer for sale, resale, or introduction or delivery into interstate commerce in the United States of a motor vehicle, covered software, or vehicle connectivity system hardware that would otherwise be subject to a prohibition described in subsection (a) if—
+      - **(i)** the Secretary determines that the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction of the vehicle, software, or hardware does not pose, and is not reasonably likely to pose—
+        - **(I)** an undue risk of data exfiltration from, or remote manipulation or operation of, a motor vehicle;
+        - **(II)** a risk to critical infrastructure of the United States; or
         - **(III)** any other risk to the national security of the United States;
-      - **(ii)** not less than 60 days before the authorization takes effect, the Secretary submits to Congress a detailed written notification, including the determination under clause (i) and underlying analysis, including the written risk assessment; and
-      - **(iii)** during the 60-day period described in clause (ii), there is not enacted into law a joint resolution of disapproval with respect to the authorization of the item.
-    - **(B)** *Continued validity and modification and revocation of authorizations*
-      - **(i)** *Continued validity of existing authorizations* Except as provided by clauses (ii) and (iii), any general or specific authorization issued under subparagraph (A) or subpart D of part 791 of title 15, Code of Federal Regulations, before January 1, 2030, shall remain in effect until January 1, 2032, unless modified, suspended, or revoked under clause (ii).
-      - **(ii)** *Modification or revocation of general or specific authorizations* The Secretary may, at any time, modify, suspend, or revoke a general or specific authorization described in clause (i) if the Secretary—
-        - **(I)** determines that the authorization no longer satisfies the requirements of subparagraph (A)(i); and
-        - **(II)** provides the public with an opportunity to comment before modifying, suspending, or revoking the authorization.
-  - **(2)** *Publication of list of authorized items*
-    - **(A)** *In general* The Secretary shall publish, pursuant to section 553 of title 5, United States Code, and maintain a list of the items the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of which is authorized under paragraph (1). The initial such list shall be published not later than January 1, 2027.
-    - **(B)** *Inclusions*
-      - **(i)** *In general* To the extent possible, the Secretary shall include, in the list required by subparagraph (A), the manufacturer and product name for each item on the list.
-      - **(ii)** *Other identifying characteristics* When it is not possible to include, in the list required by subparagraph (A), the manufacturer and product name for an item, the Secretary shall provide technical criteria sufficient to enable the automotive industry and importers to determine without undue difficulty whether the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of an item is authorized under paragraph (1). In carrying out this clause, the Secretary shall protect intellectual property to the extent practicable.
-      - **(iii)** *Risk assessment* To the extent possible, the Secretary shall include, in the list required by subparagraph (A), a detailed explanation about why each item on the list does not pose an undue risk described in subparagraph (A) or (B) of paragraph (1).
-  - **(3)** *Requests for authorization* Not later than January 1, 2027, the Secretary shall establish a procedure pursuant to which an importer, manufacturer, supplier, or seller or reseller may seek the authorization under paragraph (1) of the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of an item described in subsection (a) that would otherwise be subject to the prohibitions under that subsection.
-- **(d)** *Rulings and advisory opinions*
-  - **(1)** *In general* Not later than January 1, 2027, the Secretary shall establish a procedure pursuant to which an importer, manufacturer, or seller or reseller may seek a binding ruling or advisory opinion with respect to whether—
-    - **(A)** the importation, manufacture, sale, resale, or introduction into interstate commerce in the United States of an item is or is not prohibited under this section; or
-    - **(B)** a connected vehicle, covered software, or connected vehicle hardware has been renamed, rebranded, restructured, or altered to circumvent the prohibitions under subsection (a).
-  - **(2)** *Timing* The Secretary shall issue a ruling or advisory opinion under paragraph (1) with respect to an item not later than 45 days after receiving an application supported by a reasonably clear description of the item.
+      - **(ii)** not later than 30 days after issuing an authorization under this subparagraph, the Secretary submits to the appropriate congressional committees a detailed written notification that—
+        - **(I)** includes the determination under clause (i) and the underlying analysis, including a written risk assessment, that supports such determination; and
+        - **(II)** redacts confidential business information and other sensitive proprietary information; and
+      - **(iii)** there is not enacted into law a joint resolution of disapproval with respect to the authorization.
+    - **(B)** *Authorizations in cases of passive ownership*
+      - **(i)** *In general* The Secretary shall issue a specific authorization for the importation, manufacture, sale, resale, offer for sale, or introduction or delivery for introduction into interstate commerce in the United States of a motor vehicle, covered software, or vehicle connectivity system hardware that would otherwise be prohibited under subsection (a) solely because an entity that develops, designs, manufactures, or supplies the vehicle, software, or hardware meets the criteria for being a foreign entity of concern described in subclause (II), (III), or (IV) of section 3(6)(B)(iii), if—
+        - **(I)** the Secretary determines, applying the standard set forth in section 240.13d-1(c)(1) of title 17, Code of Federal Regulations, that equity interests acquired and held without the purpose or effect of changing or influencing control of the entity (in this subparagraph referred to as “passive ownership interests”), without regard to whether such interests are subject to the Securities Exchange Act of 1934 (15 U.S.C. 78a et seq.), may not be counted toward the applicable ownership threshold, unless the holder of such interests acts as part of a group described in section 240.13d-5(b)(1) of such title and any member of such group has acquired or holds such interests with the purpose or effect of changing or influencing the control of the entity;
+        - **(II)** after excluding such interests, the entity does not exceed an applicable ownership or control threshold under section 3(6)(B)(iii);
+        - **(III)** the Secretary determines under subparagraph (A)(i) that the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction of the vehicle, software, or hardware does not pose, and is not reasonably likely to pose, a risk to the national security of the United States, including with respect to any opportunities for a holder of equity interests excluded under subclause (I) to exert formal or informal control, strategic influence, or leverage over the entity; and
+        - **(IV)** there is not enacted into law a joint resolution of disapproval with respect to the authorization.
+      - **(ii)** *Determinations required*
+        - **(I)** *In general* The Secretary shall make the determinations required by subclauses (I), (II), and (III) of clause (i) not later than 90 days after the date on which an entity files an application for an authorization under clause (i) and provides necessary documentation to demonstrate that the equity interests of the entity satisfy the requirements of such subclauses.
+        - **(II)** *Failure to make determinations* If the Secretary fails to make a determination required by subclauses (I), (II), and (III) of clause (i) during the period described in subclause (I) of this clause, the Secretary shall notify the appropriate congressional committees of that failure not later than 7 days after the date on which such period elapses.
+        - **(III)** *Exclusion* This clause does not apply in any case in which an entity that filed an application for an authorization under clause (i) has not made good faith efforts to provide prompt responses to inquiries or requests for additional information or materials from the Secretary that are necessary for consideration of the application.
+      - **(iii)** *Notification to Congress* Upon issuing an authorization under clause (i), the Secretary shall submit to the appropriate congressional committees a detailed written notification with respect to the authorization that—
+        - **(I)** includes a statement of the determinations required by subclauses (I), (II), and (III) of clause (i) and the underlying analysis that supports such determinations; and
+        - **(II)** redacts confidential business information and other sensitive proprietary information.
+      - **(iv)** *Continuing compliance* In the case of an entity that seeks or receives an authorization under clause (i)—
+        - **(I)** the Secretary shall certify, not less frequently than annually and as the Secretary determines appropriate, the continued compliance of the entity with the requirements of clause (i); and
+        - **(II)** the entity shall promptly notify the Secretary and submit a new certification of the continued compliance of the entity with such requirements if—
+          - **(aa)** after the last certification under subclause (I), any holder of passive ownership interests in the entity increases such interests held by such holder; or
+          - **(bb)** a person that did not hold passive ownership interests in the entity as of the last such certification acquires equity interests in the entity in an amount that exceeds 3 percent of the total equity interests of the entity.
+    - **(C)** *Authorizations in cases of CFIUS certifications for heavy-duty manufacturers*
+      - **(i)** *In general* The Secretary shall issue a specific authorization for the importation, manufacture, sale, offer for sale, resale, or introduction or delivery for introduction into interstate commerce in the United States of a motor vehicle that has a gross vehicle weight rating of more than 4,536 kilograms (10,000 pounds) that would otherwise be prohibited under subsection (a)(1)(A) solely because an entity that manufactures the motor vehicle meets the criteria for being a foreign entity of concern described in subclause (II) of section 3(6)(B)(iii), if—
+        - **(I)** within 2 years before the date of the enactment of this Act, the Committee on Foreign Investment in the United States has submitted a notice or report to the Department of Commerce and the appropriate congressional committees that states that there are no unresolved national security concerns with respect to the covered transaction to which the entity or a parent entity of the entity is a party, that is the subject of the notice or report pursuant to section 721(b)(3) of the Defense Production Act of 1950 (50 U.S.C. 4565(b)(3)); and
+        - **(II)** there is not enacted into law a joint resolution of disapproval with respect to the authorization.
+      - **(ii)** *Limitation* An authorization described in clause (i) shall apply only with respect to the prohibition described in subsection (a)(1)(A).
+      - **(iii)** *Continued compliance* In the case of an entity that receives an authorization described in clause (i), the Secretary shall certify, not less frequently than annually and as the Secretary determines appropriate, that changing circumstances have not caused the notice or report referred to in clause (i) to be modified, superseded, or revoked and the continued compliance of the entity with the requirements of clause (i).
+    - **(D)** *Limited authority for certain entities* The Secretary may not issue a general or specific authorization under subparagraph (A) to import, manufacture, sell, resell, offer for sale, or introduce or deliver for introduction into interstate commerce in the United States a motor vehicle otherwise subject to the prohibitions described in subsection (a)(1) to an entity with a principal place of business in, headquartered in, incorporated in, or otherwise organized under the laws of a covered country or that is a subsidiary or affiliate of such an entity, unless the entity—
+      - **(i)** is selling passenger vehicles in the United States as of the date of the enactment of this Act; and
+      - **(ii)** has been manufacturing passenger vehicles in the United States for not fewer than 5 years before such date of enactment.
+    - **(E)** *Continued validity and modification and revocation of authorizations*
+      - **(i)** *Continued validity of authorizations under regulations* Except as provided by clause (ii), any general or specific authorization issued under subpart D of part 791 of title 15, Code of Federal Regulations, before the date of the enactment of this Act shall remain in effect until the earlier of—
+        - **(I)** the date specified in the terms of the authorization; or
+        - **(II)** January 1, 2030.
+      - **(ii)** *Modification or revocation of general or specific authorizations* Notwithstanding clause (i), the Secretary may, at any time, modify, suspend, or revoke a general or specific authorization described in clause (i) or issued under subparagraph (A), (B), or (C) if the Secretary determines that the authorization no longer satisfies the requirements of subparagraph (A)(i), (B)(i), or (C)(i) and subparagraph (C)(iii), as applicable.
+      - **(iii)** *Publication required* Not later than January 1, 2027, the Secretary shall publish a list of all general or specific authorizations issued under subpart D of part 791 of title 15, Code of Federal Regulations, before the date of the enactment of this Act.
+  - **(2)** *Publication of authorizations*
+    - **(A)** *In general* The Secretary shall publish and maintain a list of all general and specific authorizations issued under paragraph (1) after the date of the enactment of this Act.
+    - **(B)** *Initial list* The initial list required by subparagraph (A) shall be published not later than January 1, 2027.
+    - **(C)** *Inclusions*
+      - **(i)** *In general* The Secretary shall include in the list required by subparagraph (A) the manufacturer and product name for the motor vehicles, covered software, and vehicle connectivity system hardware on the list.
+      - **(ii)** *Elements* The Secretary shall include in the list required by subparagraph (A)—
+        - **(I)** with respect to each authorization issued under paragraph (1)(A), a detailed explanation about why the motor vehicles, covered software, and vehicle connectivity system hardware on the list do not pose any of the risks described in clause (i) of such paragraph; and
+        - **(II)** with respect to each authorization issued under paragraph (1)(B), a detailed description of the analysis that supports the determinations made under subclauses (I) and (III) of clause (i) of such paragraph.
+  - **(3)** *Identification of trusted suppliers*
+    - **(A)** *In general* The Secretary shall create and maintain a list of trusted entities that supply motor vehicles, covered software, vehicle connectivity systems, and vehicle connectivity system hardware.
+    - **(B)** *Determination* The Secretary may determine an entity is a trusted entity for purposes of subparagraph (A) if the entity does not pose an undue or unacceptable national security risk.
+    - **(C)** *Explanation* The Secretary shall, upon the request of an entity not on the list of trusted entities under subparagraph (A), provide the entity with an explanation for the exclusion of the entity from the list.
+  - **(4)** *Protection of confidential business information* The Secretary shall establish a robust process to redact confidential business information and other sensitive information from publication in the lists required by paragraphs (1)(E)(iii) and (2).
+  - **(5)** *Procedures for authorization* Not later than January 1, 2027, the Secretary shall establish a procedure pursuant to which—
+    - **(A)** an importer, manufacturer, supplier, or seller or reseller may seek the authorization under paragraph (1) of the importation, manufacture, offer for sale, sale, resale, or introduction or delivery for introduction into interstate commerce in the United States of motor vehicles, covered software, or vehicle connectivity system hardware that would otherwise be subject to a prohibition described in subsection (a); and
+    - **(B)** the Secretary may issue such an authorization on the initiative of the Secretary.
+- **(c)** *Advisory opinions*
+  - **(1)** *In general* Not later than January 1, 2027, the Secretary shall establish a procedure pursuant to which an importer, manufacturer, or seller or reseller may seek an advisory opinion with respect to whether—
+    - **(A)** the importation, manufacture, sale, resale, offer for sale, or introduction or delivery for introduction into interstate commerce in the United States of a motor vehicle, covered software, or vehicle connectivity system hardware is or is not prohibited under subsection (a); or
+    - **(B)** a motor vehicle, covered software, or vehicle connectivity system hardware has been renamed, rebranded, restructured, or altered to circumvent the prohibitions described in subsection (a).
+  - **(2)** *Timing*
+    - **(A)** *In general* The Secretary shall issue an advisory opinion under paragraph (1) with respect to a motor vehicle, covered software, or vehicle connectivity system hardware not later than 45 days after the date on which the Secretary receives an application for such an advisory opinion that is supported by a reasonably clear description of the vehicle, software, or hardware, as the case may be.
+    - **(B)** *Failure to issue* If the Secretary fails to issue an advisory opinion within the 45-day period described in subparagraph (A), the Secretary shall notify the appropriate congressional committees of that failure not later than 7 days after the date on which such period elapses.
+    - **(C)** *Exclusion* This paragraph does not apply in any case in which an applicant under subparagraph (A) has not made good faith efforts to provide prompt responses to inquiries or requests for additional information or materials from the Secretary that are necessary for the consideration of the application.
   - **(3)** *Publication*
     - **(A)** *In general* The Secretary shall—
-      - **(i)** publish a list of the items for which the Secretary has issued rulings and advisory opinions under paragraph (1); and
-      - **(ii)** update that list not less frequently than annually.
-    - **(B)** *Prohibition on publication of identifying information* The Secretary shall not publish the name of, or other information that might reasonably identify, the party that requested the ruling or advisory opinion.
-  - **(4)** *Continued validity of existing rulings and opinions* Except as provided by paragraph (5), a ruling or advisory opinion issued under this subsection or subpart D of part 791 of title 15, Code of Federal Regulations, before January 1, 2027, shall remain in effect.
-  - **(5)** *Modification or revocation* The Secretary may modify, suspend, or revoke any binding ruling or advisory opinion issued under paragraph (1) or subpart D of part 791 of title 15, Code of Federal Regulations, with respect to an item at any time if the Secretary determines that the circumstances that led to the ruling or opinion have changed.
-- **(e)** *Declaration of conformity* The Secretary shall establish a process under which a person that imports, manufactures, sells, resells, or introduces into interstate commerce in the United States a connected vehicle or connected vehicle hardware is required to submit a declaration, to be known as a “declaration of conformity”, to the Secretary before importing, manufacturing, selling, reselling, or introducing the vehicle or hardware that certifies that the vehicle or hardware is not subject to a prohibition under subsection (a).
+      - **(i)** publish a list of all motor vehicles, covered software, and vehicle connectivity system hardware for which the Secretary has issued advisory opinions under paragraph (1); and
+      - **(ii)** update such list not less frequently than annually.
+    - **(B)** *Prohibition on publication of identifying information* The Secretary may not publish the name of, or other information that might reasonably identify, the party that requested the advisory opinion under paragraph (1).
+  - **(4)** *Continued validity of existing advisory opinions* Except as provided by paragraph (5), an advisory opinion issued under this subsection or subpart D of part 791 of title 15, Code of Federal Regulations, before January 1, 2027, shall remain in effect.
+  - **(5)** *Modification or revocation* The Secretary may modify, suspend, or revoke any advisory opinion issued under paragraph (1) or subpart D of part 791 of title 15, Code of Federal Regulations, at any time if the Secretary determines that the circumstances that led to the opinion have changed.
+- **(d)** *Declaration of conformity* The Secretary shall establish a process requiring a person, before importing, manufacturing, selling, offering for sale, reselling, or introducing or delivering for introduction into interstate commerce in the United States a motor vehicle, covered software, or vehicle connectivity system hardware, to submit to the Secretary a declaration, to be known as a “declaration of conformity”, that certifies that the vehicle, hardware, or incorporated covered software is not subject to a prohibition described in subsection (a).
+- **(e)** *Safe harbor* The Secretary shall prescribe regulations establishing a safe harbor period of 1 year during which a person may cure a violation of subsection (a) and civil penalties will not accrue with respect to the violation during such period if the person—
+  - **(1)** promptly upon discovery discloses the violation to the Bureau of Industry and Security and diligently undertakes all legally available remedial measures;
+  - **(2)** cooperates with the Bureau and provides all reasonably available information it is legally permitted to provide that the Secretary may require to verify the violation and the cure;
+  - **(3)** completes the cure within the period prescribed by the Secretary, including by submitting any corrected declaration of conformity or obtaining any authorization, ruling, or advisory opinion required by this section; and
+  - **(4)** did not engage in willful misconduct, knowing violation, fraud, material misrepresentation, or conduct intended to evade or circumvent this section.
 - **(f)** *Civil penalties*
-  - **(1)** *In general* The Secretary shall assess a civil penalty for each transaction that is a violation of a prohibition under subsection (a) in an amount that is not less than the greater of—
+  - **(1)** *In general* Except as provided by paragraph (3), the Secretary shall assess a civil penalty for each transaction that is a violation of a prohibition described in subsection (a) in an amount that is not less than the greater of—
     - **(A)** $1,500,000; or
-    - **(B)** five times the value of the transaction.
-  - **(2)** *Continuing violations* In the case of a violation that occurs on more than one day, each day on which the violation continues shall be treated as a separate violation.
-- **(g)** *Classified information* The Secretary may rely on classified information in carrying out this section, which may be submitted to a reviewing court ex parte and in camera.
-- **(h)** *Petitions for review* The filing in a court of a petition for review shall not stay the effectiveness of any action under this section unless ordered by the court.
+    - **(B)** 5 times the value of the transaction.
+  - **(2)** *Continuing violations* In the case of a violation that occurs on more than 1 day, each day on which the violation continues shall be treated as a separate violation.
+  - **(3)** *Exception* A civil penalty does not apply under paragraph (1) in a case in which an individual transports a vehicle into the United States in violation of a prohibition described in subsection (a) if—
+    - **(A)** the vehicle is owned, leased, rented, or otherwise in the possession of the individual for personal use; and
+    - **(B)** the individual does not know that the vehicle, or covered software or vehicle connectivity system hardware integrated into the vehicle, is subject to the prohibition.
+- **(g)** *Petitions for review* The filing in a court of a petition for review may not stay the effectiveness of any action under this section unless ordered by the court.
 
 ## § 5. Use of existing advisory bodies; interagency coordination
 
 - **(a)** *Use of existing advisory bodies*
-  - **(1)** *In general* In carrying out this Act, the Secretary may consult, as appropriate, with existing advisory committees of the Department of Transportation and other relevant Federal agencies, including the Advisory Committee on Automation in Transportation, on matters relating to connected vehicles and associated national security risks.
+  - **(1)** *In general* In carrying out this Act, the Secretary may consult, as appropriate, with existing advisory committees of the Department of Transportation and other relevant Federal agencies on matters relating to motor vehicles and associated national security risks.
   - **(2)** *Scope of consultation* Consultation under paragraph (1) may include consideration of—
-    - **(A)** risks relating to data security, cybersecurity, and supply chain integrity associated with connected vehicles;
+    - **(A)** risks relating to data security, cybersecurity, and supply chain integrity associated with motor vehicles;
     - **(B)** the effectiveness of authorities and regulations issued under this Act;
-    - **(C)** emerging technologies and threat vectors relevant to connected vehicle ecosystems; and
+    - **(C)** emerging technologies and threat vectors relevant to motor vehicle ecosystems; and
     - **(D)** recommendations made to the Secretary with respect to regulatory, enforcement, and policy measures to mitigate risks described in subparagraph (A).
-- **(b)** *Interagency coordination* In carrying out this Act, the Secretary may consult and coordinate, as appropriate, with the Federal Communications Commission and other relevant Federal agencies to ensure alignment with respect to the scope, timeline, and implementation of any prohibitions or restrictions issued under this Act, including to avoid duplicative, inconsistent, or conflicting regulatory requirements.
+- **(b)** *Interagency coordination* In carrying out this Act, the Secretary shall consult and coordinate, as appropriate, with the Federal Communications Commission and other relevant Federal agencies to ensure alignment with respect to the scope, timeline, and implementation of any prohibitions or restrictions under this Act, including to avoid duplicative, inconsistent, or conflicting regulatory requirements.
 
 ## § 6. Reports
 
-Not later than one year after the date of the enactment of this Act, and annually thereafter, the Secretary shall submit to Congress a report—
+Not later than 1 year after the date of the enactment of this Act, and annually thereafter, the Secretary shall submit to the appropriate congressional committees a report, which may contain a classified annex—
 
-- **(1)** describing activities carried out to enforce the prohibitions under section 4, including enforcement actions taken and resources utilized;
-- **(2)** providing a detailed accounting of items covered by such prohibitions during the 1-year period preceding submission of the report;
-- **(3)** explaining any exclusions, exemptions, or determinations made by the Secretary, including the rationale and criteria applied;
-- **(4)** assessing the effectiveness of such prohibitions in decreasing the threats to the economic and national security of the United States posed by connected vehicles;
-- **(5)** including metrics on enforcement, compliance rates, violations identified, penalties assessed, and any identified gaps or challenges; and
-- **(6)** making recommendations with respect to further decreasing such threats.
+- **(1)** describing activities carried out to enforce the prohibitions described in section 4(a), including enforcement actions taken and resources used;
+- **(2)** providing a detailed accounting of motor vehicles, covered software, and vehicle connectivity system hardware covered by such prohibitions during the 1-year period preceding submission of the report;
+- **(3)** explaining any exclusions, exemptions, or authorizations made by the Secretary, including the rationale and criteria applied;
+- **(4)** assessing national security risks posed by aftermarket vehicle connectivity system hardware for the purposes of vehicle repair and warranty;
+- **(5)** assessing the effectiveness of such prohibitions in decreasing the threats to the national security of the United States posed by motor vehicles;
+- **(6)** including metrics on enforcement, compliance rates, violations identified, penalties assessed, and any identified gaps or challenges;
+- **(7)** assessing national security risks posed by personal transportation vehicles and low-speed vehicles in connection with foreign entities of concern; and
+- **(8)** making recommendations with respect to further decreasing such threats.
 
-## § 7. Severability; regulatory continuity
+## § 7. Report on automotive supply chain resiliency and security
 
-- **(a)** *Severability* If any provision of this Act, or the application of such provision to any person or circumstance, is held to be invalid, the remainder of this Act, and the application of the remaining provisions to any person or circumstance, shall not be affected.
-- **(b)** *Restoration of prior regulations* If a court of competent jurisdiction enters a final judgment holding invalid or unenforceable a provision of this Act and supersedes regulations prescribed to carry out section 4, the Secretary may, notwithstanding any other provision of this Act, reissue or reinstate, in whole or in part, any similar regulations that were in effect on the day before the date of the enactment of this Act.
+- **(a)** *In general* Not later than 18 months after the date of the enactment of this Act, the Secretary shall submit to the appropriate congressional committees a report assessing the resilience and security of supply chains critical to the United States automotive sector.
+- **(b)** *Elements* The report required by subsection (a) may—
+  - **(1)** identify the segments, materials, components, and technologies within the automotive supply chain that are most dependent on a covered country;
+  - **(2)** assess the extent to which the dependencies identified under paragraph (1) pose significant risk to the economic or national security of the United States; and
+  - **(3)** recommend specific policies and measures to support the development and expansion of supply chains outside of covered countries for the dependencies identified under paragraph (2) that pose the most significant risk to the economic or national security of the United States.
+- **(c)** *Considerations* In identifying segments, materials, components, and technologies within the automotive supply chain under subsection (b)(1), the Secretary may consider—
+  - **(1)** safety equipment;
+  - **(2)** hardware or software that enables the transmission, receipt, conversion, or processing of automotive sensing (such as LiDAR, radar, video, or ultrawideband);
+  - **(3)** electric vehicle batteries;
+  - **(4)** smart glass, antenna glass, and other electronically controlled automotive glass that directly enables the transmission, receipt, conversion, or processing of radio frequency communications; and
+  - **(5)** any other segments, materials, components, technologies, hardware, or software identified by the Department of Commerce for consideration during the process of promulgating subpart D of part 791 of title 15, Code of Federal Regulations.
+- **(d)** *Use of existing information* In preparing the report required by subsection (a), the Secretary shall, to the maximum extent practicable, use existing analyses, assessments, reports, data, and other relevant information available to the Department of Commerce or another Federal department or agency to avoid unnecessary duplication of effort.
 
-## § 8. Interaction with regulations
+## § 8. Report on consumer education of defective Chinese air bags and air bag components
 
-- **(a)** *Rule of construction* Nothing in this Act shall be construed to prohibit, limit, or otherwise affect the authority of the Secretary of Commerce to implement or administer subpart D of part 791 of title 15, Code of Federal Regulations, as added by the final rule of the Bureau of Industry and Security entitled “Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles” (90 Fed. Reg. 5360).
-- **(b)** *Delayed implementation for software and hardware not covered by regulations* In the case of covered software and connected vehicle hardware that is subject to a prohibition under paragraph (2) or (3) of section 4(a) and is not subject to subpart D of part 791 of title 15, Code of Federal Regulations, as in effect on the day before the date of the enactment of this Act, the Secretary shall implement the prohibition under section 4(a) after January 1, 2030, and before January 1, 2032.
-- **(c)** *Treatment of prior exclusions*
-  - **(1)** *In general* Subject to paragraph (2), any exclusion or exception to a prohibition under subpart D of part 791 of title 15, Code of Federal Regulations, as in effect on the day before the date of the enactment of this Act, shall remain valid and shall apply to the prohibitions under section 4(a).
-  - **(2)** *Rulemaking* Beginning January 1, 2030, the Secretary shall conduct a rulemaking, pursuant to section 553 of title 5, United States Code, to determine whether exclusions or exceptions described in paragraph (1) should be continued, modified, or terminated for the purposes of this Act.
+- **(a)** *Definitions* In this section:
+  - **(1)** *Auction company* The term auction company means a person taking possession of a motor vehicle owned by another to sell at an auction.
+  - **(2)** *Dealer* The term dealer means a person that sold at least 5 motor vehicles during the prior 12 months to buyers that in good faith bought the vehicles other than for resale.
+  - **(3)** *Distributor* The term distributor means a person that sold at least 5 motor vehicles during the prior 12 months for resale.
+  - **(4)** *Passenger car* The term passenger car means a motor vehicle with motive power, except a low-speed vehicle, multipurpose passenger vehicle, motorcycle, or trailer, designed for carrying 10 persons or fewer.
+  - **(5)** *Title* The term title means the certificate of title or other document issued by the State indicating ownership.
+- **(b)** *In general* Not later than 1 year after the date of the enactment of this Act, the Secretary of Transportation shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Energy and Commerce of the House of Representatives a report identifying opportunities to inform buyers of passenger cars if the original air bag on the passenger car has been replaced and could have been replaced with a defective Chinese air bag or a defective Chinese air bag component.
+- **(c)** *Elements* The report required by subsection (b) shall do the following:
+  - **(1)** Identify sources of available information on the air bag deployment and replacement of a passenger car, such as a title, a vehicle history report, or other sources.
+  - **(2)** Determine which sellers of passenger cars, such as dealers, distributors, and auction companies, have access to available information identified under paragraph (1) and identify opportunities for passenger car sellers to inform potential buyers of information on the air bag deployment and replacement of passenger cars.
+  - **(3)** Identify options to encourage dealers, distributors, auction companies, and buyers to have passenger cars inspected to determine if an air bag was replaced with a defective air bag as identified by the National Highway Traffic Safety Administration.
+  - **(4)** Recommend specific actions that could be taken to notify potential buyers of passenger cars if the air bags of the passenger cars were replaced and could have air bag components identified as defective by the National Highway Traffic Safety Administration.
+- **(d)** *Coordination with other relevant agencies* In preparing the report required by subsection (b), the Secretary of Transportation shall, to the maximum extent practicable, coordinate with the Federal Trade Commission, the Department of Homeland Security, and any other Federal department or agency involved in identifying passenger cars with defective air bags or, more generally, informing buyers of passenger car components and conditions.
+
+## § 9. Study on foreign adversaries and United States automotive industry
+
+- **(a)** *Study required* The Secretary shall conduct a study on covered activity by manufacturers.
+- **(b)** *Elements* In conducting the study required by subsection (a), the Secretary shall assess the following:
+  - **(1)** The engagement of each manufacturer in any covered activity.
+  - **(2)** With respect to any covered activity described in paragraph (1):
+    - **(A)** Any adverse impact to the national security, economic competitiveness, or intellectual property protection of the United States resulting from such covered activity.
+    - **(B)** Any involvement by an entity controlled by a covered country that is a state-directed investment vehicle, including any military, political party, state-owned enterprise, sovereign wealth fund, or government-controlled investment vehicle.
+    - **(C)** Any transfer of technology relating to critical and emerging technology to any entity described in subparagraph (B) or a manufacturer controlled by a covered country.
+    - **(D)** Any operations or employees of the manufacturer in a covered country relating to such covered activity.
+    - **(E)** Any risks arising from the totality of commercial relationships with any entity controlled by a covered country, including cross-ownership, joint ventures, board and management interlocks, and other financial arrangements.
+- **(c)** *Consultation* In conducting the study required by subsection (a), the Secretary shall consult with the head of any relevant agency as determined by the Secretary.
+- **(d)** *Submission; publication* Not later than 2 years after the date of the enactment of this Act, the Secretary shall—
+  - **(1)** submit to the appropriate congressional committees a report on the study required by subsection (a); and
+  - **(2)** publish an unclassified report on a website of the Department of Commerce, except that the Secretary may not disclose confidential business information, trade secrets, or information the disclosure of which would reasonably be expected to harm the national security of the United States.
+- **(e)** *Definitions* In this section:
+  - **(1)** *Controlled by a covered country* The term controlled by a covered country means—
+    - **(A)** a person, wherever located, that is organized under the laws of, or that derives 50 percent or more of the annual revenue of the person in, a covered country;
+    - **(B)** a person described in subparagraph (A) that, individually or in combination with any other person described in subparagraph (A), in any year period, directly or indirectly possesses total outstanding equity interest, voting interest, board representation, or other indicia of control of at least—
+      - **(i)** 15 percent of an entity that manufactures or designs a motor vehicle in a covered country; or
+      - **(ii)** 25 percent of an entity that manufactures, develops, designs, or supplies covered software or vehicle connectivity system hardware in a covered country; or
+    - **(C)** a person that is directed or controlled by a person described in subparagraph (A) or (B).
+  - **(2)** *Covered activity* The term covered activity means any of the following commercial arrangements or agreements related to the manufacture of motor vehicles, vehicle connectivity system hardware, or covered software with respect to which at least 1 party is a covered country or a manufacturer controlled by a covered country:
+    - **(A)** Any ownership interest, direct or indirect, in a manufacturer.
+    - **(B)** Any commercial partnership, including a joint venture, subsidiary, or contract manufacturing agreement.
+    - **(C)** Any technology sharing agreement, including a research and development partnership or a licensing agreement.
+    - **(D)** Any investment by a manufacturer in a motor vehicle manufacturer or vehicle equipment manufacturer controlled by a covered country.
+  - **(3)** *Critical and emerging technology* The term critical and emerging technology means any of the following:
+    - **(A)** Advanced computing.
+    - **(B)** Advanced engineering materials.
+    - **(C)** Advanced and networked sensing and signature management.
+    - **(D)** Advanced manufacturing.
+    - **(E)** Artificial intelligence.
+    - **(F)** Clean energy generation and storage.
+    - **(G)** Data privacy, data security, and cybersecurity technology.
+    - **(H)** Highly automated, autonomous, and uncrewed Systems (UxS) and robotics.
+    - **(I)** Human-machine interfaces.
+    - **(J)** Integrated communication and networking technology.
+    - **(K)** Positioning, navigation, and timing (PNT) technology.
+    - **(L)** Quantum information and enabling technology.
+    - **(M)** Semiconductors and microelectronics.
+
+## § 10. Severability; regulatory continuity
+
+- **(a)** *Severability* If any provision of this Act, or the application of any such provision to any person or circumstance, is held to be invalid, the remainder of this Act, and the application of the remaining provisions to any person or circumstance, shall not be affected.
+- **(b)** *Restoration of prior regulations* If a court of competent jurisdiction enters a final judgment holding invalid or unenforceable a provision of this Act or any regulations prescribed to carry out section 4, the Secretary may, notwithstanding any other provision of this Act, reissue or reinstate, in whole or in part, any similar regulations that were in effect on the day before the date of the enactment of this Act.
+
+## § 11. Interaction with regulations
+
+- **(a)** *Rulemaking*
+  - **(1)** *Notice of proposed rulemaking* Not later than 90 days after the date of the enactment of this Act, the Secretary shall issue a notice of proposed rulemaking that modifies subpart D of part 791 of title 15, Code of Federal Regulations, to comply with the requirements described in this Act.
+  - **(2)** *Final rule* Not later than 1 year after the date of the enactment of this Act, the Secretary shall issue a final rule that modifies subpart D of part 791 of title 15, Code of Federal Regulations, to comply with the requirements described in this Act.
+  - **(3)** *Secretarial discretion* Notwithstanding subsection (f), the Secretary may issue a notice of proposed rulemaking that modifies subpart D of part 791 of title 15, Code of Federal Regulations to establish prohibitions and requirements applicable to motor vehicles with a gross vehicle weight rating greater than 4,536 kilograms (10,000 pounds) consistent with the authorities and requirements described in this Act and such prohibitions and requirements shall take effect not later than December 31, 2032.
+  - **(4)** *Administrative Procedure Act* The rulemaking requirements described in this subsection shall be subject to sections 551, 553 through 559, and 701 through 706 of title 5, United States Code.
+- **(b)** *Rule of construction* Nothing in this Act may be construed to prohibit, limit, or otherwise affect the authority of the Secretary of Commerce—
+  - **(1)** to implement or administer subpart D of part 791 of title 15, Code of Federal Regulations, as added by the final rule of the Bureau of Industry and Security entitled “Securing the Information and Communications Technology and Services Supply Chain: Connected Vehicles” (90 Fed. Reg. 5360);
+  - **(2)** under Executive Order 13873 (50 U.S.C. 1701 note; relating to securing the information and communications technology and services supply chain); or
+  - **(3)** under Executive Order 14034 (50 U.S.C. 1701 note; relating to protecting Americans’ sensitive data from foreign adversaries).
+- **(c)** *Delayed implementation for software not covered by regulations* In the case of covered software that is subject to a prohibition described in section 4(a)(2) and is not subject to subpart D of part 791 of title 15, Code of Federal Regulations, as in effect on the day before the date of the enactment of this Act, the Secretary may not implement the prohibition with respect to such covered software incorporated into motor vehicles before model year 2030.
+- **(d)** *Delayed implementation for hardware not covered by regulations* In the case of vehicle connectivity system hardware that is subject to a prohibition described in section 4(a)(3) and is not subject to subpart D of part 791 of title 15, Code of Federal Regulations, as in effect on the day before the date of the enactment of this Act, the Secretary may not implement the prohibition with respect to such vehicle connectivity system hardware incorporated into motor vehicles before model year 2032.
+- **(e)** *Delayed implementation for motor vehicles by existing United States manufacturers and operators*
+  - **(1)** *In general* Subject to paragraph (2), the prohibitions described in section 4(a)(1) do not apply with respect to a motor vehicle of a model year before model year 2030 that is manufactured, purchased pursuant to a master services agreement or other similar contract executed before the date of the enactment of this Act, or operated in a commercial fleet, by an entity that—
+    - **(A)** has been selling passenger vehicles or operating a commercial fleet of passenger vehicles in the United States for not fewer than 5 years before the date of the enactment of this Act; or
+    - **(B)** has been manufacturing passenger vehicles or operating a commercial fleet of passenger vehicles in the United States for not fewer than 5 years before such date of enactment.
+  - **(2)** *Compliance reporting*
+    - **(A)** *Report required* Any entity benefitting from the delayed implementation of the prohibitions described in section 4(a)(1) pursuant to this subsection shall submit to the Secretary, not less frequently than annually until such entity is in compliance with such section, a report outlining the plan of the entity to come into compliance by 2030.
+    - **(B)** *Treatment of report* The Secretary shall protect any report submitted under this paragraph as confidential business information, except as otherwise required by law.
+- **(f)** *Delayed implementation for certain motor vehicles* Except as provided in subsection (a)(3), in the case of motor vehicles with a gross vehicle weight rating greater than 4,536 kilograms (10,000 pounds)—
+  - **(1)** the prohibitions described in section 4(a)(2) and (3) shall not take effect until December 31, 2032; and
+  - **(2)** except with respect to importation, the prohibitions described in section 4(a)(1) shall not take effect until December 31, 2032.
+- **(g)** *Delayed implementation for certain hardware*
+  - **(1)** *In general* Pending any determination under paragraph (2), the Secretary may not implement the prohibition described in section 4(a)(3) with respect to vehicle connectivity system hardware described in section 3(16)(A)(ii)(II) and incorporated into motor vehicles before model year 2032.
+  - **(2)** *Determination* The Secretary may determine that an additional delay of the implementation of the prohibition described in section 4(a)(3) with respect to vehicle connectivity system hardware described in section 3(16)(A)(ii)(II) and incorporated into motor vehicles is necessary until model year 2034.
+  - **(3)** *Certification* In the case of a determination under paragraph (2), the Secretary shall certify to the appropriate congressional committees that the delay is necessary and not outweighed by any undue and unacceptable national security risk.
+- **(h)** *Treatment of prior exclusions*
+  - **(1)** *In general* Subject to paragraph (2), any exclusion or exception to a prohibition or definition under subpart D of part 791 of title 15, Code of Federal Regulations, as in effect on the day before the date of the enactment of this Act, shall remain valid and shall apply to the prohibitions described in section 4(a).
+  - **(2)** *Rulemaking* Beginning January 1, 2030, the Secretary shall conduct a rulemaking to determine whether exclusions or exceptions described in paragraph (1) should be continued, modified, or terminated for the purposes of this Act.
+- **(i)** *Treatment of existing authorizations*
+  - **(1)** *In general* Notwithstanding section 4(b)(1)(E)(i), an authorization that applies to a manufacturer of motor vehicles that has conducted manufacturing operations in the United States for not fewer than 5 years and has been selling passenger vehicles in the United States for not fewer than 20 years before September 1, 2026, granted by the Department of Commerce (including the Bureau of Industry and Security or the Office of Information and Communications Technology and Services) under subpart D of part 791 of title 15, Code of Federal Regulations, shall be treated as an authorization issued under section 4(b)(1)(A), to the extent covered by such authorization and for so long as such authorization remains in effect.
+  - **(2)** *Rule of construction* Nothing in this subsection may be construed to exempt a manufacturer described in paragraph (1) from any other prohibition or requirement described in this Act, including a prohibition or requirement relating to covered software, vehicle connectivity system hardware, or prohibited transactions.
+  - **(3)** *Publication and modification* An authorization described in paragraph (1) shall be subject to modification under clause (ii) of section 4(b)(1)(E) and publication under section 4(b)(2).
+
+## § 12. Sunset
+
+- **(a)** *In general* The prohibitions described in section 4(a) shall terminate on the date that is 15 years after the date of the enactment of this Act unless the Secretary—
+  - **(1)** determines, in consultation with the heads of relevant national security and intelligence agencies, that such prohibitions are necessary to prevent an undue or unacceptable threat that a covered country poses to the national security of the United States with respect to motor vehicles, covered software, or vehicle connectivity system hardware; and
+  - **(2)** submits to the appropriate congressional committees a written certification describing such determination not later than 1 year before such termination date.
+- **(b)** *Delay* If the Secretary determines under subsection (a) that the prohibitions described in section 4(a) are necessary as described in such subsection (a)—
+  - **(1)** the termination date described in subsection (a) shall be delayed for a 5-year period;
+  - **(2)** the delay may be extended for subsequent 5-year periods, if the Secretary determines for each such subsequent delay that such prohibitions are necessary as described in such subsection (a); and
+  - **(3)** in the event of any such subsequent delay, the Secretary shall submit to the appropriate congressional committees a written certification as described in subsection (a)(2).
+- **(c)** *Publication; comment period* Before making a determination under subsection (a) that the prohibitions described in section 4(a) are necessary as described in such subsection (a), the Secretary shall—
+  - **(1)** publish a notice of proposed determination in the Federal Register; and
+  - **(2)** provide a period of not fewer than 90 days for public comment.
+- **(d)** *Written determination* Not later than 1 year before the applicable termination date, the Secretary, in consultation with the heads of relevant national security and intelligence agencies, shall submit to the appropriate congressional committees a written determination on whether the prohibitions described in section 4(a) should be extended or allowed to expire, including the underlying analysis and risk assessment that supports that written determination.
