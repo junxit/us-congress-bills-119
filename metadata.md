@@ -1,7 +1,7 @@
 ---
 measure: H.R. 10443
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 10443
@@ -30,10 +30,11 @@ American Procurement Improvement Act of 2026
 - Rep. Vindman, Eugene Simon [D-VA-7] (V000138)
 - Rep. McDonald Rivet, Kristen [D-MI-8] (M001237)
 
-## Committees (2)
+## Committees (3)
 
 - House — Armed Services Committee
 - House — Oversight and Government Reform Committee
+- Senate — Homeland Security and Governmental Affairs Committee
 
 ## Actions
 
@@ -47,3 +48,4 @@ American Procurement Improvement Act of 2026
 - 2026-12-08 — Mr. Sessions moved to suspend the rules and pass the bill.
 - 2026-12-08 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6567-6569)
 - 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6567-6569)
+- 2026-12-09 — Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
