@@ -55,11 +55,11 @@ In this Act:
       - **(ii)** involve comprehensive safety and security measures, including threat prevention, preparedness, protection, mitigation, incident response, and recovery to improve the safety and security posture of nonprofit organizations, including faith-based organizations, and houses of worship upon implementation;
       - **(iii)** involve comprehensive safety and security measures, including preparedness, protection, mitigation, incident response, and recovery to improve the resiliency of nonprofit organizations, including faith-based organizations, and houses of worship from threats and incidents, including natural disasters, manmade disasters, or terrorist attacks or other threats;
       - **(iv)** include any evidence or research rationale supporting the determination of the Clearinghouse that the comprehensive safety and security measures under clauses (ii) and (iii) have been shown to have a significant effect on improving the safety and security of individuals who, at the time of any such threat or incident, are physically located in the place or building of a nonprofit organization, including a faith-based organization, or a house of worship, including—
-        - **(I)** findings and data from previous Federal, State, local, Tribal, territorial, private sector, and nongovernmental organization research centers relating to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship, including from targeted violence; and
+        - **(I)** findings and data from previous Federal, State, District of Columbia, local, Tribal, territorial, private sector, and nongovernmental organization research centers relating to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship, including from targeted violence; and
         - **(II)** other supportive evidence or findings relied upon by the Clearinghouse in determining best practices and recommendations to improve the safety and security posture of nonprofit organizations, including faith-based organizations, and houses of worship upon implementation; and
       - **(v)** include an overview of the available resources the Clearinghouse can provide to nonprofit organizations and houses of worship.
     - **(C)** *Additional information* The Clearinghouse shall maintain and make available a comprehensive index of all Federal grant programs for which nonprofit organizations, including faith-based organizations, and houses of worship are eligible, which shall include the performance metrics the recipient will be required to provide for each grant.
-    - **(D)** *Past recommendations* To the greatest extent practicable, the Clearinghouse shall identify and present, as appropriate, best practices and recommendations issued by Federal, State, local, Tribal, territorial, private sector, and nongovernmental organizations relevant to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.
+    - **(D)** *Past recommendations* To the greatest extent practicable, the Clearinghouse shall identify and present, as appropriate, best practices and recommendations issued by Federal, State, District of Columbia, local, Tribal, territorial, private sector, and nongovernmental organizations relevant to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.
     - **(E)** *Existing platform* The Secretary may establish and maintain the Clearinghouse on an online platform or a website that is in existence as of the date of enactment of this Act.
   - **(3)** *Assistance and training* The Secretary may produce and publish materials on the Clearinghouse to assist and train nonprofit organizations, including faith-based organizations, and houses of worship regarding the implementation of the best practices and recommendations under this subsection.
   - **(4)** *Continuous improvement*
@@ -86,9 +86,10 @@ In this Act:
     - **(E)** Every Protective Security Advisor.
     - **(F)** Every Federal Bureau of Investigation Joint Terrorism Task Force.
     - **(G)** Every Homeland Security Fusion Center.
-    - **(H)** Every State or territorial Governor or other chief executive.
-    - **(I)** The Committee on Homeland Security and Governmental Affairs and the Committee on the Judiciary of the Senate.
-    - **(J)** The Committee on Transportation and Infrastructure, the Committee on Homeland Security, and the Committee on the Judiciary of the House of Representatives.
+    - **(H)** The relevant representatives for the District of Columbia.
+    - **(I)** Every State or territorial Governor or other chief executive.
+    - **(J)** The Committee on Homeland Security and Governmental Affairs and the Committee on the Judiciary of the Senate.
+    - **(K)** The Committee on Transportation and Infrastructure, the Committee on Homeland Security, and the Committee on the Judiciary of the House of Representatives.
 - **(c)** *Federal grants and resources overview*
   - **(1)** *In general* To the extent practicable, the Secretary, when carrying out subsection (a)(2)(C), shall include a grants program overview on the website of the Clearinghouse that shall—
     - **(A)** be a location for all information regarding Federal grant programs that are open to nonprofit organizations, including faith-based organizations, and houses of worship for the purposes of safety and security;
@@ -97,16 +98,16 @@ In this Act:
     - **(D)** concurrent with the application period for any grant identified under subsection (a)(2)(C), provide information related to the required elements of grant applications to aid nonprofit organizations, including faith-based organizations, and houses of worship in meeting the eligibility criteria for Federal grants; and
     - **(E)** provide answers to frequently asked questions regarding the implementation of best practices and recommendations of the Clearinghouse and best practices for applying for a grant identified under subsection (a)(2)(C).
   - **(2)** *Provision of information relating to Federal grants and resources* Each Federal agency notified under subsection (b) shall provide to the Secretary or other appropriate point of contact for the Clearinghouse for inclusion in the Clearinghouse necessary information regarding any Federal grant programs or resources of the Federal agency that are available for nonprofit organizations, including faith-based organizations, and houses of worship.
-  - **(3)** *State grants and resources*
-    - **(A)** *In general* Any State notified under subsection (b) may provide to the Secretary or other appropriate point of contact for the Clearinghouse for inclusion in the Clearinghouse necessary information regarding any grant programs or resources of the State available for nonprofit organizations, including faith-based organizations, and houses of worship for the purposes of safety and security.
-    - **(B)** *Identification of resources* The Clearinghouse shall, to the extent practicable, identify for each State the following:
-      - **(i)** Each State agency responsible for safety and security of nonprofit organizations, including faith-based organizations, and houses of worship in the State, or any State that does not have such an agency designated.
+  - **(3)** *Grants and resources*
+    - **(A)** *In general* Any State, or the District of Columbia, notified under subsection (b) may provide to the Secretary or other appropriate point of contact for the Clearinghouse for inclusion in the Clearinghouse necessary information regarding any grant programs or resources of the State or the District of Columbia available for nonprofit organizations, including faith-based organizations, and houses of worship for the purposes of safety and security.
+    - **(B)** *Identification of resources* The Clearinghouse shall, to the extent practicable, identify for each State and the District of Columbia the following:
+      - **(i)** Each State or District of Columbia agency responsible for safety and security of nonprofit organizations, including faith-based organizations, and houses of worship in the State, or any State, or the District of Columbia, that does not have such an agency designated.
       - **(ii)** Any grant program that may be used for the purposes of implementing best practices and recommendations of the Clearinghouse.
       - **(iii)** Any resources or programs, including community prevention or intervention efforts, that may be used to assist in targeted violence and terrorism prevention.
 - **(d)** *Other resources* The Secretary shall, on the website of the Clearinghouse, include a separate section for other resources that shall provide a centralized list of all available points of contact from which a nonprofit organization, including a faith-based organization, or a house of worship may seek assistance in grant applications and in carrying out the best practices and recommendations of the Clearinghouse, including the following:
   - **(1)** A list of contact information to reach Department personnel to assist with grant-related questions.
   - **(2)** The applicable Agency contact information to connect houses of worship with Protective Security Advisors.
-  - **(3)** Contact information for all Department Fusion Centers, listed by State.
+  - **(3)** Contact information for all Department Fusion Centers, listed by State (and the District of Columbia).
   - **(4)** Information on the “If you See Something Say Something Campaign” of the Department.
   - **(5)** Any other appropriate contacts.
 - **(e)** *Rule of construction* Nothing in this section may be construed to create, satisfy, or waive any requirement under Federal civil rights laws, including—
