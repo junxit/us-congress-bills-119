@@ -17,7 +17,7 @@ This Act may be cited as the “Water Project Navigators Act”.
 
 In this Act:
 
-- **(1)** *Disadvantaged community* Except as otherwise defined by the Secretary of the Interior based on current methodologies, theThe term disadvantaged community means a community (including a city, town, county, or reasonably isolated and divisible segment of a larger municipality) with an annual median income that is less than the statewide annual median income for the State in which the community is located, according to the most recent decennial census.
+- **(1)** *Disadvantaged community* The term disadvantaged community means a community (including a city, town, county, or reasonably isolated and divisible segment of a larger municipality) with an annual median income that is less than the statewide annual median income for the State in which the community is located, according to the most recent decennial census.
 - **(2)** *Eligible entity* The term eligible entity means—
   - **(A)** a State;
   - **(B)** an Indian Tribe;
@@ -39,7 +39,7 @@ In this Act:
     - **(iv)** to reduce water supply-demand imbalances;
     - **(v)** to promote water recycling and other advanced water treatments to augment water supplies;
     - **(vi)** to improve management or delivery of water resources;
-    - **(vii)** to address risks to water infrastructure from weather-related events and climate changeweather- and climate-related events;
+    - **(vii)** to address risks to water infrastructure from weather- and climate-related events;
     - **(viii)** to provide or improve access to safe drinking water in communities that lack reliable access to adequate clean water supplies;
     - **(ix)** to promote investment in the economies of rural communities, Tribal communities, or disadvantaged communities through water projects;
     - **(x)** to enhance water-based recreational opportunities for the benefit of community members and the local recreational economy; or
@@ -70,13 +70,6 @@ In this Act:
       - **(ii)** any history of development of multi-benefit water projects by the eligible entity; and
       - **(iii)** any potential multi-benefit water projects identified to meet needs in the area to be served by the multi-benefit water project navigator that the eligible entity has not yet implemented due to lack of capacity.
     - **(B)** *Public comment* Before finalizing the criteria and guidelines developed under subparagraph (A), the Secretary shall make the criteria and guidelines available for public comment.
-  - **(2)** *Priority* In awarding grants or cooperative agreements under the Program, the Secretary shall prioritize applications from eligible entities that would directly serve Indian Tribes, disadvantaged communities, rural communities, and other eligible entities with limited resources and capacity to develop multi-benefit water projects, including—
-    - **(A)** applications from eligible entities—
-      - **(i)** with a demonstrated intent and ability to incorporate improvements to the condition of a natural feature or nature-based feature in multi-benefit water projects designed under the Program;
-      - **(ii)** with demonstrated support from multiple stakeholders, including Indian Tribes, representatives of irrigated agricultural production, hydroelectric production, municipal and industrial water users, local governments, community-based organizations, and nonprofit conservation organizations;
-      - **(iii)** that may promote job creation and retention in Tribal communities, disadvantaged communities, and rural communities; and
-      - **(iv)** with the capability to work in coordination with other projects that have been funded under, or help advance the objectives of, other Department of the Interior programs, including programs focused on drought resilience and watershed health; and
-    - **(B)** applications that address any other priorities that the Secretary determines to be appropriate.
   - **(2)** *Priority* In awarding grants or cooperative agreements under the Program, the Secretary shall prioritize applications from eligible entities that would directly serve Indian Tribes, disadvantaged communities, rural communities, and other eligible entities with limited resources and capacity to develop multi-benefit water projects, including applications from eligible entities—
     - **(A)** with a demonstrated intent and ability to incorporate improvements to the condition of a natural feature or nature-based feature in multi-benefit water projects designed under the Program;
     - **(B)** with demonstrated support from multiple stakeholders, including Indian Tribes, representatives of irrigated agricultural production, hydroelectric production, municipal and industrial water users, local governments, community-based organizations, and nonprofit conservation organizations;
@@ -104,11 +97,3 @@ In this Act:
     - **(B)** enhancing drought and ecosystem resilience; and
     - **(C)** supporting multi-benefit water project development and capacity building by disadvantaged communities, Indian Tribes, rural communities, and other eligible entities; and
   - **(2)** the benefits that the Program provides, including, to the maximum extent practicable, a quantitative analysis of the multiple benefits advanced under the Program.
-
-## § 4. Authorization of appropriations
-
-There is authorized to be appropriated to carry out this Act $15,000,000 for each of fiscal years 2027 through 2032, to remain available until expended.
-
-## § 4. Limitation on expenditures
-
-Not more than $15,000,000 of Federal funds may be expended in any 1 fiscal year to carry out this Act.
