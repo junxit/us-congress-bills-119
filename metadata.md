@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6685
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 6685
@@ -37,9 +37,10 @@ To amend the Internal Revenue Code of 1986 to establish an exception for multiem
 - Rep. Morrison, Kelly [D-MN-3] (M001234)
 - Rep. Fedorchak, Julie [R-ND-At Large] (F000482)
 
-## Committees (1)
+## Committees (2)
 
 - House — Ways and Means Committee
+- Senate — Finance Committee
 
 ## Actions
 
@@ -52,3 +53,4 @@ To amend the Internal Revenue Code of 1986 to establish an exception for multiem
 - 2026-12-08 — Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.
 - 2026-12-08 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)
 - 2026-12-08 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)
+- 2026-12-09 — Received in the Senate and Read twice and referred to the Committee on Finance.
