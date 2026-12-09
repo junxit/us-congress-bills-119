@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6869
 congress: 119
-version: Reported in House
+version: Received in Senate
 derived: true
 ---
 
