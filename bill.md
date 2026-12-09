@@ -7,7 +7,7 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 # H.R. 8597
 
-> To require the Administrator of the Federal Aviation Administration to acquire and install certified airborne position reference tools at air traffic control towers, and for other purposes.
+> To require the Administrator of the Federal Aviation Administration to acquire and install approved airborne position reference tools at certain air traffic control towers, and for other purposes.
 
 ## § 1. Short title
 

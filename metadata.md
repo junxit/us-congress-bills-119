@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8597
 congress: 119
-version: Reported in House
+version: Engrossed in House
 ---
 
 # H.R. 8597
@@ -38,3 +38,10 @@ Air Traffic Situational Awareness Enhancement Act
 - 2026-12-08 — Placed on the Union Calendar, Calendar No. 795.
 - 2026-12-08 — Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-907.
 - 2026-12-08 — Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-907.
+- 2026-12-09 — Considered under suspension of the rules. (consideration: CR H6691-6693)
+- 2026-12-09 — DEBATE - The House proceeded with forty minutes of debate on H.R. 8597.
+- 2026-12-09 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-09 — Mr. Graves moved to suspend the rules and pass the bill, as amended.
+- 2026-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6691)
+- 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+- 2026-12-09 — The title of the measure was amended. Agreed to without objection.
