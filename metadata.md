@@ -1,7 +1,7 @@
 ---
 measure: S. 432
 congress: 119
-version: Engrossed Amendment House
+version: Enrolled Bill
 ---
 
 # S. 432
@@ -41,3 +41,9 @@ Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Ac
 - 2026-12-09 — Mr. Westerman moved to suspend the rules and pass the bill, as amended.
 - 2026-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6705-6706)
 - 2026-12-09 — Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6705-6706)
+- 2026-12-10 — Message on House action received in Senate and at desk: House amendment to Senate bill.
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 432 by Unanimous Consent.
+- 2026-12-16 — Senate agreed to the House amendment to S. 432 by Unanimous Consent. (consideration: CR S6610)
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
