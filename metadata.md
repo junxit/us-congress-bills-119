@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1520
 congress: 119
-version: Engrossed Amendment House
+version: Enrolled Bill
 ---
 
 # H.R. 1520
@@ -16,7 +16,7 @@ Further Continuing Appropriations, Legislative Branch, Military Construction and
 
 - Rep. Cammack, Kat [R-FL-3] (C001039)
 
-## Cosponsors (29)
+## Cosponsors (33)
 
 - Rep. Dingell, Debbie [D-MI-6] (D000624)
 - Rep. Issa, Darrell [R-CA-48] (I000056)
@@ -46,12 +46,22 @@ Further Continuing Appropriations, Legislative Branch, Military Construction and
 - Rep. Magaziner, Seth [D-RI-2] (M001223)
 - Rep. Bacon, Don [R-NE-2] (B001298)
 - Rep. Garbarino, Andrew R. [R-NY-2] (G000597)
+- Sen. Sheehy, Tim [R-MT] (S001232)
+- Sen. Baldwin, Tammy [D-WI] (B001230)
+- Sen. Cassidy, Bill [R-LA] (C001075)
+- Sen. Grassley, Chuck [R-IA] (G000386)
 - Sen. Hassan, Margaret Wood [D-NH] (H001076)
 
 ## Committees (2)
 
 - House — Energy and Commerce Committee
 - Senate — Health, Education, Labor, and Pensions Committee
+
+## Recorded votes (3)
+
+- 2026-12-11 — [Senate 119-2-303](votes/senate-119-2-0303.md) — On the Cloture Motion — **Cloture Motion Agreed to** (85–14)
+- 2026-12-11 — [Senate 119-2-304](votes/senate-119-2-0304.md) — On the Motion — **Motion Agreed to** (70–25)
+- 2026-12-11 — [Senate 119-2-305](votes/senate-119-2-0305.md) — On the Motion — **Motion Agreed to** (82–14)
 
 ## Actions
 
@@ -110,3 +120,50 @@ Further Continuing Appropriations, Legislative Branch, Military Construction and
 - 2026-12-09 — Senate amendment submitted
 - 2026-12-09 — Senate amendment submitted
 - 2026-12-09 — Senate amendment submitted
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — 
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-11 — 
+- 2026-12-11 — 
+- 2026-12-11 — Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303. (CR S6351)
+- 2026-12-11 — Considered by Senate. (consideration: CR S6351-6352)
+- 2026-12-11 — Considered by Senate. (consideration: CR S6352)
+- 2026-12-11 — Considered by Senate. (consideration: CR S6352)
+- 2026-12-11 — Message on Senate action sent to the House.
+- 2026-12-11 — Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.
+- 2026-12-11 — Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.
+- 2026-12-11 — Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304. (CR S6393)
+- 2026-12-11 — Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.
+- 2026-12-11 — Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.
+- 2026-12-11 — Presented to President.
+- 2026-12-11 — Presented to President.
+- 2026-12-11 — Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.
+- 2026-12-11 — SA 7051 fell when the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) tabled.
+- 2026-12-11 — SA 7052 fell when SA 7051 fell.
+- 2026-12-11 — SA 7053 (the instructions of the motion to refer) fell when cloture invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.
+- 2026-12-11 — SA 7054 fell when SA 7053 fell.
+- 2026-12-11 — SA 7055 fell when SA 7054 fell.
+- 2026-12-11 — Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305. (consideration: CR S6393)
+- 2026-12-11 — Senate amendment submitted
+- 2026-12-11 — Senate amendment submitted
+- 2026-12-12 — Became Public Law No: 119-163.
+- 2026-12-12 — Became Public Law No: 119-163.
+- 2026-12-12 — Signed by President.
+- 2026-12-12 — Signed by President.
