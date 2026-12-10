@@ -1,7 +1,7 @@
 ---
 measure: S. 5224
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-8 amendatory instructions. 0 executed, 8 stated and not applied.
+6 amendatory instructions. 0 executed, 6 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -31,8 +31,6 @@ complete account of the bill's effect, which it is not.
 
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
-| — | add-at-end | in paragraph (3), by adding at the end the following new subparagraph: | the bill names no machine-readable US Code section |
-| — | add-at-end | by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
 | — | redesignate | by redesignating subparagraph (Y) as subparagraph (Z); and | the bill names no machine-readable US Code section |
 | — | insert | by inserting after subparagraph (X) the following: | the bill names no machine-readable US Code section |
 | — | strike | in clause (ii), by striking “or” at the end; | the bill names no machine-readable US Code section |

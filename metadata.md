@@ -1,7 +1,7 @@
 ---
 measure: S. 5224
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 5224
@@ -39,3 +39,8 @@ Runway SAFE-T Act
 - 2026-12-03 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-180.
 - 2026-12-03 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-180.
 - 2026-12-03 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 756.
+- 2026-12-10 — Held at the desk.
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6118-6119; text: CR S6118-6119)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-10 — Received in the House.
