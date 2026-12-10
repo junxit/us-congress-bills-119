@@ -1,7 +1,7 @@
 ---
 measure: S. 252
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 252
@@ -59,3 +59,9 @@ GOOD Act
 - 2026-12-10 — Senate amendment proposed (on the floor): Amendment SA 7068 proposed by Senator Johnson.
 - 2026-12-10 — Senate amendment submitted
 - 2026-12-10 — The committee substitute withdrawn by Unanimous Consent.
+- 2026-12-14 — Considered under suspension of the rules. (consideration: CR H7060-7061)
+- 2026-12-14 — DEBATE - The House proceeded with forty minutes of debate on S. 252.
+- 2026-12-14 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-14 — Mr. Timmons moved to suspend the rules and pass the bill.
+- 2026-12-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7060-7061)
+- 2026-12-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7060-7061)
