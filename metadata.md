@@ -1,7 +1,7 @@
 ---
 measure: S. 252
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 252
@@ -46,3 +46,16 @@ GOOD Act
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.
 - 2026-09-14 — Committee on Homeland Security and Governmental Affairs. Reported by Senator Paul with an amendment in the nature of a substitute. Without written report.
 - 2026-09-14 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 565.
+- 2026-12-10 — 
+- 2026-12-10 — Amendment SA 7068 agreed to in Senate by Unanimous Consent.
+- 2026-12-10 — Amendment SA 7068 proposed by Senator Johnson. In the nature of a substitute. (consideration: CR S6139-6140)
+- 2026-12-10 — Held at the desk.
+- 2026-12-10 — Measure laid before Senate by unanimous consent. (consideration: CR S6139-6140)
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6139-6140)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-10 — Received in the House.
+- 2026-12-10 — Senate amendment agreed to: Amendment SA 7068 agreed to in Senate by Unanimous Consent.
+- 2026-12-10 — Senate amendment proposed (on the floor): Amendment SA 7068 proposed by Senator Johnson.
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-10 — The committee substitute withdrawn by Unanimous Consent.
