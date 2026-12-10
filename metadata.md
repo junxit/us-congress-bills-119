@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7613
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 7613
@@ -16,7 +16,7 @@ ROTOR Act
 
 - Rep. Graves, Sam [R-MO-6] (G000546)
 
-## Cosponsors (87)
+## Cosponsors (99)
 
 - Rep. Larsen, Rick [D-WA-2] (L000560)
 - Rep. Rogers, Mike D. [R-AL-3] (R000575)
@@ -105,6 +105,18 @@ ROTOR Act
 - Rep. Lawler, Michael [R-NY-17] (L000599)
 - Rep. Huizenga, Bill [R-MI-4] (H001058)
 - Rep. Thompson, Mike [D-CA-4] (T000460)
+- Sen. Cantwell, Maria [D-WA] (C000127)
+- Sen. Moran, Jerry [R-KS] (M000934)
+- Sen. Duckworth, Tammy [D-IL] (D000622)
+- Sen. Budd, Ted [R-NC] (B001305)
+- Sen. Warnock, Raphael G. [D-GA] (W000790)
+- Sen. Capito, Shelley Moore [R-WV] (C001047)
+- Sen. Blumenthal, Richard [D-CT] (B001277)
+- Sen. Sheehy, Tim [R-MT] (S001232)
+- Sen. Welch, Peter [D-VT] (W000800)
+- Sen. Curtis, John R. [R-UT] (C001114)
+- Sen. Blunt Rochester, Lisa [D-DE] (B001303)
+- Sen. Warner, Mark R. [D-VA] (W000805)
 
 ## Committees (3)
 
@@ -143,3 +155,15 @@ ROTOR Act
 - 2026-04-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110). (text: CR H2856-2870)
 - 2026-04-14 — The title of the measure was amended. Agreed to without objection.
 - 2026-04-15 — Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
+- 2026-12-10 — 
+- 2026-12-10 — Amendment SA 7070 agreed to in Senate by Unanimous Consent.
+- 2026-12-10 — Amendment SA 7070 proposed by Senator Moran for Senator Cruz. In the nature of a substitute. (consideration: CR S6140)
+- 2026-12-10 — Measure laid before Senate by unanimous consent. (consideration: CR S6140)
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S6328-6346)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.
+- 2026-12-10 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-10 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-10 — Senate amendment agreed to: Amendment SA 7070 agreed to in Senate by Unanimous Consent.
+- 2026-12-10 — Senate amendment proposed (on the floor): Amendment SA 7070 proposed by Senator Moran for Senator Cruz.
+- 2026-12-10 — Senate amendment submitted
