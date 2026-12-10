@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2290
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 2290
@@ -86,3 +86,15 @@ World War II Women's Memorial Location Act
 - 2025-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)
 - 2025-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5082)
 - 2025-12-10 — Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-12-10 — 
+- 2026-12-10 — Amendment SA 7061 agreed to in Senate by Unanimous Consent.
+- 2026-12-10 — Amendment SA 7061 proposed by Senator Cramer for Senator King. To provide for congressional approval of the final site and design of the commemorative work. (consideration: CR S6117-6118)
+- 2026-12-10 — Measure laid before Senate by unanimous consent. (consideration: CR S6117-6118)
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Passed Senate with amendments by Unanimous Consent. (text: CR S6117-6118)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.
+- 2026-12-10 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-10 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-10 — Senate amendment agreed to: Amendment SA 7061 agreed to in Senate by Unanimous Consent.
+- 2026-12-10 — Senate amendment proposed (on the floor): Amendment SA 7061 proposed by Senator Cramer for Senator King.
+- 2026-12-10 — Senate amendment submitted

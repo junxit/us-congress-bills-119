@@ -1,25 +1,26 @@
 ---
 legis-num: H.R. 2290
 congress: 119th CONGRESS
-session: 1st Session
-chamber: IN THE SENATE OF THE UNITED STATES
+session: 2d Session
+chamber: In the Senate of the United States,
 ---
 
 # H.R. 2290
 
-> To provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes.
+That the bill from the House of Representatives (H.R. 2290) entitled “An Act to provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes.”, do pass with the following
 
-## § 1. Short title
-
-This Act may be cited as the “World War II Women's Memorial Location Act”.
+*(1)Strike section 2 and insert the following:*
 
 ## § 2. Location of commemorative work
 
-Notwithstanding section 8908(c) of title 40, United States Code, the commemorative work to commemorate the commitment and service of the women who worked on the home front during World War II authorized by section 702 of division DD of the Consolidated Appropriations Act, 2023 (40 U.S.C. 8903 note; Public Law 117–328), may be located within—
+Notwithstanding section 8908(c) of title 40, United States Code, the commemorative work to commemorate the commitment and service of the women who worked on the home front during World War II authorized by section 702 of division DD of the Consolidated Appropriations Act, 2023 (40 U.S.C. 8903 note; Public Law 117–328), shall be located within the Reserve.
 
-- **(1)** Area I, as depicted on the map entitled “Commemorative Areas Washington, DC and Environs”, numbered 869/86501 B, and dated June 24, 2003; or
-- **(2)** the Reserve.
+*(2)Redesignate section 3 as section 4*
 
-## § 3. Definitions
+*(3)Insert after section 2 the following:*
 
-In this Act, the term “Reserve” has the meaning given such term in section 8902(a)(3) of title 40, United States Code.
+## § 3. Congressional approval of final site and design
+
+- **(a)** *In general* Site preparation for, and construction of, the commemorative work described in section 2 may not commence until the date of enactment of an Act of Congress approving the final site and design of the commemorative work, as approved by the Secretary of the Interior, the National Capital Planning Commission, and the Commission of Fine Arts, in accordance with chapter 89 of title 40, United States Code.
+- **(b)** *Construction permit* The Secretary of the Interior or the Administrator of General Services, as appropriate, may not issue a permit for the construction of the commemorative work described in section 2 under section 8906 of title 40, United States Code, before the date of enactment of the Act described in subsection (a).
+- **(c)** *Notification* Not later than 30 days after the date on which the final site and design of the commemorative work described in section 2 are approved by the Secretary of the Interior, the National Capital Planning Commission, and the Commission of Fine Arts, in accordance with chapter 89 of title 40, United States Code, the Secretary of the Interior or the Administrator of General Services, as appropriate, shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives a description of the approved final site and design.
