@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2306
 congress: 119
-version: Reported to Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 2306
@@ -58,3 +58,6 @@ Adams Memorial-Great American Heroes Act
 - 2026-11-12 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-11-12 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-11-12 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 713.
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6117; text: CR S6117)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
