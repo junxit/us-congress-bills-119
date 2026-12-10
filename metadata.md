@@ -1,7 +1,7 @@
 ---
 measure: S. 380
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 380
@@ -44,3 +44,11 @@ Rural Obstetrics Readiness Act
 - 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6124-6125; text of amendment in the nature of a substitute: CR S6125)
 - 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
 - 2026-12-10 — Received in the House.
+- 2026-12-14 — Considered under suspension of the rules. (consideration: CR H7114-7116)
+- 2026-12-14 — DEBATE - The House proceeded with forty minutes of debate on S. 380.
+- 2026-12-14 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-14 — Mr. Guthrie moved to suspend the rules and pass the bill.
+- 2026-12-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7114)
+- 2026-12-14 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7114)
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
