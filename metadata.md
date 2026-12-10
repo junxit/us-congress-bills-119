@@ -1,7 +1,7 @@
 ---
 measure: S. 380
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 380
@@ -39,3 +39,8 @@ Rural Obstetrics Readiness Act
 - 2026-07-28 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-07-28 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-07-28 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 525.
+- 2026-12-10 — Held at the desk.
+- 2026-12-10 — Message on Senate action sent to the House.
+- 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6124-6125; text of amendment in the nature of a substitute: CR S6125)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-10 — Received in the House.
