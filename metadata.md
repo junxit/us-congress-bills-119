@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8409
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 8409
@@ -58,3 +58,4 @@ Post-Disaster Protection Act
 - 2026-12-09 — Mr. Gallagher moved to suspend the rules and pass the bill.
 - 2026-12-09 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6699)
 - 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+- 2026-12-10 — Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
