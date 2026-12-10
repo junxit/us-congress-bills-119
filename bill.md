@@ -15,4 +15,10 @@ This Act may be cited as the “Supersonic Aviation Modernization Act”.
 
 ## § 2. Allowing for the operation of civil supersonic flight
 
-Not later than 1 year after the date of enactment of this section, the Administrator of the Federal Aviation Administration shall issue or revise such regulations, such as section 91.817 of part 14, Code of Federal Regulations, as are necessary to allow for the operation of civil aircraft (as defined in section 40102(16) of title 49, United States Code) without special authorization within the national airspace system at a Mach number greater than 1 so long as the aircraft is operated in such a manner that no sonic boom reaches the ground in the United States.
+- **(a)** *In general* Not later than 2 years after the date of enactment of this section, the Administrator of the Federal Aviation Administration (in this section referred to as the “Administrator”) shall issue a final rule to create a noise-based certification standard for the operation of civil supersonic aircraft.
+- **(b)** *Requirements* In issuing the final rule under subsection (a), the Administrator shall do the following:
+  - **(1)** Consult with the Administrator of the National Aeronautics and Space Administration.
+  - **(2)**
+    - **(A)** Establish standards specifying that acceptable levels of takeoff and landing noise for operations authorized under subsection (a) shall not exceed takeoff and landing noise levels required for subsonic aircraft currently in operation as of the date of enactment of this section.
+    - **(B)** Specify a process for periodically reviewing and updating the standards under subparagraph (A) to reflect future advances in aircraft noise reduction technology and relevant regulatory and international standards changes, as determined by the Administrator.
+  - **(3)** Establish a process to periodically review and update the standard established under subsection (a), as appropriate, to reflect advances in aircraft noise reduction technology, research and testing concerning the impacts of sonic booms and acceptable levels of sound, and relevant regulatory changes, as determined by the Administrator.
