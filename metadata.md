@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9416
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 9416
@@ -53,3 +53,4 @@ Ocmulgee Mounds National Park Redesignation Act
 - 2026-12-09 — Mr. Westerman moved to suspend the rules and pass the bill, as amended.
 - 2026-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6708-6709)
 - 2026-12-09 — Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6708-6709)
+- 2026-12-10 — Received in the Senate, read twice.
