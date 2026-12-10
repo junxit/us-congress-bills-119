@@ -1,7 +1,7 @@
 ---
 measure: S. 2378
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-8 amendatory instructions. 0 executed, 8 stated and not applied.
+5 amendatory instructions. 0 executed, 5 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -31,9 +31,6 @@ complete account of the bill's effect, which it is not.
 
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
-| — | amend | Section 44923(h) of title 49, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
-| — | redesignate | by redesignating subsection (i) as subsection (j); and | the bill names no machine-readable US Code section |
-| — | insert | by inserting after subsection (h) the following new subsection (i): | the bill names no machine-readable US Code section |
 | — | amend | Section 44923(h) of title 49, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
 | — | redesignate | by redesignating subsection (i) as subsection (j); and | the bill names no machine-readable US Code section |
 | — | insert | by inserting after subsection (h) the following new subsection (i): | the bill names no machine-readable US Code section |
