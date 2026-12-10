@@ -1,7 +1,7 @@
 ---
 measure: S. 4573
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 4573
@@ -35,3 +35,5 @@ Regional Great Lakes Partnership Act of 2026
 - 2026-11-30 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-169.
 - 2026-11-30 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-169.
 - 2026-11-30 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 736.
+- 2026-12-10 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151; text of amendment in the nature of a substitute: CR S6151)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
