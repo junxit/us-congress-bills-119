@@ -2,7 +2,7 @@
 legis-num: H.R. 5645
 congress: 119th CONGRESS
 session: 2d Session
-chamber: IN THE HOUSE OF REPRESENTATIVES
+chamber: IN THE SENATE OF THE UNITED STATES
 ---
 
 # H.R. 5645
@@ -117,4 +117,4 @@ In this Act:
 
 ## § 4. GAO report
 
-The Comptroller General of the United States shall submit to Congress a report on the state of Federal grants devoted to safety and security for nonprofit organizations, including faith-based organizations, and houses of worship, and an evaluation of the relevant programs and resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship as of the date of the report.
+The Comptroller General of the United States shall submit to Congress a report on the state of Federal grants devoted to safety and security for nonprofit organizations, including faith-based organizations, and houses of worship, and an evaluation of the relevant programs and resources devoted to the safety and security of nonprofit or-ganizations, including faith-based organizations, and houses of worship as of the date of the report.

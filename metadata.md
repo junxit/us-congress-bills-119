@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5645
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 5645
@@ -97,3 +97,4 @@ Pray Safe Act of 2025
 - 2026-12-09 — Mr. Gallagher moved to suspend the rules and pass the bill, as amended.
 - 2026-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6696-6698)
 - 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+- 2026-12-10 — Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
