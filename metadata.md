@@ -1,7 +1,7 @@
 ---
 measure: S. 4691
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 4691
@@ -32,3 +32,5 @@ Disaster Communications Coordination and Preparedness Act
 - 2026-11-09 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. With written report No. 119-159.
 - 2026-11-09 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz without amendment. With written report No. 119-159.
 - 2026-11-09 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 692.
+- 2026-12-10 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150; text: CR S6150)
+- 2026-12-10 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
