@@ -1,7 +1,7 @@
 ---
 measure: H.R. 7254
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 7254
@@ -53,3 +53,4 @@ To amend the National Trails System Act to direct the Secretary of the Interior 
 - 2026-12-09 — Mr. Westerman moved to suspend the rules and pass the bill, as amended.
 - 2026-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6724)
 - 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+- 2026-12-10 — Received in the Senate, read twice.
