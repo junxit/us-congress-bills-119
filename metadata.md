@@ -1,7 +1,7 @@
 ---
 measure: H.Con.Res. 128
 congress: 119
-version: Received in Senate
+version: Enrolled Bill
 ---
 
 # H.Con.Res. 128
@@ -24,3 +24,6 @@ Providing for corrections in the enrollment of H.R. 1520.
 - 2026-12-10 — On agreeing to the resolution Agreed to without objection. (text: CR H6849-6850)
 - 2026-12-10 — Passed/agreed to in House: On agreeing to the resolution Agreed to without objection. (text: CR H6849-6850)
 - 2026-12-10 — Received in the Senate.
+- 2026-12-11 — Message on Senate action sent to the House.
+- 2026-12-11 — Passed/agreed to in Senate: Resolution agreed to in Senate without amendment by Unanimous Consent.
+- 2026-12-11 — Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S6394)
