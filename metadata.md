@@ -1,7 +1,7 @@
 ---
 measure: S. 3791
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 3791
@@ -44,3 +44,5 @@ Regional Ocean Partnerships Reauthorization Act
 - 2026-09-14 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-144.
 - 2026-09-14 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-144.
 - 2026-09-14 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 563.
+- 2026-12-11 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6401; text of amendment in the nature of a substitute: CR S6401)
+- 2026-12-11 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
