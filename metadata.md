@@ -1,7 +1,7 @@
 ---
 measure: H.R. 11270
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 11270
