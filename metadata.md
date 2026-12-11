@@ -1,7 +1,7 @@
 ---
 measure: S. 1262
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 1262
@@ -32,3 +32,5 @@ A bill to require the Secretary of Agriculture to release a reversionary interes
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.
 - 2025-10-27 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 209.
+- 2026-12-11 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403-6404; text: CR S6403-6404)
+- 2026-12-11 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
