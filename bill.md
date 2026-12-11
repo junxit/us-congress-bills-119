@@ -1,0 +1,235 @@
+---
+legis-num: S. 5934
+congress: 119th CONGRESS
+session: 2d Session
+chamber: IN THE SENATE OF THE UNITED STATES
+---
+
+# S. 5934
+
+> To require the Assistant Secretary of Commerce for Communications and Information to carry out a grant and revolving loan program to provide funding for projects to increase the resiliency and energy efficiency of communications networks, and for other purposes.
+
+## § 1. Short title
+
+This Act may be cited as the “Generating Resilient and Energy Efficient Network Communications Act” or the “GREEN Communications Act”.
+
+## § 2. Definitions
+
+In this Act:
+
+- **(1)** *Assistant Secretary* The term Assistant Secretary means the Assistant Secretary of Commerce for Communications and Information.
+- **(2)** *Broadband* The term broadband has the meaning given the term broadband internet access service in section 8.1(b) of title 47, Code of Federal Regulations, or any successor regulation.
+- **(3)** *Commission* The term Commission means the Federal Communications Commission.
+- **(4)** *Communications infrastructure* The term communications infrastructure means any equipment, tower, support structure, facility, product, or technology that is essential to the operation of a communications network.
+- **(5)** *Communications network* The term communications network means—
+  - **(A)** a public broadband network;
+  - **(B)** a public cellular network;
+  - **(C)** a public telephone network;
+  - **(D)** a public cable system;
+  - **(E)** a network that is primarily used for public safety or first responder communications; or
+  - **(F)** a network that provides any other publicly available communications or telecommunications service.
+- **(6)** *Communications network outage* The term communications network outage means an outage with respect to a communications network that results in the disruption of services provided by the communications network.
+- **(7)** *Covered efficiency project* The term covered efficiency project means, with respect to action taken by an eligible entity—
+  - **(A)** the purchase or upgrading of equipment or technology, including an electrical or thermal monitoring system, that is demonstrated to increase the energy efficiency of communications infrastructure provided, owned, or operated by the eligible entity;
+  - **(B)** the installation or upgrading of permanent solar panels, wind turbines, combined heat and power technology, or other renewable energy generators that are used in communications infrastructure provided, operated, or owned by the eligible entity;
+  - **(C)** entering into a partnership with an energy utility company to purchase land for renewable energy infrastructure, or to construct renewable energy infrastructure, that will be used to power an internet exchange point, or communications infrastructure, provided, operated, or owned by the eligible entity;
+  - **(D)** the reduction of water consumption for operating communications infrastructure that is—
+    - **(i)** provided, operated, or owned by the eligible entity; and
+    - **(ii)** in an area that is likely to experience drought;
+  - **(E)** the study of ways to make a communications network provided, operated, or owned by the eligible entity, or communications infrastructure provided, operated, or owned by the eligible entity, more energy and resource efficient;
+  - **(F)** the study, including through pilot projects, of green technologies to make a communications network provided, operated, or owned by the eligible entity more energy and resource efficient; or
+  - **(G)** any other type of project carried out by the eligible entity that the Assistant Secretary determines will promote the adoption of energy efficient, renewable energy, and carbon-neutral technologies and practices with respect to communications networks, or communications infrastructure, provided, operated, or owned by the eligible entity.
+- **(8)** *Covered resiliency project* The term covered resiliency project means, with respect to action taken by an eligible entity—
+  - **(A)** the construction of communications infrastructure to be provided, operated, or owned by the eligible entity in a location that is materially less vulnerable to projected severe effects with respect to a relevant resiliency event;
+  - **(B)** the relocation of communications infrastructure provided, operated, or owned by the eligible entity to a location that is less vulnerable to projected severe effects with respect to a relevant resiliency event;
+  - **(C)** the reinforcement, hardening, or replacement of communications infrastructure provided, operated, or owned by the eligible entity in a location that is increasingly vulnerable to projected severe effects with respect to a relevant resiliency event;
+  - **(D)** the construction of a fortification, such as a sea wall or embankment, or the development of green infrastructure solutions, such as wetlands or drainage ponds, to protect communications infrastructure provided, operated, or owned by the eligible entity from projected severe effects with respect to a relevant resiliency event;
+  - **(E)** the undertaking of research with respect to communications infrastructure provided, operated, or owned by the eligible entity to identify vulnerabilities of that infrastructure to climate change based on the best available data, analysis, and projections regarding that change, including sea-level rise projections, 100-year floodplain maps, and heat and temperature projections;
+  - **(F)** the undertaking of research (using the best available data, analysis and projections regarding tectonic science and structural engineering) with respect to communications infrastructure provided, operated, or owned by the eligible entity to identify vulnerabilities, or the susceptibility, of that communications infrastructure to damage caused by a relevant resiliency event;
+  - **(G)** the purchase of renewable energy or low-emission backup generators, fuel cells, or batteries to maximize the likelihood that communications infrastructure provided, operated, or owned by the eligible entity can continue operating in the event of an electrical system outage, without regard to whether the eligible entity is required to provide such backup power with respect to that communications infrastructure;
+  - **(H)** the purchase of cooling equipment or insulation, or the development of green infrastructure, to protect communications infrastructure provided, operated, or owned by the eligible entity from extreme heat events;
+  - **(I)** the piloting of technologies to make a communications network provided, operated, or owned by the eligible entity more resilient through energy efficient and low carbon emission measures;
+  - **(J)** in order to facilitate faster detection of, or response to, a communications network outage with respect to a communications network provided, operated, or owned by the eligible entity—
+    - **(i)** the training of employees of the eligible entity relating to such a detection or response;
+    - **(ii)** the conducting of communications network outage tests or simulations;
+    - **(iii)** the participation in communications network outage tests or simulations, including those administered by local, State, or Federal governmental entities; or
+    - **(iv)** the purchase of equipment or technology relating to such a detection or response, including communications infrastructure (including deployable communications infrastructure) that can expedite the restoration of communications or telecommunications services after such a communications network outage;
+  - **(K)** the undertaking of research to develop technologies that can expedite the restoration of communications or telecommunications services after an outage with respect to communications infrastructure provided, operated, or owned by the eligible entity;
+  - **(L)** the construction, purchase, relocation, reinforcement, or replacement of communications infrastructure provided, operated, or owned by the eligible entity in order to minimize the risk of a communications network outage caused by an affirmative power shut-off by a utility; or
+  - **(M)** any other type of project carried out by the eligible entity that the Assistant Secretary determines will increase the resiliency of a communications network, or communications infrastructure, provided, operated, or owned by the eligible entity with respect to a relevant resiliency event.
+- **(9)** *DIRS* The term DIRS means the Disaster Information Reporting System of the Commission described in section 4.18 of title 47, Code of Federal Regulations, or any successor regulation.
+- **(10)** *Eligible entity* The term eligible entity means any private or public entity, including a State, local, or Tribal government, that provides, operates, or owns a communications network or communications infrastructure.
+- **(11)** *NORS* The term NORS means the Network Outage Reporting System of the Commission under part 4 of title 47, Code of Federal Regulations, or any successor regulations.
+- **(12)** *NTIA* The term NTIA means the National Telecommunications and Information Administration.
+- **(13)** *Relevant resiliency event* The term relevant resiliency event means—
+  - **(A)** a severe natural event, such as an earthquake, a volcanic eruption, a solar flare, a geomagnetic disturbance, or an electromagnetic pulse; or
+  - **(B)** a weather event or climatological pattern, such as a hurricane, a tornado, a drought, coastal or inland flooding, sea level rise, increased storm surge, a wildfire, a mudslide, or extreme temperatures.
+
+## § 3. Financial assistance for communications network resiliency and energy efficiency
+
+- **(a)** *In general*
+  - **(1)** *Establishment* Not later than 1 year after the date of enactment of this Act, the Assistant Secretary shall establish a program in the NTIA (referred to in this section as the “Program”) through which the Assistant Secretary, subject to the other provisions of this section, shall competitively award grants and revolving loans to eligible entities to carry out covered efficiency projects and covered resiliency projects.
+  - **(2)** *Preliminary rulemaking* Before accepting applications for a grant or a revolving loan under the Program, the Assistant Secretary shall, under section 553 of title 5, United States Code, and after consultation with eligible entities and the Secretary of Homeland Security, conduct a rulemaking to develop a process for—
+    - **(A)** identifying proprietary and confidential information contained in such an application; and
+    - **(B)** handling and protecting information described in subparagraph (A).
+- **(b)** *Application process*
+  - **(1)** *In general* Subject to paragraph (2), an eligible entity seeking a grant or a revolving loan under the Program shall submit to the Assistant Secretary an application at such time, in such manner, and containing such information as the Assistant Secretary may require.
+  - **(2)** *Minimum requirements* An application submitted by an eligible entity under paragraph (1) shall contain, at a minimum, and to the extent applicable—
+    - **(A)** with respect to a covered efficiency project—
+      - **(i)** an overview of the energy sourcing of the communications infrastructure or other equipment that is the subject of the project; and
+      - **(ii)** a description of how the grant or revolving loan sought by the eligible entity will improve the energy or resource efficiency of the communications infrastructure or other equipment that is the subject of the project; and
+    - **(B)** with respect to a covered resiliency project—
+      - **(i)** a description of the current, as of the date on which the application is submitted, resiliency efforts of the eligible entity with respect to the communications infrastructure or communications network that is the subject of the project;
+      - **(ii)** a description of the specific vulnerability of, or threat of disruption to, the communications infrastructure or communications network that is the subject of the project;
+      - **(iii)** a description of how the grant or revolving loan sought by the eligible entity will improve the resiliency of the communications infrastructure or communications network that is the subject of the project;
+      - **(iv)** a statement that the project meets all applicable local, State, Tribal, and Federal zoning and environmental requirements; and
+      - **(v)** a description of how the project will integrate with local or regional strategic planning efforts, if applicable.
+- **(c)** *Funding prioritization* In selecting projects for which funding will be provided under the Program, the Assistant Secretary shall give priority to—
+  - **(1)** covered efficiency projects that—
+    - **(A)** will be carried out in, or primarily benefit, areas in which—
+      - **(i)** the median household income is below 150 percent of the Federal poverty level; or
+      - **(ii)** a majority of the residents are members of a racial or ethnic minority group;
+    - **(B)** have the greatest demonstrated impact on energy efficiency; or
+    - **(C)** demonstrate the greatest overall projected reductions in greenhouse gas emissions; and
+  - **(2)** covered resiliency projects that—
+    - **(A)** will be carried out in, or primarily benefit, areas—
+      - **(i)** in which the median household income is below 150 percent of the Federal poverty level;
+      - **(ii)** in which a majority of the residents are members of a racial or ethnic minority group;
+      - **(iii)** in which rural features or sparse populations limit other investments with respect to the resiliency of communications networks and communications infrastructure; or
+      - **(iv)** are highly vulnerable to relevant resiliency events, as determined by the Assistant Secretary after—
+        - **(I)** consulting with the Administrators of the Federal Emergency Management Agency, the National Oceanic and Atmospheric Administration, and the Environmental Protection Agency, using the best data available to those officials; and
+        - **(II)** obtaining input from providers, operators, and owners of communications networks and communications infrastructure regarding the types of events that are most or least impactful to those communications networks and communications infrastructure; or
+    - **(B)** utilize green infrastructure or renewable energy solutions, including by piloting new green solutions that will affirmatively increase the resiliency of communications infrastructure or communications networks provided, operated, or owned by the eligible entity.
+- **(d)** *Conditions on financial assistance*
+  - **(1)** *Covered efficiency project* An eligible entity to which funding is made available under the Program with respect to a covered efficiency project shall, to the extent applicable—
+    - **(A)** not later than 1 year after the date on which the eligible entity receives the funding, and annually thereafter until the completion of the covered efficiency project, submit to the Assistant Secretary a report that describes, for the year covered by the report, the electrical consumption, by source, of the communications infrastructure or other property that is the subject of the project, which shall identify the percentage of that consumption that comes from fossil fuels and from renewable energy sources; and
+    - **(B)** complete a clean energy review—
+      - **(i)** the components of which shall be established by the Secretary of Energy, in consultation with the Administrator of the Environmental Protection Agency—
+        - **(I)** through rulemaking under section 553 of title 5, United States Code; and
+        - **(II)** after developing a process, in consultation with eligible entities, for—
+          - **(aa)** identifying proprietary and confidential information contained in such a review; and
+          - **(bb)** handling and protecting information described in item (aa); and
+      - **(ii)** which shall include—
+        - **(I)** the energy consumption patterns of the eligible entity; and
+        - **(II)** the steps taken by the eligible entity, or the steps that the eligible entity will take, to achieve a goal of net-zero carbon emissions with respect to the communications infrastructure, and communications networks, provided, operated, or owned by the eligible entity.
+  - **(2)** *Covered resiliency project* An eligible entity to which funding is made available under the Program with respect to a covered resiliency project shall, to the extent applicable—
+    - **(A)** beginning not later than 60 days after the date on which the eligible entity receives the funding, participate in DIRS, including by subsequently reporting, during times of emergency, the operational status of communications infrastructure provided, operated, or owned by the eligible entity; and
+    - **(B)** complete a communications resiliency review—
+      - **(i)** the components of which shall be established by the Commission, in consultation with the Assistant Secretary—
+        - **(I)** through rulemaking under section 553 of title 5, United States Code; and
+        - **(II)** after developing a process, in consultation with eligible entities, for—
+          - **(aa)** identifying proprietary and confidential information contained in such a review; and
+          - **(bb)** handling and protecting information described in item (aa); and
+      - **(ii)** which shall include, to the extent applicable—
+        - **(I)** the analysis of the eligible entity with respect to the vulnerabilities of communications networks and communications infrastructure provided, operated, or owned by the eligible entity with respect to relevant resiliency events;
+        - **(II)** a description of steps taken by the eligible entity, or steps that the eligible entity will take, to address the vulnerabilities described in subclause (I); and
+        - **(III)** the number of projected potential users of communications networks or communications infrastructure provided, operated, or owned by the eligible entity that may be affected by the vulnerabilities described in subclause (I).
+  - **(3)** *Labor-management cooperation*
+    - **(A)** *Definitions* In this paragraph:
+      - **(i)** *Board* The term Board means the National Labor Relations Board.
+      - **(ii)** *Covered entity* The term covered entity means an entity—
+        - **(I)** that is—
+          - **(aa)** an eligible entity to which funding is made available under the Program; or
+          - **(bb)** an entity contracting or subcontracting with such an eligible entity pursuant to a covered efficiency project or covered resiliency project carried out through such funding; and
+        - **(II)** that is an employer with respect to employees performing work or who will perform work on a covered efficiency project or covered resiliency project carried out through funding made available under the Program.
+      - **(iii)** *Employee; employer; labor organization* The terms employee, employer, and labor organization have the meanings given the terms in section 2 of the National Labor Relations Act (29 U.S.C. 152).
+      - **(iv)** *Service* The term Service means the Federal Mediation and Conciliation Service.
+    - **(B)** *Applicability* Notwithstanding any other provision of law, including the National Labor Relations Act (29 U.S.C. 151 et seq.), this paragraph—
+      - **(i)** shall apply to any covered entity and shall be a condition for receipt of funding made available under the Program; and
+      - **(ii)** shall apply to any labor organization that represents or seeks to represent employees who are employed by such covered entity and perform work or will perform work on a covered efficiency project or covered resiliency project carried out through such funding with respect to such employees.
+    - **(C)** *Recognition*
+      - **(i)** *In general* A covered entity shall recognize for purposes of collective bargaining a labor organization that demonstrates that—
+        - **(I)** a majority of the employees in a unit appropriate for such purposes and who perform or will perform work on a covered efficiency project or covered resiliency project carried out through funding made available under the Program have signed valid authorizations designating the labor organization as their collective bargaining representative; and
+        - **(II)** no other labor organization is certified or recognized pursuant to section 9 of the National Labor Relations Act (29 U.S.C. 159) as the exclusive representative of any of the employees in the unit who perform or will perform such work.
+      - **(ii)** *Notification* Upon such a showing of majority status, the covered entity shall notify the labor organization and the Board that the covered entity—
+        - **(I)** has determined that the labor organization represents a majority of the employees in such unit who perform or will perform work on a covered efficiency project or covered resiliency project carried out through funding made available under the Program; and
+        - **(II)** is, pursuant to such section 9, recognizing for purposes of collective bargaining the labor organization as the exclusive representative of the employees in such unit who perform or will perform such work.
+    - **(D)** *Dispute resolution and unit certification* If a dispute over majority status or the appropriateness of the unit described in subparagraph (C) arises between the covered entity and the labor organization, either party may request that the Board investigate and resolve the dispute. If the Board finds that a majority of the employees in a unit appropriate for purposes of collective bargaining who perform or will perform work on a covered efficiency project or covered resiliency project carried out through funding made available under the Program has signed valid authorizations designating the labor organization as their representative for such purposes and that no other individual or labor organization is certified or recognized as the exclusive representative for such purposes of any of the employees in the unit who perform or will perform such work, the Board shall not direct an election but shall certify the labor organization as the representative described in section 9(a) of the National Labor Relations Act (29 U.S.C. 159(a)).
+    - **(E)** *Meetings and collective bargaining agreements* Not later than 10 days after a covered entity receives a written request for collective bargaining from a recognized or certified labor organization representing employees who perform or will perform work on a covered efficiency project or covered resiliency project carried out through funding made available under the Program, or within such period as the parties agree upon, the labor organization and covered entity shall meet and commence to bargain collectively and shall make every reasonable effort to conclude and sign a collective bargaining agreement.
+    - **(F)** *Mediation and conciliation* If, after the expiration of the 90-day period beginning on the date on which collective bargaining is commenced under subparagraph (E), or such additional period as the parties may agree upon, the parties have failed to reach an agreement, either party may notify the Service of the existence of a dispute and request mediation. Whenever such a request is received, it shall be the duty of the Service promptly to put itself in communication with the parties and to use its best efforts, by mediation and conciliation, to bring them to agreement.
+    - **(G)** *Tripartite arbitration*
+      - **(i)** *In general* If, after the expiration of the 30-day period beginning on the date on which the request for mediation is made under subparagraph (F), or such additional period as the parties may agree upon, the Service is not able to bring the parties to agreement by mediation and conciliation, the Service shall refer the dispute to a tripartite arbitration panel established in accordance with such regulations as may be prescribed by the Service.
+      - **(ii)** *Members* A tripartite arbitration panel established under this subparagraph with respect to a dispute shall be composed of 1 member selected by the labor organization, 1 member selected by the covered entity, and 1 neutral member mutually agreed to by the labor organization and the covered entity. Each such member shall be selected not later than 14 days after the expiration of the 30-day period described in clause (i) with respect to such dispute. Any member not so selected by the date that is 14 days after the expiration of such period shall be selected by the Service.
+      - **(iii)** *Decisions* A majority of a tripartite arbitration panel established under this subparagraph with respect to a dispute shall render a decision settling the dispute as soon as practicable, and (absent extraordinary circumstances or by agreement or permission of the parties) not later than 120 days after the establishment of such panel. Such a decision shall be binding upon the parties for a period of 2 years, unless amended during such period by written consent of the parties. Such decision shall be based on—
+        - **(I)** the financial status and prospects of the covered entity;
+        - **(II)** the size and type of the operations and business of the covered entity;
+        - **(III)** the cost of living of the employees;
+        - **(IV)** the ability of the employees to sustain themselves, their families, and their dependents on the wages and benefits they earn from the covered entity; and
+        - **(V)** the wages and benefits other covered entities in the same business provide their employees.
+    - **(H)** *Contractors and subcontractors* Any entity to which funding is made available under the Program to procure goods or services shall require, as a condition of a contract or a subcontract with a contractor or subcontractor that is a covered entity whose employees perform or will perform work on a covered efficiency project or covered resiliency project carried out through funding made available under the Program, that such contractor or subcontractor comply with the requirements set forth in this paragraph with respect to such employees.
+- **(e)** *Consultation with relevant agencies* In establishing and carrying out the Program, the Assistant Secretary may consult and coordinate, as needed, with the Commission, the Secretary of Commerce, the Secretary of Energy, the Administrator of the Environmental Protection Agency, the Administrator of the Federal Emergency Management Agency, and the head of any other Federal agency with relevant subject matter expertise.
+- **(f)** *Authorization of appropriations; minimum expenditures*
+  - **(1)** *In general* There are authorized to be appropriated to the Assistant Secretary $5,000,000,000 to carry out the Program, which shall remain available until expended.
+  - **(2)** *Minimum expenditures; administrative costs* Of the amounts made available to carry out the Program, the Assistant Secretary shall—
+    - **(A)** use not less than 25 percent to provide assistance to eligible entities to carry out covered efficiency projects;
+    - **(B)** use not less than 25 percent to provide assistance to eligible entities to carry out covered resiliency projects; and
+    - **(C)** set aside not more than 2 percent to cover costs relating to administration, research, training, and staff, including—
+      - **(i)** the detailing of employees from other Federal agencies; and
+      - **(ii)** the appointment of experts in the fields of infrastructure resiliency, climate science, clean energy, and energy efficiency.
+
+## § 4. Regulatory framework
+
+- **(a)** *Communications network resiliency framework*
+  - **(1)** *Establishment* The Commission, in consultation with the Assistant Secretary, the Administrator of the Federal Emergency Management Agency, and the Director of the National Institute of Standards and Technology, shall issue rules under section 553 of title 5, United States Code, to establish a communications network resiliency framework to promote resiliency with respect to communications networks and communications infrastructure.
+  - **(2)** *Objectives* The objectives of the framework established under paragraph (1) shall be the following:
+    - **(A)** To minimize the number of communications network outages.
+    - **(B)** To minimize the length of communications network outages.
+    - **(C)** To minimize the number of consumers affected by communications network outages.
+    - **(D)** To mitigate the reduction in communications network performance caused by communications network outages.
+    - **(E)** To encourage the adoption of equipment, policies, and procedures to prepare for communications network outages.
+    - **(F)** To promote the detection of, and response to, communications network outages in a timely manner.
+    - **(G)** To anticipate and prepare for long-term disruptions to communications networks that are caused by relevant resiliency events.
+    - **(H)** To support and address the communications needs of first responders involved in detecting, managing, and responding to—
+      - **(i)** relevant resiliency events; and
+      - **(ii)** communications network outages caused by relevant resiliency events.
+  - **(3)** *Commission discretion* In carrying out this subsection, the Commission may, after providing public notice and an opportunity to comment, establish minimum quantitative performance criteria or target goals with respect to the resiliency of communications networks and communications infrastructure.
+- **(b)** *Agency responsibilities*
+  - **(1)** *FCC responsibilities*
+    - **(A)** *Resiliency mapping feasibility report*
+      - **(i)** *In general* The Commission shall—
+        - **(I)** not later than 120 days after the date of enactment of this Act, and in consultation with the Assistant Secretary, the Director of the United States Geological Survey, and the Administrators of the National Oceanic and Atmospheric Administration, the Environmental Protection Agency, and the Federal Emergency Management Agency, complete a study (and submit to Congress a report regarding) the feasibility of establishing and maintaining a map that shows projected risks to communications infrastructure as a result of relevant resiliency events; and
+        - **(II)** include in the report required under subclause (I) recommendations regarding—
+          - **(aa)** which Federal agency, or combination of Federal agencies, is best equipped to conduct the mapping described in that subclause;
+          - **(bb)** how the mapping described in that subclause could—
+            - **(AA)** incorporate the information obtained from eligible entities under the program carried out under section 3; and
+            - **(BB)** be coordinated with, and connected to, other broadband mapping efforts of the Commission; and
+          - **(cc)** how to protect and secure any sensitive information relating to, or stemming from, the mapping described in that subclause.
+      - **(ii)** *Authorization of appropriations* There are authorized to be appropriated to the Commission such sums as may be necessary to carry out clause (i).
+    - **(B)** *Technical assistance* The Commission, in consultation with the Assistant Secretary, shall provide technical assistance and resources to—
+      - **(i)** any public or private domestic entity seeking to understand, with respect to a communications network (or communications infrastructure) provided, operated, or owned by that entity, the vulnerability or susceptibility of the communications network or communications infrastructure with respect to relevant resiliency events; and
+      - **(ii)** any State or local government seeking to understand the vulnerability or susceptibility (with respect to a relevant resiliency event) of a communications network or communications infrastructure that—
+        - **(I)** is located within the jurisdiction of that government; and
+        - **(II)** is not operated by that government.
+    - **(C)** *DIRS and NORS*
+      - **(i)** *Maintenance of systems* The Commission shall—
+        - **(I)** in order to enhance disaster response, emergency communications resilience, public safety situational awareness, and infrastructure restoration, maintain within DIRS a system that collects infrastructure status and service restoration information from providers, operators, and owners of communications networks during and following major disasters, consistent with the rules of the Commission regarding disruptions to communications under part 4 of title 47, Code of Federal Regulations, or any successor regulations;
+        - **(II)** maintain within NORS a system that provides rapid, complete, and accurate information regarding significant communications service disruptions that could affect the security or economic well-being of the United States or public health or safety, consistent with the rules of the Commission regarding disruptions to communications under part 4 of title 47, Code of Federal Regulations, or any successor regulations; and
+        - **(III)** require providers, operators, and owners of communications networks to provide reports on communications service status, communications infrastructure status, and communications network outages, the scope of which shall be consistent with the rules of the Commission under part 4 of title 47, Code of Federal Regulations, or any successor regulations.
+      - **(ii)** *Rulemaking authority* In order to carry out clause (i), the Commission may update DIRS and NORS, and any relevant rules of the Commission relating to DIRS or NORS, as determined necessary by the Commission, including to revise required data fields, modify reporting formats, create application programming interfaces, streamline forms, and update technical standards.
+      - **(iii)** *Addition of broadband* Not later than 120 days after the date of enactment of this Act, and after providing public notice and an opportunity to comment, the Commission shall define the categories of entities engaged in making available broadband, and apportion the responsibilities for communications network outage reporting among those entities, in order to—
+        - **(I)** include a communications network outage as a required reporting incident within DIRS and NORS; and
+        - **(II)** require entities in the categories so defined to, using DIRS and NORS, submit to the Commission reports, the scope of which shall be consistent with the rules of the Commission under part 4 of title 47, Code of Federal Regulations, or any successor regulations, including the reporting described in section 4.18 of that title, or any successor regulation.
+      - **(iv)** *Publication of data* After providing public notice and an opportunity to comment, the Commission shall make public all data contained in NORS, which the Commission shall—
+        - **(I)** update not later than 30 days after the date on which the Commission receives, through NORS, a final report relating to an outage; and
+        - **(II)** present in a format—
+          - **(aa)** in which information or data can be easily processed by a computer without human intervention while ensuring that no semantic meaning is lost; and
+          - **(bb)** that is not encumbered by restrictions that would impede use or reuse.
+      - **(v)** *Service outage map*
+        - **(I)** *In general* After providing public notice and an opportunity to comment, the Commission may develop and publish a map of communications network outages, which shall—
+          - **(aa)** rely on NORS data to provide a comparative, quantitative measure of aggregated communications network outages by served location and the related impacts on service availability;
+          - **(bb)** be filterable by type of communications service and communications service provider; and
+          - **(cc)** be updated at regular intervals, to be determined by the Commission.
+        - **(II)** *Authorization of appropriations* There are authorized to be appropriated to the Commission such sums as may be necessary to carry out subclause (I).
+  - **(2)** *NTIA responsibilities*
+    - **(A)** *Energy and efficiency best practices*
+      - **(i)** *In general* The Assistant Secretary, in consultation with other Federal agencies (including the Commission, the Department of Energy, the Environmental Protection Agency, and the Federal Energy Regulatory Commission), and after obtaining input from communications service providers and other interested members of the public, shall make available on a publicly available website a list of best practices for public and private partners to operate energy efficient and carbon-neutral communications infrastructure and communications networks.
+      - **(ii)** *Contents* The list of best practices described in clause (i) may include—
+        - **(I)** suggested technical standards for improving energy efficiency with respect to the use and transmission of electronic data, including the implementation of more efficient compression and transmission algorithms and signal types;
+        - **(II)** renewable energy sourcing guidelines; and
+        - **(III)** guidelines for internet service providers to report to consumers the energy consumption of those consumers alongside the data use of those consumers.
+    - **(B)** *Reporting* Not later than 1 year after the date of enactment of this Act, and annually thereafter, the Assistant Secretary, in consultation with the Commission, the Administrator of the Federal Emergency Management Agency, and the Administrator of the Environmental Protection Agency, and after providing public notice and an opportunity to comment, shall submit to Congress, and make available on a publicly available website, a report that, at a minimum—
+      - **(i)** contains data demonstrating, for the year covered by the report and the year preceding the year covered by the report—
+        - **(I)** the number of communications network outages that are attributable to relevant resiliency events (and the number of consumers affected by those communications network outages);
+        - **(II)** any shifts in the energy consumption patterns of communications networks and communications infrastructure; and
+        - **(III)** any reduction in greenhouse gas emissions from communications networks and communications infrastructure; and
+      - **(ii)** provides the most up-to-date projected risks to communications infrastructure because of relevant resiliency events.
