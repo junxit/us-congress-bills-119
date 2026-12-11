@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9237
 congress: 119
-version: Introduced in House
+version: Engrossed Amendment Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-338 amendatory instructions. 35 executed, 303 stated and not applied.
+314 amendatory instructions. 35 executed, 279 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -26,21 +26,21 @@ to guess them.
 
 ### 42 U.S.C. § 401
 
-> in subparagraph (E), by striking “0.50” both places it appears and inserting “1.42”; and
+> Section 3729(b)(2) of such title is amended, in the loan fee table, by striking “June 9, 2034” each place it appears and inserting “January 1, 2037”.
 
 | | |
 |---|---|
-| Removed | `0.50` |
-| Inserted | `1.42` |
+| Removed | `June 9, 2034` |
+| Inserted | `January 1, 2037` |
 
 ### 42 U.S.C. § 401
 
-> in subparagraph (I), by striking “0.50” each place it appears and inserting “1.0”.
+> Section 5503(d)(7) of such title is amended by striking “January 31, 2033” and inserting “January 1, 2037”.
 
 | | |
 |---|---|
-| Removed | `0.50` |
-| Inserted | `1.0` |
+| Removed | `January 31, 2033` |
+| Inserted | `January 1, 2037` |
 
 ### 38 U.S.C. § 5109B
 
@@ -89,30 +89,12 @@ to guess them.
 
 ### 38 U.S.C. § 7114
 
-> in subsection (g), as redesignated by section 3(d)(2)(A), by striking “under subsection (e)” and inserting “under paragraph (1) of subsection (e)”.
+> in subsection (f), by striking “under subsection (e)” and inserting “under paragraph (1) of subsection (e)”.
 
 | | |
 |---|---|
 | Removed | `under subsection (e)` |
 | Inserted | `under paragraph (1) of subsection (e)` |
-
-### 38 U.S.C. § 5101
-
-> Paragraph (4) of subsection (a) of section 2002 of the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and Benefits Improvement Act of 2020 (Public Law 116–315; 38 U.S.C. 5101 note) is amended by striking “On the date that is five years after the date of the enactment of this Act” and inserting “On September 30, 2033”.
-
-| | |
-|---|---|
-| Removed | `On the date that is five years after the date of the enactment of this Act` |
-| Inserted | `On September 30, 2033` |
-
-### 38 U.S.C. § 5101
-
-> Paragraph (2) of such subsection is amended by striking “physicians assistants, nurse practitioners, audiologists, and psychologists” and inserting “health care professionals”.
-
-| | |
-|---|---|
-| Removed | `physicians assistants, nurse practitioners, audiologists, and psychologists` |
-| Inserted | `health care professionals` |
 
 ### 20 U.S.C. § 1002
 
@@ -179,11 +161,11 @@ to guess them.
 
 ### 38 U.S.C. § 1720F
 
-> Subsection (j) of such section is amended by striking “September 30, 2026” and inserting “September 30, 2029”.
+> Subsection (j) of such section is amended by striking “December 11, 2026” and inserting “September 30, 2029”.
 
 | | |
 |---|---|
-| Removed | `September 30, 2026` |
+| Removed | `December 11, 2026` |
 | Inserted | `September 30, 2029` |
 
 ### 38 U.S.C. § 1720F
@@ -215,6 +197,15 @@ to guess them.
 
 ### 38 U.S.C. § 1720F
 
+> Subsection (g)(1)(E) of such section is amended by striking “under subsection (e)(5)” and inserting “under subsection (e)(6)”.
+
+| | |
+|---|---|
+| Removed | `under subsection (e)(5)` |
+| Inserted | `under subsection (e)(6)` |
+
+### 38 U.S.C. § 1720F
+
 > Subsection (q)(4)(C) of such section is amended by striking “clauses (i) through (iv)” and inserting “clauses (i) through (vi)”.
 
 | | |
@@ -224,12 +215,12 @@ to guess them.
 
 ### 48 U.S.C. § 1988
 
-> Section 111(h)(1) of title 38, United States Code, is amended by striking “the Secretary may make payments” and inserting “beginning not later than one year after the date of the enactment of the Take Care of America’s Veterans Act, the Secretary shall make payments”.
+> Section 111(h)(1) of title 38, United States Code, is amended by striking “the Secretary may make payments” and inserting “beginning not later than one year after the date of the enactment of the Major Richard Star Take Care of America’s Veterans Act, the Secretary shall make payments”.
 
 | | |
 |---|---|
 | Removed | `the Secretary may make payments` |
-| Inserted | `beginning not later than one year after the date of the enactment of the Take Care of America’s Veterans Act, the Secretary shall make payments` |
+| Inserted | `beginning not later than one year after the date of the enactment of the Major Richard Star Take Care of America’s Veterans Act, the Secretary shall make payments` |
 
 ### 38 U.S.C. § 1712A
 
@@ -303,6 +294,15 @@ to guess them.
 | Removed | `vacancies, by occupation.` |
 | Inserted | `positions currently undergoing a recruitment action, disaggregated by occupation and by stage of recruitment.` |
 
+### 38 U.S.C. § 8103
+
+> Subsection (i) of section 2 of the Communities Helping Invest through Property and Improvements Needed for Veterans Act of 2016 (Public Law 114–294; 38 U.S.C. 8103 note) is amended by striking “December 16, 2026” and inserting “the day that is five years after the date of the enactment of the Major Richard Star Take Care of America’s Veterans Act”.
+
+| | |
+|---|---|
+| Removed | `December 16, 2026` |
+| Inserted | `the day that is five years after the date of the enactment of the Major Richard Star Take Care of America’s Veterans Act` |
+
 ### 38 U.S.C. § 1703
 
 > Section 105(a) of the Senator Elizabeth Dole 21st Century Veterans Healthcare and Benefits Improvement Act (Public Law 118–210; 38 U.S.C. 1703 note) is amended, in the matter preceding paragraph (1), by striking “Pursuant to section 1703E of title 38, United States Code, the Secretary of Veterans Affairs, acting through the Center for Innovation for Care and Payment” and inserting “Pursuant to section 326 of title 38, United States Code, the Secretary of Veterans Affairs, acting through the Center for Innovation”.
@@ -332,12 +332,12 @@ to guess them.
 
 ### 38 U.S.C. § 1701
 
-> in subsection (c)(1), by striking “the Center for Innovation for Care and Payment established under section 1703E of title 38, United States Code” and inserting ““the Center for Innovation under section 326 of title 38, United States Code”.
+> in subsection (c)(1), by striking “the Center for Innovation for Care and Payment established under section 1703E of title 38, United States Code” and inserting “the Center for Innovation under section 326 of title 38, United States Code”.
 
 | | |
 |---|---|
 | Removed | `the Center for Innovation for Care and Payment established under section 1703E of title 38, United States Code` |
-| Inserted | `“the Center for Innovation under section 326 of title 38, United States Code` |
+| Inserted | `the Center for Innovation under section 326 of title 38, United States Code` |
 
 ## Stated, not applied
 
@@ -348,8 +348,9 @@ complete account of the bill's effect, which it is not.
 
 | Target | Operation | Instruction | Why not applied |
 |---|---|---|---|
-| — | replace | Section 1414(b) of title 10, United States Code, is amended by striking paragraph (2) and inserting the following new paragraphs: | the bill names no machine-readable US Code section |
-| — | replace | Section 1414(d) of title 10, United States Code, is amended by striking “qualified retiree under this section” and inserting “qualified retiree under subsection (a) or is entitled to a payment under subsection (b)(2)”. | the bill names no machine-readable US Code section |
+| — | add-at-end | Section 1414(b) of title 10, United States Code, is amended by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
+| — | replace | in paragraph (1), by striking “paragraphs (2) and (3)” and inserting “paragraph (2)”; and | the bill names no machine-readable US Code section |
+| — | strike | by striking paragraph (3). | the bill names no machine-readable US Code section |
 | — | strike | by striking the second sentence; and | the bill names no machine-readable US Code section |
 | — | strike | by striking subparagraphs (A) and (B); | the bill names no machine-readable US Code section |
 | — | redesignate | by striking subsection (c) and redesignating subsections (d) and (e) as subsections (c) and (d), respectively; and | the bill names no machine-readable US Code section |
@@ -360,8 +361,13 @@ complete account of the bill's effect, which it is not.
 | — | replace | in clause (i), as designated by subparagraph (A), by striking “Notwithstanding the previous sentence” and inserting the following: | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new clause: | the bill names no machine-readable US Code section |
 | — | strike | by striking subparagraph (A); and | the bill names no machine-readable US Code section |
-| — | replace | by striking “An annuity” and inserting the following: | the bill names no machine-readable US Code section |
-| — | add-at-end | by adding at the end the following new subparagraph: | the bill names no machine-readable US Code section |
+| — | strike | in the section heading, by striking “, remarriage before age 55, etc.”; | the bill names no machine-readable US Code section |
+| — | strike | in the paragraph heading, by striking “or remarriage before age 55”; and | the bill names no machine-readable US Code section |
+| — | strike | by striking “or, if the surviving spouse or former spouse remarries before reaching age 55, until the surviving spouse or former spouse remarries”; and | the bill names no machine-readable US Code section |
+| — | replace | by striking paragraph (3) and inserting the following new paragraphs: | the bill names no machine-readable US Code section |
+| — | strike | in the paragraph heading, by striking “if beneficiary 55 years of age or more”; | the bill names no machine-readable US Code section |
+| — | replace | by striking “subsequently loses” and inserting “lost”; and | the bill names no machine-readable US Code section |
+| — | strike | by striking “, and if at the time of such remarriage the surviving spouse or former spouse is 55 years of age or more” after “former spouse”. | the bill names no machine-readable US Code section |
 | — | replace | in subparagraph (H), by striking “; and” and inserting a semicolon; | the bill names no machine-readable US Code section |
 | — | replace | in subparagraph (I)(v), by striking the period at the end and inserting “; and”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new subparagraph: | the bill names no machine-readable US Code section |
@@ -378,12 +384,6 @@ complete account of the bill's effect, which it is not.
 | `38 U.S.C. § 5109B` | add-at-end | by adding at the end the following new subsection: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 5109B` | insert | Chapter 51 of title 38, United States Code, is amended by inserting after section 5109B the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 5109B` | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 5109B the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 5109B` | insert | Section 7104(a) of such title is amended by inserting after the second sentence the following new sentence: “If the Chairman of the Board determines that more than one appeal involves common questions of law or fact, the Chairman may agg… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 5109B` | redesignate | by redesignating subsection (f) as subsection (g); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 5109B` | insert | by inserting after subsection (e) the following new subsection (f): | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 5109B` | add-at-end | Such section is further amended by adding at the end the following new subsections: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 5109B` | redesignate | by redesignating subsections (b) and (c) as subsections (d) and (e), respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 5109B` | insert | by inserting after subsection (a) the following new subsections: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 7114` | add-at-end | Section 7101 of title 38, United States Code, is amended by adding at the end the following new subsection: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 7114` | insert | Chapter 71 of such title (as amended by paragraph (1)) is further amended by inserting after section 7101A the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 7114` | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 7101A the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
@@ -396,7 +396,6 @@ complete account of the bill's effect, which it is not.
 | `38 U.S.C. § 7114` | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 7114 the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | — | add-at-end | Subchapter II of chapter 5 of title 38, United States Code, is amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
 | — | insert | The table of sections at the beginning of chapter 5 of such title is amended by inserting after the item relating to section 533 the following new item: | the bill names no machine-readable US Code section |
-| `38 U.S.C. § 5101` | replace | Section 504 of the Veterans’ Benefits Improvements Act of 1996 (Public Law 104–275; 38 U.S.C. 5101 note), as amended by paragraph (1) of subsection (a) of section 2002 of the Johnny Isakson and David P. Roe, M.D. Veterans Health Care and… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | — | replace | in subparagraph (F), by striking “; and” and inserting a semicolon; | the bill names no machine-readable US Code section |
 | — | replace | in subparagraph (G), by striking the period at the end and inserting “; and”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new subparagraph: | the bill names no machine-readable US Code section |
@@ -407,13 +406,13 @@ complete account of the bill's effect, which it is not.
 | — | add-at-end | Section 5104 of title 38, United States Code, is amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
 | — | add-at-end | Section 5104B of title 38, United States Code, is amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
 | — | add-at-end | Section 7104 of title 38, United States Code, is amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
-| — | replace | in paragraph (1), by striking “through 2027” and inserting “until the date described in section 109(d)(4) of the Take Care of America’s Veterans Act”; and | the bill names no machine-readable US Code section |
+| — | replace | in paragraph (1), by striking “through 2027” and inserting “until the day described in section 111(d)(4) of the Major Richard Star Take Care of America’s Veterans Act”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | in paragraph (2), by adding at the end the following new subparagraph: | the bill names no machine-readable US Code section |
 | `20 U.S.C. § 1002` | add-at-end | by adding at the end the following new paragraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `20 U.S.C. § 1002` | insert | in paragraph (1), in the heading, by inserting “for an individual eligible for a monthly housing stipend” after “Additional assistance”. | the bill quotes the text inserted but describes where it goes |
 | `20 U.S.C. § 1002` | insert | by inserting “that requires regular and substantive interaction between students and instructors” after “course of study”; | the bill quotes the text inserted but describes where it goes |
 | `20 U.S.C. § 1002` | replace | in item (aa), by striking “; or” and inserting a semicolon; | the bill quotes the text struck but describes what replaces it |
-| `20 U.S.C. § 1002` | add-at-end | by adding at the end by following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `20 U.S.C. § 1002` | add-at-end | by adding at the end the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `20 U.S.C. § 1002` | replace | Section 3691A of such title is amended by striking paragraph (1) of subsection (a) and inserting the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `20 U.S.C. § 1002` | redesignate | by redesignating subsection (d) as subsection (e); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `20 U.S.C. § 1002` | insert | by inserting, after subsection (c), the following new subsection (d): | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
@@ -425,26 +424,11 @@ complete account of the bill's effect, which it is not.
 | — | insert | by inserting “(1)” before “The Secretary”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
 | — | add-at-end | Such section is amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
-| — | replace | in clause (i), by striking “and (iii)” and inserting “, (iii), and (iv)”; | the bill names no machine-readable US Code section |
-| — | redesignate | by redesignating clause (iv) as clause (v); and | the bill names no machine-readable US Code section |
-| — | insert | by inserting after clause (iii) the following new clause (iv): | the bill names no machine-readable US Code section |
 | — | amend | Section 1701(6)(I) of title 38, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
 | — | replace | by striking “calling” and inserting “communicating with”; and | the bill names no machine-readable US Code section |
 | — | insert | by inserting “through the use of tailored lines of communication, including mailings, text messaging, virtual chatting, and other electronic forms of messaging” after “Armed Forces”; and | the bill names no machine-readable US Code section |
 | — | replace | in paragraph (2), by striking “tailored mailings” and inserting “tailored lines of communication, including mailings, text messaging, virtual chatting, and other electronic forms of messaging,”. | the bill names no machine-readable US Code section |
 | — | add-at-end | Section 3680 of title 38, United States Code, is amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
-| — | insert | Subsection (a) of section 1142 of title 10, United States Code, is amended, in paragraph (1), by inserting “(including each member of the special operations forces)” after “armed forces”. | the bill names no machine-readable US Code section |
-| — | insert | by inserting “(A)” before “Within”; and | the bill names no machine-readable US Code section |
-| — | add-at-end | by adding at the end the following new subparagraph: | the bill names no machine-readable US Code section |
-| — | add-at-end | Such subsection is further amended by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
-| — | replace | by striking “Each Secretary concerned” and inserting “The Secretaries of Defense and Homeland Security”; and | the bill names no machine-readable US Code section |
-| — | replace | by striking “pathways for members of the military department concerned” and inserting “pathways, standardized across the armed forces”. | the bill names no machine-readable US Code section |
-| — | add-at-end | Such subsection is further amended by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
-| — | replace | by striking the heading and inserting “Transmission of Certain Information to Other Departments”; | the bill names no machine-readable US Code section |
-| — | insert | by inserting “(1)” before “In the case”; and | the bill names no machine-readable US Code section |
-| — | add-at-end | by adding at the end the following new paragraphs: | the bill names no machine-readable US Code section |
-| — | add-at-end | Such section is further amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
-| — | add-at-end | Section 1142(b) of title 10, United States Code, is amended by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
 | — | strike | by striking the second sentence; | the bill names no machine-readable US Code section |
 | — | insert | by inserting “(1)” before “The Secretary”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
@@ -452,7 +436,7 @@ complete account of the bill's effect, which it is not.
 | — | replace | in subsection (b)(3), by striking “under this chapter” and inserting “with respect to covered assistance”; | the bill names no machine-readable US Code section |
 | — | replace | in subsection (c), in the matter preceding paragraph (1), by striking “under this chapter” and inserting “with respect to covered assistance”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
-| — | insert | in the matter preceding clause (i), by inserting “using educational assistance under this chapter”; and | the bill names no machine-readable US Code section |
+| — | insert | in the matter preceding clause (i), by inserting “using educational assistance under this chapter” after “training”; and | the bill names no machine-readable US Code section |
 | — | replace | in clause (i)(II), by striking “80 percent” and inserting “100 percent”. | the bill names no machine-readable US Code section |
 | — | replace | in the section heading by striking “High technology” and inserting “High technology and emerging technology”; | the bill names no machine-readable US Code section |
 | — | replace | by striking “high technology” and inserting “high technology or emerging technology” each place such term appears; and | the bill names no machine-readable US Code section |
@@ -470,7 +454,8 @@ complete account of the bill's effect, which it is not.
 | `25 U.S.C. § 5304` | redesignate | by redesignating paragraph (2) as paragraph (5); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 5304` | replace | by striking paragraph (1) and inserting the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `26 U.S.C. § 7701` | insert | Section 1781(a)(4) of title 38, United States Code, is amended by inserting before the comma at the end the following: “, including during the 180-day period following discharge from the program under section 1720G(a) of this title unles… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `26 U.S.C. § 7701` | add-at-end | Section 1720G of title 38, United States Code, is amended by adding at the end the following new subsection: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `26 U.S.C. § 7701` | redesignate | by redesignating subsection (d) as subsection (e); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `26 U.S.C. § 7701` | insert | by inserting after subsection (c) the following new subsection (d): | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `26 U.S.C. § 7701` | replace | in subclause (V), by striking “; and” and inserting a semicolon; | the bill quotes the text struck but describes what replaces it |
 | `26 U.S.C. § 7701` | insert | in the matter preceding item (aa), by inserting “or agreements” after “contracts”; | the bill quotes the text inserted but describes where it goes |
 | `26 U.S.C. § 7701` | insert | in item (aa), by inserting “, including retirement planning services,” after “services”; and | the bill quotes the text inserted but describes where it goes |
@@ -499,28 +484,25 @@ complete account of the bill's effect, which it is not.
 | `38 U.S.C. § 1720F` | insert | in subparagraph (A), by inserting “, including training on how to properly use the Columbia Protocol (also known as the Columbia-Suicide Severity Rating Scale (C–SSRS)) and other screening tools selected by the Secretary” after “manageme… | the bill quotes the text inserted but describes where it goes |
 | `38 U.S.C. § 1720F` | add-at-end | by adding at the end the following new paragraphs: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1720F` | add-at-end | Subsection (h) of such section is amended by adding at the end the following new paragraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 1720F` | redesignate | by redesignating clauses (iii) and (iv) as (v) and (vi), respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 1720F` | amend | by adding the following new clauses (iii) and (iv): | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 1720F` | redesignate | by redesignating clauses (iii) and (iv) as clauses (vi) and (viii), respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 1720F` | insert | by inserting after clause (ii) the following new clauses: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1720F` | add-at-end | Subsection (m) of such section is amended by adding at the end the following new paragraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1720F` | replace | by striking “section a total” and inserting | the bill quotes the text struck but describes what replaces it |
 | `38 U.S.C. § 1720F` | replace | by striking the period at the end and inserting “; and”; and | the bill quotes the text inserted but describes where it goes |
 | `38 U.S.C. § 1720F` | add-at-end | by adding at the end the following new paragraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 1720F` | redesignate | by redesignating paragraphs (5) and (6) as (6) and (7), respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 1720F` | amend | by adding after paragraph (4) the following new paragraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 1720F` | add-at-end | Subsection (q)(11)(A)(ii) of such section is amended by adding at the end the following new sentence: “In the case of a recipient of a grant awarded under this section on or after the date of the enactment of the Take Care of America’s V… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 1720F` | redesignate | by redesignating paragraph (5) and paragraph (6), as added by subsection (d)(2), as paragraphs (6) and (7), respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 1720F` | insert | by inserting after paragraph (4) the following new paragraph (5): | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 1720F` | add-at-end | Subsection (q)(11)(A)(ii) of such section is amended by adding at the end the following new sentence: “In the case of a recipient of a grant awarded under this section on or after the date of the enactment of the Major Richard Star Take … | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1720F` | redesignate | by redesignating clause (xi) as clause (xii); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1720F` | insert | by inserting after clause (x) the following new clause: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `48 U.S.C. § 1988` | add-at-end | Subchapter I of chapter 74 of title 38, United States Code, is amended by adding at the end the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `48 U.S.C. § 1988` | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 7414 the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1712A` | add-at-end | in subsection (d)(4), by adding at the end the following new subparagraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1712A` | add-at-end | by adding at the end the following new subsections: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1709B` | add-at-end | Section 149(a)(4)(B) of the Senator Elizabeth Dole 21st Century Veterans Healthcare and Benefits Improvement Act (Public Law 118–210; 38 U.S.C. 1709B note) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| — | replace | Section 8111(d)(3) of title 38, United States Code, is amended by striking “September 30, 2026” and inserting “September 30, 2027”. | the bill names no machine-readable US Code section |
-| — | insert | by inserting “(1)” before “To the maximum extent practicable, the Secretary”; and | the bill names no machine-readable US Code section |
+| — | replace | by striking “The Secretary” and inserting “(1) To the extent practicable, the Secretary”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
-| `38 U.S.C. § 1709C` | insert | Chapter 17 of title 38, United States Code, is amended by inserting after section 1709C the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 1709C` | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 1709C the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| — | replace | in subsection (a), by striking “in connection with” and all that follows through the period at the end and inserting “in accordance with this section.”; | the bill names no machine-readable US Code section |
+| — | replace | Such section is further amended, in subsection (d)(3), by striking “December 11, 2026” and inserting “September 30, 2027”. | the bill names no machine-readable US Code section |
+| — | replace | by striking “Fisher house” and inserting “Fisher House”; and | the bill names no machine-readable US Code section |
+| — | replace | by striking “in connection with” and all that follows through the period at the end and inserting “in accordance with this section.”; | the bill names no machine-readable US Code section |
 | — | insert | by inserting “described in paragraph (1)” after “family of a veteran”; and | the bill names no machine-readable US Code section |
 | — | insert | by inserting “such” after “accompany”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new paragraphs: | the bill names no machine-readable US Code section |
@@ -531,6 +513,8 @@ complete account of the bill's effect, which it is not.
 | — | redesignate | by redesignating paragraph (5) as paragraph (6); and | the bill names no machine-readable US Code section |
 | — | insert | by inserting after paragraph (4) the following new paragraph (5): | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
+| `38 U.S.C. § 1705A` | insert | Subchapter I of chapter 17 of title 38, United States Code, is amended by inserting after section 1705A the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 1705A` | insert | The table of sections at the beginning of chapter 17 of title 38, United States Code, is amended by inserting after the item relating to section 1705A the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | — | add-at-end | Subchapter II of chapter 17 of title 38, United States Code, is amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
 | — | insert | The table of sections at the beginning of such chapter is amended by inserting after the item related to section 1720L the following new item: | the bill names no machine-readable US Code section |
 | `42 U.S.C. § 1395` | add-at-end | Chapter 1 of title 38, United States Code, is amended by adding at the end the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
@@ -542,12 +526,12 @@ complete account of the bill's effect, which it is not.
 | `38 U.S.C. § 1166` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 1166` | amend | by amending paragraph (5) to read as follows: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | — | add-at-end | Section 1706 of title 38, United States Code, is amended by adding at the end the following new subsection: | the bill names no machine-readable US Code section |
-| `38 U.S.C. § 8106` | insert | Subchapter I of chapter 81 of title 38, United States Code, is amended by inserting after section 8106 the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 8106` | insert | The table of sections at the beginning of such chapter is amended by inserting after the item relating to section 8106 the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | — | amend | Section 309 of title 38, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
+| — | insert | Subchapter I of chapter 7 of such title is amended by inserting after section 715 the following new section (and the table of sections at the beginning of such chapter is amended accordingly): | the bill names no machine-readable US Code section |
 | — | insert | Chapter 81 of title 38, United States Code, is amended by inserting after subchapter VI the following new subchapter: | the bill names no machine-readable US Code section |
-| — | replace | in subsection (a)(1), by striking “seven” and inserting “eight”; and | the bill names no machine-readable US Code section |
-| — | replace | in subsection (b)(10), by striking “Procurement functions” and inserting “Acquisition functions”. | the bill names no machine-readable US Code section |
+| — | replace | in subsection (a)(1), by striking “seven” and inserting “eight”; | the bill names no machine-readable US Code section |
+| — | replace | in subsection (b)(10), by striking “Procurement functions” and inserting “Acquisition functions”; and | the bill names no machine-readable US Code section |
+| — | replace | in subsection (d)(1), by striking “19” and inserting “22”. | the bill names no machine-readable US Code section |
 | — | add-at-end | Subchapter VII of chapter 81 of such title, as added by paragraph (1), is amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
 | — | add-at-end | Subchapter VII of chapter 81 of title 38, United States Code, as added by subsection (a), is amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
 | — | add-at-end | Subchapter VII of chapter 81 of title 38, United States Code, as added by subsection (a) and amended by subsection (b), is further amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
@@ -595,15 +579,10 @@ complete account of the bill's effect, which it is not.
 | — | insert | by inserting after subparagraph (A) the following new subparagraphs: | the bill names no machine-readable US Code section |
 | — | replace | in subparagraph (D), as redesignated by subparagraph (B) of this paragraph, by striking “in subparagraph (A)” and inserting “in this paragraph”; and | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
-| `42 U.S.C. § 1396` | add-at-end | Chapter 17 of title 38, United States Code, is amended by adding at the end the following new subchapter: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `42 U.S.C. § 1396` | add-at-end | The table of sections at the beginning of such chapter is amended by adding at the end the following new items: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| — | insert | in paragraph (1), by inserting “psychologists,” after “chiropractors,”; and | the bill names no machine-readable US Code section |
-| — | strike | in paragraph (3), by striking “psychologists,”. | the bill names no machine-readable US Code section |
-| — | insert | Section 7409(a) of title 38, United States Code, is amended by inserting “psychologists,” after “chiropractors,”. | the bill names no machine-readable US Code section |
+| — | add-at-end | Chapter 17 of title 38, United States Code, is amended by adding at the end the following new subchapter: | the bill names no machine-readable US Code section |
+| — | add-at-end | The table of sections at the beginning of such chapter is amended by adding at the end the following new items: | the bill names no machine-readable US Code section |
 | `38 U.S.C. § 701` | insert | Subchapter I of chapter 7 of title 38, United States Code, is amended by inserting after section 701 the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 701` | insert | The table of sections at the beginning of chapter 7 of such title is amended by inserting after the item relating to section 701 the following new item: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| — | amend | Section 7411 of title 38, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
-| — | replace | The table of sections at the beginning of subchapter I of chapter 74 of title 38, United States Code, is amended by striking the item relating to section 7411 and inserting the following new item: | the bill names no machine-readable US Code section |
 | `38 U.S.C. § 301` | insert | by inserting “(i)” before “The number”; and | the bill quotes the text inserted but describes where it goes |
 | `38 U.S.C. § 301` | add-at-end | by adding at the end the following new clause: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `38 U.S.C. § 301` | strike | in subparagraph (E)(iii), by striking “potential hires or”; and | the bill quotes the text struck but describes what replaces it |
@@ -616,10 +595,12 @@ complete account of the bill's effect, which it is not.
 | `21 U.S.C. § 801` | add-at-end | in subsection (b), by adding at the end the following new paragraph: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `21 U.S.C. § 801` | redesignate | by redesignating paragraph (2) as paragraph (3); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `21 U.S.C. § 801` | insert | by inserting after paragraph (1) the following new paragraph (2): | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| — | strike | by striking subparagraph (D); and | the bill names no machine-readable US Code section |
+| — | redesignate | by redesignating subparagraphs (E), (F), and (G) as subparagraphs (D), (E), and (F), respectively. | the bill names no machine-readable US Code section |
 | — | add-at-end | Subchapter I of chapter 7 of title 38, United States Code, is amended by adding at the end the following new section: | the bill names no machine-readable US Code section |
 | — | insert | The table of sections at the beginning of chapter 7 of such title is amended by inserting after the item relating to section 728 the following new item: | the bill names no machine-readable US Code section |
-| — | insert | Subchapter I of chapter 7 of title 38, United States Code, as amended by section 2(a), is further amended by inserting after section 729 the following new section: | the bill names no machine-readable US Code section |
-| — | insert | The table of sections at the beginning of chapter 7 of such title, as amended by section 2(b), is further amended by inserting after the item relating to section 729 the following new item: | the bill names no machine-readable US Code section |
+| — | insert | Subchapter I of chapter 7 of title 38, United States Code, as amended by section 641(a), is further amended by inserting after section 729 the following new section: | the bill names no machine-readable US Code section |
+| — | insert | The table of sections at the beginning of chapter 7 of such title, as amended by section 641(b), is further amended by inserting after the item relating to section 729 the following new item: | the bill names no machine-readable US Code section |
 | — | insert | in subparagraph (D), by inserting “in improving outcomes for veterans and their spouses, dependents, and caregivers through the delivery of high quality, accessible, and timely health care, benefits, and other services the Secretary cons… | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following new subparagraphs: | the bill names no machine-readable US Code section |
 | — | redesignate | by redesignating subsections (e) and (f) as subsections (f) and (g), respectively; and | the bill names no machine-readable US Code section |
@@ -631,12 +612,7 @@ complete account of the bill's effect, which it is not.
 | — | insert | by inserting after subparagraph (B) the following new subparagraph (C): | the bill names no machine-readable US Code section |
 | — | replace | in subparagraph (D), as redesignated by subparagraph (D) of this paragraph, by striking “subparagraph (A) or (B)” and inserting “subparagraph (A), (B), or (C)”; | the bill names no machine-readable US Code section |
 | — | add-at-end | by adding at the end the following: | the bill names no machine-readable US Code section |
-| `38 U.S.C. § 8103` | strike | in the section heading, by striking “Pilot”; | the bill quotes the text struck but describes what replaces it |
-| `38 U.S.C. § 8103` | strike | in subsection (a), in the subsection heading, by striking “Pilot”; | the bill quotes the text struck but describes what replaces it |
-| `38 U.S.C. § 8103` | strike | by striking “pilot” each place it appears; | the bill quotes the text struck but describes what replaces it |
-| `38 U.S.C. § 8103` | strike | by striking subsection (i); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 8103` | redesignate | by redesignating subsection (j) as subsection (i). | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `38 U.S.C. § 8103` | amend | Paragraph (1) of subsection (b) of such section is amended to read as follows: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `38 U.S.C. § 8103` | amend | Subsection (b)(1) of such section is amended to read as follows: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | — | amend | Section 8120 of title 38, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
 | — | replace | The table of sections at the beginning of chapter 81 of title 38, United States Code, is amended by striking the item relating to section 8120 and inserting the following new item: | the bill names no machine-readable US Code section |
 | `38 U.S.C. § 8104` | insert | Subchapter I of chapter 81 of title 38, United States Code, is amended by inserting after section 8104 the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
