@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6504
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 6504
@@ -48,3 +48,20 @@ An act to treat amounts received as a result of the Texas Smokehouse Creek Fire 
 - 2026-01-12 — On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H642)
 - 2026-01-12 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H642)
 - 2026-01-13 — Received in the Senate and Read twice and referred to the Committee on Finance.
+- 2026-12-11 — 
+- 2026-12-11 — 
+- 2026-12-11 — Amendment SA 7078 agreed to in Senate by Unanimous Consent.
+- 2026-12-11 — Amendment SA 7078 proposed by Senator Cruz. In the nature of a substitute. (consideration: CR S6400)
+- 2026-12-11 — Amendment SA 7079 agreed to in Senate by Unanimous Consent.
+- 2026-12-11 — Amendment SA 7079 proposed by Senator Cruz. To amend the title. (consideration: CR S6400)
+- 2026-12-11 — Measure laid before Senate by unanimous consent. (consideration: CR S6400)
+- 2026-12-11 — Passed Senate with an amendment and an amendment to the Title by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6400)
+- 2026-12-11 — Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.
+- 2026-12-11 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-12-11 — Senate Committee on Finance discharged by Unanimous Consent.
+- 2026-12-11 — Senate amendment agreed to: Amendment SA 7078 agreed to in Senate by Unanimous Consent.
+- 2026-12-11 — Senate amendment agreed to: Amendment SA 7079 agreed to in Senate by Unanimous Consent.
+- 2026-12-11 — Senate amendment proposed (on the floor): Amendment SA 7078 proposed by Senator Cruz.
+- 2026-12-11 — Senate amendment proposed (on the floor): Amendment SA 7079 proposed by Senator Cruz.
+- 2026-12-11 — Senate amendment submitted
+- 2026-12-11 — Senate amendment submitted
