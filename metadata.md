@@ -1,7 +1,7 @@
 ---
 measure: S.Res. 954
 congress: 119
-version: Introduced in Senate
+version: Agreed to Senate
 ---
 
 # S.Res. 954
@@ -32,3 +32,14 @@ A resolution recognizing the service and sacrifice of women veterans.
 
 - 2026-11-10 — Referred to the Committee on Veterans' Affairs. (text: CR S5416)
 - 2026-11-10 — Submitted in Senate
+- 2026-12-11 — 
+- 2026-12-11 — Amendment SA 7080 agreed to in Senate by Unanimous Consent.
+- 2026-12-11 — Amendment SA 7080 proposed by Senator Moreno for Senator Blackburn. To amend the preamble. (consideration: CR S6404)
+- 2026-12-11 — Measure laid before Senate by unanimous consent. (consideration: CR S6404-6405)
+- 2026-12-11 — Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.
+- 2026-12-11 — Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)
+- 2026-12-11 — Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+- 2026-12-11 — Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+- 2026-12-11 — Senate amendment agreed to: Amendment SA 7080 agreed to in Senate by Unanimous Consent.
+- 2026-12-11 — Senate amendment proposed (on the floor): Amendment SA 7080 proposed by Senator Moreno for Senator Blackburn.
+- 2026-12-11 — Senate amendment submitted
