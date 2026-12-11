@@ -1,7 +1,7 @@
 ---
 measure: H.Con.Res. 126
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.Con.Res. 126
@@ -20,9 +20,10 @@ Directing the President, pursuant to section 5(c) of the War Powers Resolution, 
 
 - Rep. Khanna, Ro [D-CA-17] (K000389)
 
-## Committees (1)
+## Committees (2)
 
 - House — Foreign Affairs Committee
+- Senate — Foreign Relations Committee
 
 ## Recorded votes (1)
 
@@ -42,3 +43,4 @@ Directing the President, pursuant to section 5(c) of the War Powers Resolution, 
 - 2026-12-10 — On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354). (text: CR H6842)
 - 2026-12-10 — Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354). (text: CR H6842)
 - 2026-12-10 — The previous question was ordered pursuant to a previous order of the House.
+- 2026-12-11 — Received in the Senate and referred to the Committee on Foreign Relations.
