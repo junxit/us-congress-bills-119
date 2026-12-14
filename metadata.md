@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8730
 congress: 119
-version: Engrossed in House
+version: Placed on Calendar Senate
 ---
 
 # H.R. 8730
@@ -215,3 +215,10 @@ Connected Vehicle Security Act of 2026
 - 2026-12-09 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6670-6676)
 - 2026-12-09 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6670-6676)
 - 2026-12-09 — The title of the measure was amended. Agreed to without objection.
+- 2026-12-10 — 
+- 2026-12-10 — Read the first time. Placed on Senate Legislative Calendar under Read the First Time.
+- 2026-12-10 — Received in the Senate.
+- 2026-12-10 — Senate amendment submitted
+- 2026-12-14 — 
+- 2026-12-14 — Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773.
+- 2026-12-14 — Senate amendment submitted
