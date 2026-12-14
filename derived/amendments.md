@@ -1,7 +1,7 @@
 ---
 measure: S. 5354
 congress: 119
-version: Introduced in Senate
+version: Engrossed in Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-91 amendatory instructions. 14 executed, 77 stated and not applied.
+86 amendatory instructions. 15 executed, 71 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -26,12 +26,12 @@ to guess them.
 
 ### 25 U.S.C. § 4117
 
-> Section 108 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4117) is amended, in the first sentence, by striking “2009 through 2013” and inserting “2027 through 2033”.
+> Section 108 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4117) is amended, in the first sentence, by striking “such sums as may be necessary for each of fiscal years 2009 through 2013” and inserting “$1,243,000,000 for each of fiscal years 2027 through 2033”.
 
 | | |
 |---|---|
-| Removed | `2009 through 2013` |
-| Inserted | `2027 through 2033` |
+| Removed | `such sums as may be necessary for each of fiscal years 2009 through 2013` |
+| Inserted | `$1,243,000,000 for each of fiscal years 2027 through 2033` |
 
 ### 25 U.S.C. § 4161
 
@@ -71,12 +71,12 @@ to guess them.
 
 ### 25 U.S.C. § 4242
 
-> by striking “Congress” and inserting “Committee on Indian Affairs and the Committee on Banking, Housing and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives”; and
+> by striking “Congress” and inserting “the Committee on Indian Affairs and the Committee on Banking, Housing and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives”; and
 
 | | |
 |---|---|
 | Removed | `Congress` |
-| Inserted | `Committee on Indian Affairs and the Committee on Banking, Housing and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives` |
+| Inserted | `the Committee on Indian Affairs and the Committee on Banking, Housing and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives` |
 
 ### 25 U.S.C. § 4211
 
@@ -107,12 +107,12 @@ to guess them.
 
 ### 25 U.S.C. § 4243
 
-> Section 824 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4243) is amended by striking “such sums as may be necessary” and all that follows through the period at the end and inserting “such sums as may be necessary for each of fiscal years 2027 through 2033.”.
+> Section 824 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4243) is amended by striking “such sums as may be necessary” and all that follows through the period at the end and inserting “$22,300,000 for each of fiscal years 2027 through 2033.”.
 
 | | |
 |---|---|
 | Removed | `such sums as may be necessary` |
-| Inserted | `such sums as may be necessary for each of fiscal years 2027 through 2033.` |
+| Inserted | `$22,300,000 for each of fiscal years 2027 through 2033.` |
 
 ### 12 U.S.C. § 1715z-13a
 
@@ -150,6 +150,15 @@ to guess them.
 | Removed | `Notwithstanding` |
 | Inserted | `(a) Eligible entities.—Notwithstanding` |
 
+### 25 U.S.C. § 4133
+
+> Section 203(g) of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4133(g)) is amended by striking “$5,000” and inserting “$22,500, or such higher amount as determined appropriate by the Secretary upon a finding of good cause as specified in a notice published in the Federal Register”.
+
+| | |
+|---|---|
+| Removed | `$5,000` |
+| Inserted | `$22,500, or such higher amount as determined appropriate by the Secretary upon a finding of good cause as specified in a notice published in the Federal Register` |
+
 ## Stated, not applied
 
 Each of these is reproduced as the bill writes it, with the reason
@@ -186,8 +195,9 @@ complete account of the bill's effect, which it is not.
 | `25 U.S.C. § 4164` | insert | by inserting after subsection (c) the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 4167` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 4242` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `25 U.S.C. § 4211` | replace | The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by striking the item relating to section 702 and inserting the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 4211` | add-at-end | Title VII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211 et seq.) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4211` | insert | The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 706 the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `25 U.S.C. § 4211` | insert | The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 705 the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 4222` | replace | by striking “The Director” and inserting the following: | the bill quotes the text struck but describes what replaces it |
 | `25 U.S.C. § 4222` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `42 U.S.C. § 5305` | add-at-end | Section 105 of the Housing and Community Development Act of 1974 (42 U.S.C. 5305) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
@@ -211,18 +221,17 @@ complete account of the bill's effect, which it is not.
 | `12 U.S.C. § 1715z-13a` | insert | in paragraph (3), by inserting “, or where applicable, the direct guarantee endorsement lender,” after “Secretary” in each place that term appears; and | the bill quotes the text inserted but describes where it goes |
 | `25 U.S.C. § 4103` | redesignate | by redesignating paragraphs (8) and (9) as paragraphs (9) and (10), respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 4103` | insert | by inserting after paragraph (7) the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `12 U.S.C. § 1715z-13a` | insert | in subparagraph (B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs such sums as may be necessary for each of fiscal years 2027 through 2033.”; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `12 U.S.C. § 1715z-13a` | insert | in subparagraph (B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs $1,400,000 for each of fiscal years 2027 through 2033.”; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 1715z-13b` | insert | in subsection (b), by inserting “, and to expand homeownership opportunities to Native Hawaiian families who are eligible to receive a homestead under the Hawaiian Homes Commission Act, 1920 (42 Stat. 108) on fee simple lands in the Stat… | the bill quotes the text inserted but describes where it goes |
 | `12 U.S.C. § 4703` | amend | by amending paragraph (2) to read as follows: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `12 U.S.C. § 4703` | redesignate | by redesignating clause (iv) as clause (v); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `12 U.S.C. § 4703` | amend | by adding after clause (iii) the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `12 U.S.C. § 4703` | amend | in subparagraph (B), by amending clause (iv) to read as follows: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 4703` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 4703` | insert | in paragraph (5)(A), by inserting before the semicolon at the end the following: “except, as determined by the Secretary, when there is a loan modification under subsection (i)(1)(B), the term of the loan shall not exceed 40 years”; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 4703` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 1715z-13b` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 1715z-13b` | amend | by amending paragraph (2) to read as follows: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `12 U.S.C. § 1715z-13b` | insert | in paragraph (3)(A), by inserting “or, where applicable, the direct guarantee endorsement lender,” after “Secretary”; and | the bill quotes the text inserted but describes where it goes |
-| `12 U.S.C. § 1715z-13b` | insert | in subsection (j)(5)(B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs such sums as may be necessary for each of fiscal years 2027 through 2033.”. | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `12 U.S.C. § 1715z-13b` | insert | in subsection (j)(5)(B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs $400,000 for each of fiscal years 2027 through 2033.”. | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `42 U.S.C. § 1437f` | redesignate | by redesignating subparagraph (D) as subparagraph (E); and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `25 U.S.C. § 4111` | insert | by inserting after subparagraph (C) the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `42 U.S.C. § 11360` | redesignate | by redesignating paragraphs (32) through (35) as paragraphs (33) through (36) respectively; and | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
@@ -230,9 +239,3 @@ complete account of the bill's effect, which it is not.
 | `42 U.S.C. § 11383` | insert | in section 423(g) (42 U.S.C. 11383(g)), by inserting “Indian tribe, tribally designated housing entity,” after “private nonprofit organization,”; and | the bill quotes the text inserted but describes where it goes |
 | `25 U.S.C. § 4103` | strike | in subsection (a), as so designated, by striking “(as defined in section 4 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4103))”; and | the bill quotes the text struck but describes what replaces it |
 | `42 U.S.C. § 2000d` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4211` | add-at-end | Title VII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211 et seq.), as amended by this Act, is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4211` | insert | The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 706, as added by this Act,… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4221` | add-at-end | Title VIII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4221 et seq.) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4221` | insert | The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 824 the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4211` | add-at-end | Title VII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211 et seq.), as amended by this Act, is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `25 U.S.C. § 4211` | insert | The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 707, as added by this Act,… | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |

@@ -55,7 +55,7 @@ Section 105 of the Native American Housing Assistance and Self-Determination Act
   >     - **(B)** the sum of the other sources of Federal funds described in subparagraph (A) do not exceed 49 percent of the Federal share of the project cost; and
   >     - **(C)** the recipient’s Indian tribe or the Director of the Department of Hawaiian Homelands, as applicable, has assumed all of the responsibilities for environmental review, decision making, and action pursuant to this section, section 806 of this Act, or title I of the Housing and Community Development Act of 1974 (42 U.S.C. 5301 et seq.), as applicable.
   >   - **(2)** *Effect* Upon completion of an environmental review for a project described in paragraph (1) in accordance with procedures established by the Secretary, as applicable, no other Federal agency providing additional Federal funds for the project shall be required to conduct a separate or supplemental environmental review for purposes of compliance with the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) or any other provision of Federal law described in paragraph (1), except to the extent that the project is materially changed in a manner that was not analyzed in the consolidated review.
-  > - **(f)** *Environmental streamlining* With respect to a project carried using amounts provided under this Act, including under title VIII of this Act or grants made to an Indian tribe under title I of the Housing and Community Development Act of 1974 (42 U.S.C. 5301 et seq.), each of the following applies:
+  > - **(f)** *Environmental streamlining* With respect to a project carried out using amounts provided under this Act, including under title VIII of this Act, or grants made to an Indian tribe under title I of the Housing and Community Development Act of 1974 (42 U.S.C. 5301 et seq.), each of the following applies:
   >   - **(1)** *General exemption* Notwithstanding any other provision of law, the following activities are exempt from any environmental review requirements:
   >     - **(A)** An activity for which a similar statutory exemption applies to comparable activities carried out by another Federal agency.
   >     - **(B)** An affordable housing activity with a total development cost of not more than $250,000.
@@ -72,10 +72,10 @@ Section 105 of the Native American Housing Assistance and Self-Determination Act
   >       - **(i)** *Remote area* The term remote area means an area with a United States Postal Service ZIP Code that has a level 1 Frontier and Remote Area code, as most recently posted on the website of the Department of Agriculture.
   >       - **(ii)** *Target housing* The term target housing means target housing, as defined in section 1004 of the Residential Lead-Based Paint Hazard Reduction Act of 1992 (42 U.S.C. 4851b), that is assisted under this Act.
   >     - **(B)** *Testing* Lead paint testing of target housing that is in a remote area, and that is being rehabilitated, renovated, repaired, or painted in a manner that will repair or disturb building components that are painted or coated, shall be conducted through—
-  >       - **(i)** paint chip testing, lead-based paint inspection, visual assessment for deteriorated paint, or a lead risk assessment for lead-based paint hazards, as applicable in accordance with section 302 of the Lead-Based Paint Poisoning Prevention Act (42 U.S.C. 4822); or
+  >       - **(i)** paint chip testing, lead-based paint inspection, visual assessment for deteriorated paint, or a lead risk assessment for lead-based paint hazards, as applicable, in accordance with section 302 of the Lead-Based Paint Poisoning Prevention Act (42 U.S.C. 4822); or
   >       - **(ii)** a visual assessment for deteriorated paint and use of lead test kits approved by the Environmental Protection Agency in accordance with section 402 or 404, as applicable, of the Toxic Substances Control Act (15 U.S.C. 2682, 2684) on each building component that is painted or coated and is to be disturbed.
   >   - **(5)** *Federal Flood Risk Management Standards* The project shall not be subject to the Federal Flood Risk Management Standards, and the Secretary shall revise regulations governing floodplain management and the protection of wetlands to exclude the Federal Flood Risk Management Standards from applying to such projects.
-  >   - **(6)** *Exemption from flood insurance requirements* Notwithstanding any provision of law, the Secretary may provide financial assistance for acquisition or construction purposes to Indian tribes and tribally designated housing entities under any program administered by the Secretary for a property that—
+  >   - **(6)** *Exemption from flood insurance requirements* Notwithstanding any other provision of law, the Secretary may provide financial assistance for acquisition or construction purposes to Indian tribes and tribally designated housing entities under any program administered by the Secretary for a property that—
   >     - **(A)** is owned by the Indian tribe, tribally designated housing entity, tribal organization, or other Tribal entity; and
   >     - **(B)** is—
   >       - **(i)** not covered by flood insurance; or
@@ -101,7 +101,7 @@ Section 105 of the Native American Housing Assistance and Self-Determination Act
 
 ## § 4. Authorization of appropriations
 
-Section 108 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4117) is amended, in the first sentence, by striking “2009 through 2013” and inserting “2027 through 2033”.
+Section 108 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4117) is amended, in the first sentence, by striking “such sums as may be necessary for each of fiscal years 2009 through 2013” and inserting “$1,243,000,000 for each of fiscal years 2027 through 2033”.
 
 ## § 5. Eligible families
 
@@ -112,12 +112,12 @@ The Native American Housing Assistance and Self-Determination Act of 1996 (25 U.
   >   - **(A)** *Essential families* Notwithstanding paragraph (1), a recipient may provide housing or housing assistance provided through affordable housing activities assisted with grant amounts under this Act for a family on an Indian reservation or other Indian area if the recipient determines that—
   >     - **(i)** the presence of the family on the Indian reservation or other Indian area is essential to the well-being of Indian families; and
   >     - **(ii)** the need for housing for the family cannot reasonably be met without such assistance.
-  >   - **(B)** *Homeownership assistance* Notwithstanding paragraph (1), a recipient may provide assistance for homeownership activities under section 202 or title VI of this Act with grant amounts under this Act for Indian families with a household income that does not exceed 120 percent of the median income for the area, as determined by the Secretary, and such housing shall be considered affordable housing for purposes of this Act, provided a recipient shall not use more than 20 percent of its annual grant under this Act to serve such families.
+  >   - **(B)** *Homeownership assistance* Notwithstanding paragraph (1), a recipient may provide assistance for homeownership activities under section 202 or title VI of this Act with grant amounts under this Act for Indian families with a household income that does not exceed 120 percent of the median income for the area, as determined by the Secretary, and such housing shall be considered affordable housing for purposes of this Act, provided that a recipient shall not use more than 20 percent of its annual grant under this Act to serve such families.
 
 - **(2)** in section 809(a)(2) (25 U.S.C. 4228(a)(2)), by amending subparagraph (B) to read as follows:
   > - **(B)** *Exception to low-income requirement*
-  >   - **(i)** *In general* The Director may provide assistance for homeownership activities under—
-  >     - **(I)** section 810(b) for Native Hawaiian families with a household income that does not exceed 120 percent of the median income for the area, as determined by the Secretary, and such housing shall be considered affordable housing for purposes of this title; or
+  >   - **(i)** *In general* The Director may provide assistance for—
+  >     - **(I)** homeownership activities under section 810(b) for Native Hawaiian families with a household income that does not exceed 120 percent of the median income for the area, as determined by the Secretary, and such housing shall be considered affordable housing for purposes of this title; or
   >     - **(II)** loan guarantee activities under section 184A of the Housing and Community Development Act of 1992 (12 U.S.C. 1715z–13b) to Native Hawaiian families who are not low-income families, to the extent that the Secretary approves the activities under that section to address a need for housing for those families that cannot be reasonably met without that assistance.
   >   - **(ii)** *Limitation* The Director shall not use more than 20 percent of a grant provided under this title to serve families described in clause (i)(I).
 
@@ -158,23 +158,23 @@ The Native American Housing Assistance and Self-Determination Act of 1996 (25 U.
   - **(A)** in subsection (a)(1)—
     - **(i)** in subparagraph (C), by striking “and” at the end; and
     - **(ii)** by adding at the end the following:
-      > - **(E)** notwithstanding any other provision of this paragraph, in the case of rental housing that is made available to a current rental family for conversion to a homebuyer or a lease-purchase unit, that the current rental family can purchase through a contract of sale, lease-purchase agreement, or any other sales agreement, is made available for purchase only by the current rental family, if the rental family was a low-income family at the time of their initial occupancy of such unit; and
+      > - **(E)** notwithstanding any other provision of this paragraph, in the case of rental housing that is made available to a current rental family for conversion to a homebuyer or a lease-purchase unit, that the current rental family can purchase through a contract of sale, lease-purchase agreement, or any other sales agreement, is made available for purchase only by the current rental family, if the rental family was a low-income family at the time of its initial occupancy of such unit; and
 
   - **(B)** in subsection (c)—
     - **(i)** by striking “The provisions” and inserting the following:
       > - **(1)** *In general* The provisions
 
     - **(ii)** by adding at the end the following:
-      > - **(2)** *Applicability to improvements* The provisions of subsection (a)(2) regarding binding commitments for the remaining useful life of property shall not apply to improvements of privately owned homes if the cost of the improvements do not exceed 10 percent of the maximum total development cost for the home.
+      > - **(2)** *Applicability to improvements* The provisions of subsection (a)(2) regarding binding commitments for the remaining useful life of property shall not apply to improvements of privately owned homes if the cost of the improvements does not exceed 10 percent of the maximum total development cost for the home.
 
 - **(2)** in section 813(a) (25 U.S.C. 4232(a))—
   - **(A)** in paragraph (1)—
     - **(i)** in subparagraph (A), by striking “and” at the end; and
     - **(ii)** by adding at the end the following:
-      > - **(C)** notwithstanding any other provision of this paragraph, in the case of rental housing that is made available to a current rental family for conversion to a homebuyer or a lease-purchase unit, the current rental family can purchase through a contract of sale, lease-purchase agreement, or any other sales agreement, is made available for purchase only by the current rental family, if the rental family was a low-income family at the time of their initial occupancy of such unit; and
+      > - **(C)** notwithstanding any other provision of this paragraph, in the case of rental housing that is made available to a current rental family for conversion to a homebuyer or a lease-purchase unit, that the current rental family can purchase through a contract of sale, lease-purchase agreement, or any other sales agreement, is made available for purchase only by the current rental family, if the rental family was a low-income family at the time of its initial occupancy of such unit; and
 
   - **(B)** by adding at the end the following:
-    > - **(3)** *Applicability to improvements* The provisions of subsection (a)(2) regarding binding commitments for the remaining useful life of property or other period as determined by the Secretary shall not apply to improvements of privately owned homes if the cost of the improvements do not exceed 10 percent of the maximum total development cost for the home.
+    > - **(3)** *Applicability to improvements* The provisions of subsection (a)(2) regarding binding commitments for the remaining useful life of property or other period as determined by the Secretary shall not apply to improvements of privately owned homes if the cost of the improvements does not exceed 10 percent of the maximum total development cost for the home.
 
 ## § 11. Lease requirements and tenant selection
 
@@ -187,7 +187,7 @@ Section 207 of the Native American Housing Assistance and Self-Determination Act
 - **(a)** *In general* Subtitle A of title II of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4131 et seq.) is amended by adding at the end the following:
   > ## § 211. Housing counseling certification exemption
   >
-  > - **(a)** *In general* Notwithstanding section 106(g)(1) of the Housing and Urban Development Act of 1968 (12 U.S.C. 1701x(g)(1)), Indian tribes, Tribal organizations, tribally designated housing entities, and the Department of Hawaiian Home Lands carrying out homeownership counseling or rental housing counseling under section 105(a)(20) of the Housing and Community Development Act of 1974 (42 U.S.C. 5305(a)(20)) or section 202(3) or 810(b)(2)(A) of this Act may not be required to comply with any housing counseling certification requirements established by the Secretary.
+  > - **(a)** *In general* Notwithstanding section 106(g)(1) of the Housing and Urban Development Act of 1968 (12 U.S.C. 1701x(g)(1)), Indian tribes, tribal organizations, tribally designated housing entities, and the Department of Hawaiian Home Lands carrying out homeownership counseling or rental housing counseling under section 105(a)(20) of the Housing and Community Development Act of 1974 (42 U.S.C. 5305(a)(20)) or section 202(3) or 810(b)(2)(A) of this Act may not be required to comply with any housing counseling certification requirements established by the Secretary.
   > - **(b)** *Rule of construction* Nothing in this section shall be construed to limit the ability of an entity described in subsection (a) to obtain a housing counseling certification from the Secretary.
 
 - **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 210 the following:
@@ -228,17 +228,17 @@ The Native American Housing Assistance and Self-Determination Act of 1996 (25 U.
 - **(2)** in section 823 (25 U.S.C. 4242)—
   - **(A)** in subsection (a), in the matter preceding paragraph (1)—
     - **(i)** by striking “90” and inserting “180”; and
-    - **(ii)** by striking “Congress” and inserting “Committee on Indian Affairs and the Committee on Banking, Housing and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives”; and
+    - **(ii)** by striking “Congress” and inserting “the Committee on Indian Affairs and the Committee on Banking, Housing and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives”; and
   - **(B)** by adding at the end the following:
     > - **(c)** *Public availability* The report described in subsection (a) shall be made publicly available, including to recipients.
 
 ## § 16. 99-year leasehold interest in trust or restricted lands for housing purposes
 
-Section 702 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211) is amended—
-
-- **(1)** in the section heading, by striking “50-year” and inserting “99-year”;
-- **(2)** in subsection (b), by striking “50 years” and inserting “99 years”; and
-- **(3)** in subsection (c)(2), by striking “50 years” and inserting “99 years”.
+- **(a)** *In general* Section 702 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211) is amended—
+  - **(1)** in the section heading, by striking “50-year” and inserting “99-year”;
+  - **(2)** in subsection (b), by striking “50 years” and inserting “99 years”; and
+  - **(3)** in subsection (c)(2), by striking “50 years” and inserting “99 years”.
+- **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by striking the item relating to section 702 and inserting the following:
 
 ## § 17. Innovative readiness training program coordination
 
@@ -251,7 +251,7 @@ Section 702 of the Native American Housing Assistance and Self-Determination Act
   >   - **(2)** the synchronization of project planning and execution to ensure that Program construction activities directly support the affordable housing goals and priorities identified in a housing plan submitted under section 102; and
   >   - **(3)** the identification and communication of best practices to Indian tribes for leveraging Program resources, including guidance on project eligibility and application processes.
 
-- **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 706 the following:
+- **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 705 the following:
 
 ## § 18. Amendments for block grants for affordable housing activities
 
@@ -265,7 +265,7 @@ Section 802(e) of the Native American Housing Assistance and Self-Determination 
 
 ## § 19. Reauthorization of housing assistance for Native Hawaiians
 
-Section 824 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4243) is amended by striking “such sums as may be necessary” and all that follows through the period at the end and inserting “such sums as may be necessary for each of fiscal years 2027 through 2033.”.
+Section 824 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4243) is amended by striking “such sums as may be necessary” and all that follows through the period at the end and inserting “$22,300,000 for each of fiscal years 2027 through 2033.”.
 
 ## § 20. Community-based development organizations and special activities by Indian tribes
 
@@ -273,10 +273,10 @@ Section 105 of the Housing and Community Development Act of 1974 (42 U.S.C. 5305
 
 > - **(i)** *Special activities by Indian tribes*
 >   - **(1)** *Definitions* In this paragraph:
->     - **(A)** *Tribal organization* The term tribal organization has the meaning the term in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304).
+>     - **(A)** *Tribal organization* The term tribal organization has the meaning given the term in section 4 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5304).
 >     - **(B)** *Tribally designated housing entity* The term tribally designated housing entity has the meaning given the term in section 4 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4103).
 >   - **(2)** *Authorization* An Indian tribe (or a tribal organization or tribally designated housing entity designated by the Indian tribe) receiving a grant under section 106(a)(1)—
->     - **(A)** is authorized to directly carry out activities described in section 106(a)(15), including the new construction of affordable housing; and
+>     - **(A)** is authorized to directly carry out activities described in section 105(a)(15), including the new construction of affordable housing; and
 >     - **(B)** may not be subject to any limitation on the percentage of the grant that may be used to carry out the activities described in subparagraph (A).
 
 ## § 21. Eligibility for housing counseling grants
@@ -331,14 +331,14 @@ Section 106(a)(4) of the Housing and Urban Development Act of 1968 (12 U.S.C. 17
         > - **(A)** *In general* Except as provided in subparagraph (B), before
 
       - **(ii)** by adding at the end the following:
-        > - **(B)** *Exception* Subparagraph (A) shall not apply when the Secretary exercises its discretion to delegate direct guarantee endorsement authority to eligible lenders under subsection (b)(4)(B)(i).
+        > - **(B)** *Exception* Subparagraph (A) shall not apply when the Secretary exercises the discretion of the Secretary to delegate direct guarantee endorsement authority to eligible lenders under subsection (b)(4)(B)(i).
 
     - **(B)** in paragraph (2)—
       - **(i)** by striking “The Secretary” and inserting the following:
         > - **(A)** *In general* Except as provided in subparagraph (B), the Secretary
 
       - **(ii)** by adding at the end the following:
-        > - **(B)** *Exceptions* When the Secretary exercises its discretion to delegate direct guarantee endorsement authority to eligible lenders under subsection (b)(4)(B)(i)—
+        > - **(B)** *Exceptions* When the Secretary exercises the discretion of the Secretary to delegate direct guarantee endorsement authority to eligible lenders under subsection (b)(4)(B)(i)—
         >   - **(i)** subparagraph (A) shall not apply; and
         >   - **(ii)** the direct guarantee endorsement lender may issue a certificate under this paragraph as evidence of the guarantee in accordance with requirements established by the Secretary.
 
@@ -349,7 +349,7 @@ Section 106(a)(4) of the Housing and Urban Development Act of 1968 (12 U.S.C. 17
       > - **(8)** The term tribally designated housing entity has the meaning given the term in section 4 of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4103).
 
 - **(b)** *Loan guarantees for Indian housing* Section 184(i)(5) of the Housing and Community Development Act of 1992 (12 U.S.C. 1715z–13a(i)(5)) is amended—
-  - **(1)** in subparagraph (B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs such sums as may be necessary for each of fiscal years 2027 through 2033.”; and
+  - **(1)** in subparagraph (B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs $1,400,000 for each of fiscal years 2027 through 2033.”; and
   - **(2)** in subparagraph (C), by striking “2008 through 2012” and inserting “2027 through 2033”.
 
 ## § 23. Loan guarantees for Native Hawaiian housing
@@ -362,10 +362,8 @@ Section 184A of the Housing and Community Development Act of 1992 (12 U.S.C. 171
     > - **(2)** *Eligible housing* The loan shall be used to construct, acquire, refinance, or rehabilitate 1- to 4-family dwellings that are standard housing.
 
   - **(B)** in paragraph (4)—
-    - **(i)** in subparagraph (B)—
-      - **(I)** by redesignating clause (iv) as clause (v); and
-      - **(II)** by adding after clause (iii) the following:
-        > - **(iv)** Any other lender that is supervised, approved, regulated, or insured by any agency of the Federal Government, including any entity certified as a community development financial institution by the Community Development Financial Institutions Fund established under section 104(a) of the Riegle Community Development and Regulatory Improvement Act of 1994 (12 U.S.C. 4703(a)).
+    - **(i)** in subparagraph (B), by amending clause (iv) to read as follows:
+      > - **(iv)** Any other lender that is supervised, approved, regulated, or insured by any agency of the Federal Government, including any entity certified as a community development financial institution by the Community Development Financial Institutions Fund established under section 104(a) of the Riegle Community Development and Regulatory Improvement Act of 1994 (12 U.S.C. 4703(a)).
 
     - **(ii)** by adding at the end the following:
       > - **(C)** *Direct guarantee endorsement and indemnification*
@@ -401,7 +399,7 @@ Section 184A of the Housing and Community Development Act of 1992 (12 U.S.C. 171
     >     - **(ii)** the direct guarantee endorsement lender may issue a certificate under this paragraph as evidence of the guarantee in accordance with requirements prescribed by the Secretary.
 
   - **(C)** in paragraph (3)(A), by inserting “or, where applicable, the direct guarantee endorsement lender,” after “Secretary”; and
-- **(4)** in subsection (j)(5)(B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs such sums as may be necessary for each of fiscal years 2027 through 2033.”.
+- **(4)** in subsection (j)(5)(B), by inserting after the first sentence the following: “There are authorized to be appropriated for those costs $400,000 for each of fiscal years 2027 through 2033.”.
 
 ## § 24. Rental assistance for homeless or at-risk Indian veterans
 
@@ -469,7 +467,7 @@ Title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11360 et seq.)
     >   - **(1)** *Definitions* In this subsection:
     >     - **(A)** *Formula area* The term formula area has the meaning given the term in section 1000.302 of title 24, Code of Federal Regulations, or any successor regulation.
     >     - **(B)** *Tribal project* The term Tribal project means a project in which amounts provided under this Act shall be used specifically to benefit Tribal communities or Tribal members.
-    >   - **(2)** *Exemptions* With respect to grants awarded to carry out eligible activities under this subtitle, title VI of the Civil Rights Act of 1964 (42 U.S.C. 2000d et seq.) and title VIII of the Civil Rights Act of 1968 (42 U.S.C. 3601 et seq.) shall not apply to applications or awards for—
+    >   - **(2)** *Exemptions* With respect to grants awarded to carry out eligible activities under this subtitle, title VI of the Civil Rights Act of 1964 (42 U.S.C. 2000d et seq.) and the Fair Housing Act (42 U.S.C. 3601 et seq.) shall not apply to applications or awards for—
     >     - **(A)** projects to be carried out—
     >       - **(i)** on or off reservation or trust lands for awards made to Indian tribes or tribally designated housing entities; or
     >       - **(ii)** on reservation or trust lands for awards made to eligible entities; or
@@ -485,114 +483,6 @@ Title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11360 et seq.)
     >     - **(B)** would expedite or facilitate the use of funds.
     > - **(f)** *Environmental review* Projects under this title shall be treated as assistance for special projects that are subject to section 305(c) of the Multifamily Housing Property Disposition Reform Act of 1994 (42 U.S.C. 3547), and subject to the regulations issued by the Secretary to implement such section, and with respect to projects under this title, an Indian tribe shall be considered a State for purposes of section 305(c) of such Act.
 
-## § 26. Program for housing assistance for homeless American Indians and Alaska Natives
+## § 26. De minimis exemption
 
-- **(a)** *In general* Title VII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211 et seq.), as amended by this Act, is amended by adding at the end the following:
-  > ## § 707. Program for housing assistance for homeless American Indians and Alaska Natives
-  >
-  > - **(a)** *Definitions* In this section:
-  >   - **(1)** *American Indians and Alaska Natives* The term American Indians and Alaska Natives means individuals who are regarded as American Indian or Alaska Native by the Indian or Alaska Native community in which the individual lives, as evidenced by tribal membership, enrollment, eligibility for enrollment, active participation in tribal affairs, or other indicia of community affiliation.
-  >   - **(2)** *Domestic violence* The term domestic violence has the meaning given the term in section 40002(a) of the Violence Against Women Act of 1994 (34 U.S.C. 12291(a)).
-  >   - **(3)** *Eligible American Indians and Alaska Natives* The term eligible American Indians and Alaska Natives means American Indians and Alaska Natives who are homeless or at risk of homelessness, as defined by the Indian tribe.
-  >   - **(4)** *Eligible recipient* The term eligible recipient means an Indian tribe, or a tribally designated housing entity or tribal organization designated by such Indian tribe to apply for a grant on its behalf under this section.
-  >   - **(5)** *Homeless youth* The term homeless youth has the meaning given the term in section 387 of the Runaway and Homeless Youth Act (34 U.S.C. 11279).
-  >   - **(6)** *Program* The term Program means the program established under subsection (b).
-  >   - **(7)** *Secretary of Health and Human Services* The term Secretary of Health and Human Services means the Secretary of Health and Human Services, acting through the Indian Health Service.
-  > - **(b)** *Establishment*
-  >   - **(1)** *In general* The Secretary, in coordination with the Secretary of Health and Human Services, shall establish and administer a grant program to provide rental assistance and supportive housing services to be known as the “Tribal Homeless Housing Assistance Grant Program” for American Indians and Alaska Natives who are homeless or at risk of homelessness.
-  >   - **(2)** *Purpose* The purpose of this section is to establish a supportive housing competitive grant program that—
-  >     - **(A)** provides rental assistance for American Indians and Alaska Natives who are homeless or at risk of homelessness;
-  >     - **(B)** integrates supportive services and case management;
-  >     - **(C)** prioritizes homeless youth, families with children, and survivors of domestic violence;
-  >     - **(D)** strengthens tribal self-determination in housing administration; and
-  >     - **(E)** reduces and prevents homelessness in tribal communities and Native populations.
-  >   - **(3)** *Management* Except as otherwise provided in this section, the Secretary shall administer the Program in a manner similar to the program under section 8(o)(19) of the United States Housing Act of 1937 (42 U.S.C. 1437f(o)(19)) and the demonstration program established under paragraph (5) under the heading “Tenant-based rental assistance” under the heading “Public and Indian Housing” in title II of division K of the Consolidated and Further Continuing Appropriations Act, 2015 (Public Law 113–235; 128 Stat. 2732), in accordance with the regulations promulgated to carry out those programs.
-  >   - **(4)** *Authorization* Of the amounts made available for grants under title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11360 et seq.) each fiscal year, the Secretary may make available not more than 5 percent to carry out this section.
-  > - **(c)** *Consultation* The Secretary, in coordination with the Secretary of Health and Human Services, shall consult with eligible recipients to ensure effective delivery of grants under the Program.
-  > - **(d)** *Application* Each eligible recipient applying for a grant under the Program shall submit to the Secretary an application that describes how the eligible recipient will provide 2 years of mandatory case management services to eligible American Indians and Alaska Natives under the Program, including in partnership with other qualified organizations or the Indian Health Service, when appropriate.
-  > - **(e)** *Use of funds*
-  >   - **(1)** *Supportive services*
-  >     - **(A)** *In general* An eligible recipient receiving a grant under the Program—
-  >       - **(i)** may use the grant to provide supportive services to eligible American Indians and Alaska Natives; and
-  >       - **(ii)** shall determine the supportive services that are necessary and appropriate to prevent or end homelessness, reducing housing instability, preserving family unity where housing instability is a contributing factor, or promote long-term housing stability.
-  >     - **(B)** *Tribal flexibility* An eligible recipient receiving a grant under the Program shall determine the nature, scope, and delivery of supportive services described in subparagraph (A), which may include services to address behavioral health needs, substance use disorders, transportation barriers, employment and education needs, child welfare involvement, domestic violence, or other barriers to housing stability identified by the eligible recipient.
-  >     - **(C)** *Deference to tribal determination* The Secretary—
-  >       - **(i)** shall defer to the determination of an eligible recipient regarding the design, scope, and delivery of supportive services under subparagraph (B), including culturally appropriate and traditional services identified by the eligible recipient; and
-  >       - **(ii)** may not require a showing that a specific service category is authorized under any other Federal housing or homeless assistance program, provided that the eligible recipient determines and documents that the services are reasonably related to the housing stability for eligible American Indians and Alaska Natives.
-  >   - **(2)** *Priority* An eligible recipient that receives a grant under the Program shall prioritize providing assistance to homeless youth, families with children, and survivors of domestic violence.
-  > - **(f)** *Funding criteria* Grants awarded under the Program shall be based on need, administrative capacity, service of homeless youth, families with children and survivors of domestic violence, and other criteria established by the Secretary, in consultation with the Secretary of Health and Human Services and eligible recipients.
-  > - **(g)** *Administration and waiver authority* The Secretary may waive, or specify alternative requirements for, any provision of any statute or regulation that the Secretary administers in connection with the use of funds made available under the Program (except for requirements related to fair housing, nondiscrimination, and labor standards), upon a finding by the Secretary that any such waiver or alternative requirement is necessary for the effective delivery and administration of such assistance.
-  > - **(h)** *Renewal grants* The Secretary may set aside amounts made available under subsection (b)(4) for renewal grants under the Program and define renewal criteria, including data reporting.
-  > - **(i)** *Study on barriers to implementation* Not later than 2 years after the date of enactment of this section, and every 5 years thereafter, the Secretary, in coordination with the Secretary of Health and Human Services, shall review and submit to Congress a report on the implementation of the Program, including any recommendations to improve the Program and its implementation.
-
-- **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 706, as added by this Act, the following:
-
-## § 27. Program for housing assistance for homeless Native Hawaiians
-
-- **(a)** *In general* Title VIII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4221 et seq.) is amended by adding at the end the following:
-  > ## § 825. Program for housing assistance for homeless Native Hawaiians
-  >
-  > - **(a)** *Definitions* In this section:
-  >   - **(1)** *Domestic violence* The term domestic violence has the meaning given the term in section 40002(a) of the Violence Against Women Act of 1994 (34 U.S.C. 12291(a)).
-  >   - **(2)** *Eligible Native Hawaiian* The term eligible Native Hawaiian means a Native Hawaiian who is homeless or at risk of homelessness, as defined in sections 103 and 401 of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11302, 11360).
-  >   - **(3)** *Eligible recipient* The term eligible recipient means the Department of Hawaiian Home Lands, a Native Hawaiian Organization, or a Native Hawaiian community-based organization.
-  >   - **(4)** *Homeless youth* The term homeless youth has the meaning given the term in section 387 of the Runaway and Homeless Youth Act (34 U.S.C. 11279).
-  >   - **(5)** *Native Hawaiian organization; Native Hawaiian community-based organization* The terms Native Hawaiian organization and Native Hawaiian community-based organization have the meanings given those terms in section 6207 of the Native Hawaiian Education Act (20 U.S.C. 7517).
-  >   - **(6)** *Program* The term Program means the program established under subsection (b).
-  >   - **(7)** *Secretary of the Interior* The term Secretary of the Interior means the Secretary of the Interior, acting through the Office of Native Hawaiian Relations.
-  > - **(b)** *Establishment*
-  >   - **(1)** *In general* The Secretary, in coordination with the Secretary of the Interior, shall establish and administer a grant program to provide rental assistance and supportive housing services for Native Hawaiians who are homeless or at risk of homelessness, to be known as the “Native Hawaiian Homeless Housing Assistance Grant Program”.
-  >   - **(2)** *Purpose* The purpose of this section is to establish a supportive housing competitive grant program that—
-  >     - **(A)** provides rental assistance for Native Hawaiians who are homeless or at risk of homelessness;
-  >     - **(B)** integrates supportive services and case management;
-  >     - **(C)** prioritizes homeless youth, families with children, and survivors of domestic violence;
-  >     - **(D)** strengthens Native Hawaiian self-determination in housing administration; and
-  >     - **(E)** reduces and prevents homelessness in Native Hawaiian populations.
-  >   - **(3)** *Management* Except as otherwise provided in this section, the Secretary shall administer the Program in a manner similar to the program under section 8(o)(19) of the United States Housing Act of 1937 (42 U.S.C. 1437f(o)(19)) and the demonstration program established under paragraph (5) under the heading “Tenant-based rental assistance” under the heading “Public and Indian Housing” in title II of division K of the Consolidated and Further Continuing Appropriations Act, 2015 (Public Law 113–235; 128 Stat. 2732), in accordance with the regulations promulgated to carry out those programs.
-  >   - **(4)** *Authorization* Of the amounts made available for grants under title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11360 et seq.) each fiscal year, the Secretary may make available not more than 0.2 percent of such amounts to carry out this section.
-  > - **(c)** *Consultation* The Secretary, in coordination with the Secretary of the Interior, shall consult with eligible recipients to ensure effective delivery of grants under the Program.
-  > - **(d)** *Application* Each eligible recipient applying for a grant under the Program shall submit to the Secretary an application that describes how the eligible recipient will provide 2 years of mandatory case management services to eligible Native Hawaiians under the Program, including in partnership with other qualified organizations, when appropriate.
-  > - **(e)** *Use of funds*
-  >   - **(1)** *Supportive services*
-  >     - **(A)** *In general* An eligible recipient receiving a grant under the Program—
-  >       - **(i)** may use the grant to provide supportive services to eligible Native Hawaiians; and
-  >       - **(ii)** shall determine the supportive services that are necessary and appropriate to prevent or end homelessness, reduce housing instability, preserve family unity where housing instability is a contributing factor, or promote long-term housing stability.
-  >     - **(B)** *Tribal flexibility* An eligible recipient receiving a grant under the Program shall determine the nature, scope, and delivery of supportive services described in subparagraph (A), which may include services to address behavioral health needs, substance use disorders, transportation barriers, employment and education needs, child welfare involvement, domestic violence, or other barriers to housing stability identified by the eligible recipient.
-  >     - **(C)** *Deference to Native Hawaiian determination* The Secretary—
-  >       - **(i)** shall defer to the determination of an eligible recipient regarding the design, scope, and delivery of supportive services under subparagraph (B), including culturally appropriate and traditional services identified by the eligible recipient; and
-  >       - **(ii)** may not require a showing that a specific service category is authorized under any other Federal housing or homeless assistance program, provided that the eligible recipient determines and documents that the services are reasonably related to the housing stability for eligible Native Hawaiians.
-  >   - **(2)** *Priority* An eligible recipient that receives a grant under the Program shall prioritize providing assistance to homeless youth, families with children, and survivors of domestic violence.
-  > - **(f)** *Funding criteria* Grants awarded under the Program shall be based on need, administrative capacity, service of homeless youth, families with children, and survivors of domestic violence, and other criteria established by the Secretary, in consultation with the Office of Native Hawaiian Relations in the Department of the Interior and eligible recipients.
-  > - **(g)** *Administration and waiver authority* The Secretary may—
-  >   - **(1)** waive, or specify alternative requirements for, any provision of any statute or regulation that the Secretary administers in connection with the use of funds made available under the Program (except for requirements related to fair housing, nondiscrimination, labor standards, and the environment), upon a finding by the Secretary that any such waivers or alternative requirements are necessary for the effective delivery and administration of such assistance; and
-  >   - **(2)** by regulation provide for the release of funds for specific projects to eligible recipients under this section if the Department of Hawaiian Home Lands assumes all of the responsibilities for environmental review, decision making, and action pursuant to section 806(a)(1)(B).
-  > - **(h)** *Renewal grants* The Secretary may set aside amounts made available under subsection (b)(4) for renewal grants under the Program and define renewal criteria, including data reporting.
-  > - **(i)** *Study on barriers to implementation* Not later than 2 years after the date of enactment of this section, and every 5 years thereafter, the Secretary, in coordination with the Secretary of the Interior, shall review and submit to Congress a report on the implementation of the Program, including any recommendations to improve the Program and its implementation.
-
-- **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 824 the following:
-
-## § 28. Tribal Continuum of Care Participation Grant Program
-
-- **(a)** *In general* Title VII of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4211 et seq.), as amended by this Act, is amended by adding at the end the following:
-  > ## § 708. Tribal Continuum of Care Participation Grant Program
-  >
-  > - **(a)** *Definitions* In this section:
-  >   - **(1)** *Eligible entity* The term eligible entity means an Indian tribe and a tribally designated housing entity.
-  >   - **(2)** *Program* The term Program means the program established under subsection (b).
-  > - **(b)** *Establishment*
-  >   - **(1)** *In general* The Secretary shall establish and administer a grant program, to be known as the “Tribal Continuum of Care Participation Grant Program”, to provide competitive grants to eligible entities for participating in a continuum of care program under subtitle C of title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11381 et seq.), either as a collaborative applicant or as a project applicant through a local continuum of care competition.
-  >   - **(2)** *Purpose* The purpose of the Program is to ensure dedicated funding is available to eligible entities working to address homelessness and housing instability affecting Indian tribes and tribal communities through participation in the continuum of care program under subtitle C of title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11381 et seq.), including as a collaborative applicant or as a project applicant within a continuum of care.
-  >   - **(3)** *Authorization*
-  >     - **(A)** *In general* Of the amounts made available for competitive grants under subtitle C of title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11381 et seq.) each fiscal year, $25,000,000 shall be available to carry out this section.
-  >     - **(B)** *Hold harmless* Amounts made available under subparagraph (A) shall only be available for a fiscal year in which the total amount appropriated for competitive grants under subtitle C of title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11381 et seq.) exceeds the amount appropriated for such grants for fiscal year 2026.
-  >     - **(C)** *Limitation* The Secretary may not reserve amounts under subparagraph (A) if doing so would reduce the amount available for competitive grants under subtitle C of title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11381 et seq.) below the amount appropriated for fiscal year 2026.
-  >   - **(4)** *Administrative costs* An eligible entity may use not more than 10 percent of grant amounts received under the Program for administrative costs.
-  > - **(c)** *Certification* Notwithstanding section 106 of the Cranston-Gonzalez National Affordable Housing Act (42 U.S.C. 12706), with respect to applications for projects to be carried out on reservations or trust land using grants awarded under this section—
-  >   - **(1)** the applications shall contain a certification that the applicant consulted with each recipient required to submit an Indian housing plan developed under section 102 of this Act; and
-  >   - **(2)** Indian tribes and tribally designated housing entities that are recipients of awards for projects on reservations or trust land from such funds shall certify that they have consulted with the recipients required to submit an Indian housing plan developed under section 102 of this Act.
-  > - **(d)** *Consolidated plan exemption* A collaborative applicant for a Continuum of Care whose geographic area includes reservation or trust land is not required to meet the requirement described in section 402(f)(2) of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11360a(f)(2)) in order to be eligible for assistance under the continuum of care program under title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11360 et seq.).
-  > - **(e)** *Waiver authority for Tribal participation* In administering the amounts made available under this section, the Secretary may waive, or specify alternative requirements for, any provision of any statute or regulation that the Secretary administers in connection with the obligation by the Secretary or the use by the recipient of these amounts (except for requirements related to labor standards and the environment), if the Secretary finds that—
-  >   - **(1)** good cause exists for the waiver or alternative requirement; and
-  >   - **(2)** such waiver or alternative requirement is necessary to modify any requirements preventing the participation of eligible entities in the continuum of care program under subtitle C of title IV of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11381 et seq.) or would expedite or facilitate the use of funds.
-
-- **(b)** *Technical and conforming amendment* The table of contents in section 1(b) of the Native American Housing Assistance and Self-Determination Act of 1996 (Public Law 104–330; 110 Stat. 4016) is amended by inserting after the item relating to section 707, as added by this Act, the following:
+Section 203(g) of the Native American Housing Assistance and Self-Determination Act of 1996 (25 U.S.C. 4133(g)) is amended by striking “$5,000” and inserting “$22,500, or such higher amount as determined appropriate by the Secretary upon a finding of good cause as specified in a notice published in the Federal Register”.
