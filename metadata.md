@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2805
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 2805
@@ -42,3 +42,4 @@ PLAN for Broadband Act
 - 2026-12-14 — Mr. Guthrie moved to suspend the rules and pass the bill.
 - 2026-12-14 — On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7065-7066)
 - 2026-12-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7065-7066)
+- 2026-12-15 — Received in the Senate, read twice.
