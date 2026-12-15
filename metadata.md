@@ -1,7 +1,7 @@
 ---
 measure: S. 4668
 congress: 119
-version: Engrossed in Senate
+version: Engrossed Amendment House
 ---
 
 # S. 4668
@@ -89,11 +89,12 @@ Protect College Sports Act of 2026
 - Sen. Risch, James E. [R-ID] (R000584)
 - Sen. Paul, Rand [R-KY] (P000603)
 
-## Committees (1)
+## Committees (2)
 
 - Senate — Commerce, Science, and Transportation Committee
+- House — Judiciary Committee
 
-## Recorded votes (11)
+## Recorded votes (13)
 
 - 2026-09-15 — [Senate 119-2-235](votes/senate-119-2-0235.md) — On Cloture on the Motion to Proceed — **Cloture on the Motion to Proceed Agreed to** (74–24)
 - 2026-09-17 — [Senate 119-2-236](votes/senate-119-2-0236.md) — On the Motion to Proceed — **Motion to Proceed Agreed to** (77–22)
@@ -106,6 +107,8 @@ Protect College Sports Act of 2026
 - 2026-09-28 — [Senate 119-2-248](votes/senate-119-2-0248.md) — On the Amendment — **Amendment Rejected** (49–50)
 - 2026-09-28 — [Senate 119-2-249](votes/senate-119-2-0249.md) — On the Amendment — **Amendment Rejected** (47–52)
 - 2026-09-28 — [Senate 119-2-250](votes/senate-119-2-0250.md) — On Passage of the Bill — **Bill Passed** (77–22)
+- 2026-12-15 — [House 119-2-363](votes/house-119-2-0363.md) — On Motion to Commit — **Failed** (208–209)
+- 2026-12-15 — [House 119-2-364](votes/house-119-2-0364.md) — On Passage — **Passed** (218–205)
 
 ## Actions
 
@@ -359,3 +362,27 @@ Protect College Sports Act of 2026
 - 2026-09-28 — Under the order of 9/28/26, amendment SA 6830, notwithstanding the adoption of amendment SA 6776, agreed to in Senate by Voice Vote.
 - 2026-09-28 — Under the order of 9/28/26, amendment SA 6831, notwithstanding the adoption of amendment SA 6776, agreed to in Senate by Voice Vote.
 - 2026-09-28 — Under the order of 9/28/26, amendment SA 6835 not agreed to in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 249.
+- 2026-10-05 — Held at the desk.
+- 2026-10-05 — Message on Senate action sent to the House.
+- 2026-10-05 — Received in the House.
+- 2026-12-09 — Rules Committee Resolution H. Res. 1692 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments.
+- 2026-12-10 — Rule H. Res. 1692 failed passage of House.
+- 2026-12-14 — Rules Committee Resolution H. Res. 1698 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read. The resolution provides for a motion to commit.
+- 2026-12-15 — Amendment reported by the House Committee on Rules.
+- 2026-12-15 — Considered as unfinished business. (consideration: CR H7235-7237)
+- 2026-12-15 — Considered under the provisions of rule H. Res. 1698. (consideration: CR H7204-7235)
+- 2026-12-15 — DEBATE - The House proceeded with one hour of debate on S. 4668.
+- 2026-12-15 — DEBATE - The House resumed debate on S. 4668.
+- 2026-12-15 — House amendment considered as adopted: On agreeing to the Rules amendment (A001) Agreed to without objection.
+- 2026-12-15 — House amendment offered/reported by: Amendment reported by the House Committee on Rules.
+- 2026-12-15 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-15 — Mrs. Trahan moved to commit to the Committee on the Judiciary. (text: CR H7234-7235)
+- 2026-12-15 — On agreeing to the Rules amendment (A001) Agreed to without objection.
+- 2026-12-15 — On motion to commit Failed by the Yeas and Nays: 208 - 209 (Roll no. 363).
+- 2026-12-15 — On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364). (text: CR H7204-7225)
+- 2026-12-15 — POSTPONED PROCEEDINGS - At the conclusion of debate on S. 4668, the Chair put the question on motion to commit and by voice vote, announced that the noes had prevailed. Mrs. Trahan demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.
+- 2026-12-15 — Passed/agreed to in House: On passage Passed by the Yeas and Nays: 218 - 205 (Roll no. 364). (text: CR H7204-7225)
+- 2026-12-15 — Rule H. Res. 1698 passed House.
+- 2026-12-15 — Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read. The resolution provides for a motion to commit.
+- 2026-12-15 — The previous question on the motion to commit was ordered pursuant to clause 2(b) of rule XIX.
+- 2026-12-15 — The previous question was ordered pursuant to the rule.
