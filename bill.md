@@ -11,10 +11,6 @@ chamber: IN THE SENATE OF THE UNITED STATES
 
 ## § 1. Short title
 
-This Act may be cited as the “No Fentanyl on Social Media Act”.
-
-## § 1. Short title
-
 This Act may be cited as the “No Fentanyl on Social Media Act of 2026”.
 
 ## § 2. Report on the ability of minors to access fentanyl through social media platforms
@@ -35,13 +31,6 @@ This Act may be cited as the “No Fentanyl on Social Media Act of 2026”.
   - **(3)** *Fentanyl-related substance* The term fentanyl-related substance has the meaning given that term in subsection (e) of schedule I of section 202(c) of the Controlled Substances Act (21 U.S.C. 812(c)).
   - **(4)** *Minor* The term minor means an individual who is under the age of 18.
   - **(5)** *Relevant congressional committees* The term relevant congressional committees means the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate.
-  - **(6)** *Social Media Platform* The term social media platform—
-    - **(A)** means a public-facing website, internet application, or mobile internet application, including a social network or video sharing service that—
-      - **(i)** serves the public; and
-      - **(ii)** primarily provides a forum for user-generated content, including messages, videos, images, games, and audio files; and
-    - **(B)** does not include—
-      - **(i)** a provider of broadband internet access service (as described in section 8.1(b) of title 47, Code of Federal Regulations, or successor regulation); or
-      - **(ii)** electronic mail.
   - **(6)** *Social Media Platform*
     - **(A)** *In general* The term social media platform means a website, online service, online application, or mobile application that—
       - **(i)** serves the public; and
