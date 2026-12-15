@@ -1,7 +1,7 @@
 ---
 measure: S. 2548
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 2548
@@ -32,3 +32,5 @@ Shawnee National Forest Conservation Act of 2025
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman with an amendment in the nature of a substitute. Without written report.
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman with an amendment in the nature of a substitute. Without written report.
 - 2025-10-27 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 217.
+- 2026-12-15 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6560, S6563-6564; text of amendment in the nature of a substitute: CR S6563-6564)
+- 2026-12-15 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
