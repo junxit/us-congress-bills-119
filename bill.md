@@ -22,7 +22,7 @@ This Act may be cited as the “Hurricane Hunter Aircraft Recapitalization Act�
       > shall—
       > - **(1)** acquire and maintain
 
-    - **(C)** by striking “requirements” and all that follows through “air reconnaissance and” and inserting “requirements to meet the National Oceanic and Atmospheric Administration air reconnaissance and”; and
+    - **(C)** by striking “requirements—” and all that follows through “air reconnaissance and” and inserting “requirements to meet the National Oceanic and Atmospheric Administration air reconnaissance and”;
     - **(D)** by striking “(B) to ensure” and all that follows through “or nongovernmental entities.” in paragraph (2) and inserting the following:
       > - **(2)** carry out airborne reconnaissance and research missions using such aircraft platforms under paragraph (1).
 
@@ -39,21 +39,18 @@ This Act may be cited as the “Hurricane Hunter Aircraft Recapitalization Act�
     - **(B)** in paragraph (2), by striking “subparagraph (A)” and inserting “paragraph (1)”;
   - **(5)** in subsection (e) (as so redesignated), by striking “agency air reconnaissance and research mission requirements” and inserting “the mission requirements described in subsection (b)”;
   - **(6)** by inserting after subsection (e), as so redesignated, the following:
-    > - **(f)** *Multiyear contracts*
-    >   - **(1)** *In general* The Under Secretary may enter into multiyear contracts in accordance with section 3903 of title 41, United States Code, for purposes of carrying out this section and shall ensure compliance with all contract clauses provided in such section of title 41, United States Code.
-    >   - **(2)** *Exception for contract duration limitation* The limitation on the duration of such contracts provided under subsection (a) of such section of title 41, United States Code, shall not apply to contracts for the acquisition of aircraft in accordance with this section or the maintenance of such aircraft, including any associated services or support, provided that such contracts comply with applicable law and include appropriate safeguards for any unfunded contingent liability in the event of cancellation.
+    > - **(f)** *Multiyear contracts* Pursuant to section 3903 of title 41, United States Code, the Under Secretary may enter into multiyear contracts for the acquisition of aircraft in accordance with this section or the maintenance of such aircraft, including any associated services or support. Notwithstanding subsection (a) of such section 3903, such contracts may be for terms that exceed 5 years.
     > - **(g)** *NOAA Corps Aviation Capability* The Under Secretary shall maintain qualified National Oceanic and Atmospheric Administration Commissioned Officer Corps aviators to conduct the airborne reconnaissance and research missions authorized under subsection (a)(2).
 
   - **(7)** in subsection (h), as so redesignated—
-    - **(A)** by striking “For” and inserting the following:
-      > - **(1)** *Acquisition of aircraft* For
+    - **(A)** by striking “For fiscal year 2023” and inserting the following:
+      > - **(1)** *Acquisition of aircraft* For the period of fiscal years 2027 through 2031
 
-    - **(B)** by striking “year 2023” and inserting “years 2027 through 2031”;
-    - **(C)** by striking “$800,000,000” and inserting “$2,500,000,000”; and
-    - **(D)** by adding at the end the following:
+    - **(B)** by striking “$800,000,000” and inserting “$2,500,000,000”; and
+    - **(C)** by adding at the end the following:
       > - **(2)** *OMAO aviation operations and aircraft services* For each of fiscal years 2027 through 2031, there is authorized to be appropriated to the Under Secretary $45,000,000 for aviation operations and aircraft services by the Office of Marine and Aviation Operations.
 
 - **(b)** *Transfer*
   - **(1)** *Weather Research and Forecasting Innovation Act of 2017* The Weather Research and Forecasting Innovation Act of 2017 is amended by repealing section 413 (15 U.S.C. 8549).
-  - **(2)** *Don Young Coast Guard Authorization Act of 2022* The Don Young Coast Guard Authorization Act of 2022 is further amended by transferring section 11708 of such Act, as amended by subsection (a), to the Weather Research and Forecasting Innovation Act of 2017 (15 U.S.C. 8501 et seq.) to appear as section 413 of such Act and redesignating such section, as so transferred, as section 413.
+  - **(2)** *Transfer from Don Young Coast Guard Authorization Act of 2022* The Don Young Coast Guard Authorization Act of 2022 and the Weather Research and Forecasting Innovation Act of 2017 are further amended by transferring section 11708 of the Don Young Coast Guard Authorization Act of 2022, as amended by subsection (a), to the Weather Research and Forecasting Innovation Act of 2017 (15 U.S.C. 8501 et seq.) to appear as section 413 of such Act and redesignating that transferred section as section 413.
 - **(c)** *Clerical amendments* The table of contents in section 1(b) of the Weather Research and Forecasting Innovation Act of 2017 is amended by striking the item related to section 413 and inserting the following:

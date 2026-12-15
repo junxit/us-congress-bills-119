@@ -1,7 +1,7 @@
 ---
 measure: S. 4802
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 4802
@@ -36,3 +36,5 @@ Hurricane Hunter Aircraft Recapitalization Act
 - 2026-11-20 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-167.
 - 2026-11-20 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-167.
 - 2026-11-20 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.
+- 2026-12-15 — Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6565-6566; text of amendment in the nature of a substitute: CR S6565-6566)
+- 2026-12-15 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
