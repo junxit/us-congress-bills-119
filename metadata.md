@@ -1,7 +1,7 @@
 ---
 measure: H.R. 5584
 congress: 119
-version: Reported in House
+version: Referred in Senate
 ---
 
 # H.R. 5584
@@ -27,9 +27,10 @@ LIFT AI Act
 - Rep. Tran, Derek [D-CA-45] (T000491)
 - Rep. Thanedar, Shri [D-MI-13] (T000488)
 
-## Committees (1)
+## Committees (2)
 
 - House — Science, Space, and Technology Committee
+- Senate — Commerce, Science, and Transportation Committee
 
 ## Actions
 
@@ -47,3 +48,4 @@ LIFT AI Act
 - 2026-12-14 — Placed on the Union Calendar, Calendar No. 814.
 - 2026-12-14 — Reported by the Committee on Science, Space, and Technology. H. Rept. 119-929.
 - 2026-12-14 — Reported by the Committee on Science, Space, and Technology. H. Rept. 119-929.
+- 2026-12-15 — Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
