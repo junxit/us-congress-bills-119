@@ -1,7 +1,7 @@
 ---
 measure: H.R. 11373
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 11373
@@ -45,3 +45,4 @@ To amend the Internal Revenue Code of 1986 to make corrections and clarification
 - 2026-12-14 — Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.
 - 2026-12-14 — On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)
 - 2026-12-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)
+- 2026-12-15 — Received in the Senate, read twice.
