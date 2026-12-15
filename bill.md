@@ -2,7 +2,7 @@
 legis-num: H.R. 2385
 congress: 119th CONGRESS
 session: 2d Session
-chamber: IN THE HOUSE OF REPRESENTATIVES
+chamber: IN THE SENATE OF THE UNITED STATES
 ---
 
 # H.R. 2385
@@ -60,4 +60,4 @@ Section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 
   - **(1)** in paragraph (4), by striking “and” after the semicolon;
   - **(2)** in paragraph (5), by striking the period and inserting “; and”; and
   - **(3)** by adding at the end the following new paragraph:
-    > - **(6)** as practicable and appropriate, support the development, management, and resources of the NAIRR established under section 5601 of the National Artificial Intelligence Initiative Act of 2020 (Public Law 116–283).
+    > - **(6)** as practicable and appropriate, support the development, management, and resources of the NAIRR established under section 5601 of the Na-tional Artificial Intelligence Initiative Act of 2020 (Public Law 116–283).

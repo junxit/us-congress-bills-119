@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2385
 congress: 119
-version: Reported in House
+version: Referred in Senate
 ---
 
 # H.R. 2385
@@ -55,9 +55,10 @@ CREATE AI Act of 2026
 - Rep. Carter, Troy A. [D-LA-2] (C001125)
 - Rep. Scholten, Hillary J. [D-MI-3] (S001221)
 
-## Committees (1)
+## Committees (2)
 
 - House — Science, Space, and Technology Committee
+- Senate — Commerce, Science, and Transportation Committee
 
 ## Actions
 
@@ -75,3 +76,4 @@ CREATE AI Act of 2026
 - 2026-12-14 — Placed on the Union Calendar, Calendar No. 815.
 - 2026-12-14 — Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.
 - 2026-12-14 — Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.
+- 2026-12-15 — Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
