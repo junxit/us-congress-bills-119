@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9342
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 derived: true
 ---
 

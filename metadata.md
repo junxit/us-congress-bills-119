@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9342
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 9342
@@ -40,3 +40,4 @@ GPO Modernization Act of 2026
 - 2026-09-14 — Mr. Griffith moved to suspend the rules and pass the bill, as amended.
 - 2026-09-14 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5546-5550)
 - 2026-09-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+- 2026-09-15 — Received in the Senate, read twice.
