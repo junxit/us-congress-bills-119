@@ -1,7 +1,7 @@
 ---
 measure: H.R. 6207
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 ---
 
 # H.R. 6207
@@ -52,3 +52,4 @@ Chip EQUIP Act
 - 2026-12-14 — Mr. Guthrie moved to suspend the rules and pass the bill, as amended.
 - 2026-12-14 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)
 - 2026-12-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)
+- 2026-12-15 — Received in the Senate, read twice.
