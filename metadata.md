@@ -1,7 +1,7 @@
 ---
 measure: H.R. 255
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 255
@@ -49,9 +49,10 @@ To name the Department of Veterans Affairs community-based outpatient clinic in 
 - Rep. Sessions, Pete [R-TX-17] (S000250)
 - Rep. Menefee, Christian D. [D-TX-18] (M001245)
 
-## Committees (1)
+## Committees (2)
 
 - House — Veterans' Affairs Committee
+- Senate — Veterans' Affairs Committee
 
 ## Actions
 
@@ -67,3 +68,4 @@ To name the Department of Veterans Affairs community-based outpatient clinic in 
 - 2026-12-14 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7056)
 - 2026-12-14 — The title of the measure was amended. Agreed to without objection.
 - 2026-12-14 — UNANIMOUS CONSENT REQUEST - Mr. Bost asked unanimous consent that the Clerk be directed to make the change in the engrossment of the bill that was placed at the desk. Agreed to without objection.
+- 2026-12-15 — Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.
