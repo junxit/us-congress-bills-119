@@ -1,7 +1,7 @@
 ---
 measure: S. 1681
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 1681
@@ -32,3 +32,5 @@ Shenandoah Mountain Act
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.
 - 2025-10-27 — Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.
 - 2025-10-27 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 214.
+- 2026-12-15 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6560-6562; text: CR S6561-6562)
+- 2026-12-15 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
