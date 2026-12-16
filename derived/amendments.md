@@ -1,7 +1,7 @@
 ---
 measure: S. 1116
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-4 amendatory instructions. 0 executed, 4 stated and not applied.
+5 amendatory instructions. 0 executed, 5 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -35,3 +35,4 @@ complete account of the bill's effect, which it is not.
 | — | replace | by striking “paragraph (3)” and inserting “paragraph (2)”; | the bill names no machine-readable US Code section |
 | — | strike | by striking paragraph (2); and | the bill names no machine-readable US Code section |
 | — | redesignate | by redesignating paragraphs (3) through (5) as paragraphs (2) through (4), respectively. | the bill names no machine-readable US Code section |
+| — | amend | Paragraph (2) of section 2306(h) of title 38, United States Code, is amended to read as follows: | the bill names no machine-readable US Code section |
