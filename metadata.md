@@ -1,7 +1,7 @@
 ---
 measure: S. 2644
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 2644
@@ -33,3 +33,8 @@ Camden National Battlefield Park Study Act
 - 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-12-03 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-12-03 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 758.
+- 2026-12-16 — Held at the desk.
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6610-6611; text: CR S6610-6611)
+- 2026-12-16 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-16 — Received in the House.
