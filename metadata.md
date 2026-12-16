@@ -1,7 +1,7 @@
 ---
 measure: S. 4938
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 ---
 
 # S. 4938
@@ -24,3 +24,7 @@ Bycatch Reduction Act
 
 - 2026-06-24 — Introduced in Senate
 - 2026-06-24 — Read twice and referred to the Committee on Commerce, Science, and Transportation.
+- 2026-09-16 — Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.
+- 2026-12-16 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute and an amendment to the title. With written report No. 119-186.
+- 2026-12-16 — Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute and an amendment to the title. With written report No. 119-186.
+- 2026-12-16 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 778.
