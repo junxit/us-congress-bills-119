@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2317
 congress: 119
-version: Engrossed Amendment Senate
+version: Engrossed Amendment House
 ---
 
 # H.R. 2317
@@ -56,3 +56,6 @@ Northern Nevada Economic Development and Conservation Act of 2026
 - 2026-12-03 — Senate amendment proposed (on the floor): Amendment SA 7039 proposed by Senator Rosen.
 - 2026-12-03 — Senate amendment submitted
 - 2026-12-03 — The committee substitute withdrawn by Unanimous Consent.
+- 2026-12-09 — Message on Senate action sent to the House.
+- 2026-12-16 — House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.
+- 2026-12-16 — Resolving differences -- House actions: House agreed to the Senate amendment with amendment pursuant to H.Res. 1703.
