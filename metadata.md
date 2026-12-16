@@ -1,7 +1,7 @@
 ---
 measure: S. 5985
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 5985
@@ -34,3 +34,5 @@ A bill to extend the authority of the Export-Import Bank of the United States, a
 - 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote.
 - 2026-12-16 — Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Voice Vote.
 - 2026-12-16 — Received in the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
