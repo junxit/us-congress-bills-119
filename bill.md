@@ -21,7 +21,7 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
 - **(2)** by inserting after subsection (k) the following:
   > - **(l)** *Postsecondary student data system*
   >   - **(1)** *In general*
-  >     - **(A)** *Establishment of system* Not later than 4 years after the date of enactment of the College Transparency Act, the Commissioner of the National Center for Education Statistics (referred to in this subsection as the “Commissioner”) shall develop and maintain a secure and privacy-protected postsecondary student-level data system in order to—
+  >     - **(A)** *Establishment of system* Not later than 5 years after the date of enactment of the College Transparency Act, the Commissioner of the National Center for Education Statistics (referred to in this subsection as the “Commissioner”) shall develop and maintain a secure and privacy-protected postsecondary student-level data system in order to—
   >       - **(i)** accurately evaluate student enrollment patterns, progression, completion, and postcollegiate outcomes, and higher education costs and financial aid;
   >       - **(ii)** assist with transparency, institutional improvement, and analysis of Federal aid programs;
   >       - **(iii)** provide accurate, complete, and customizable information for students and families making decisions about postsecondary education; and
@@ -42,7 +42,7 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >       - **(v)** follow Federal data minimization practices to ensure only the minimum amount of data is collected to meet the system’s goals, in accordance with Federal data minimization standards and guidelines developed by the National Institute of Standards and Technology; and
   >       - **(vi)** provide notice to students outlining the data included in the system and how the data are used.
   >   - **(2)** *Data elements*
-  >     - **(A)** *In general* Not later than 4 years after the date of enactment of the College Transparency Act, the Commissioner, in consultation with the Postsecondary Student Data System Advisory Committee established under subparagraph (B), shall determine—
+  >     - **(A)** *In general* Not later than 5 years after the date of enactment of the College Transparency Act, the Commissioner, in consultation with the Postsecondary Student Data System Advisory Committee established under subparagraph (B), shall determine—
   >       - **(i)** the data elements to be included in the postsecondary student data system, in accordance with subparagraphs (C) and (D); and
   >       - **(ii)** how to include the data elements required under subparagraph (C), and any additional data elements selected under subparagraph (D), in the postsecondary student data system.
   >     - **(B)** *Postsecondary student data system advisory committee*
@@ -61,7 +61,7 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >         - **(III)** is provided with appropriate staffing and resources to execute its advisory duties.
   >     - **(C)** *Required data elements* The data elements in the postsecondary student data system shall include, at a minimum, the following:
   >       - **(i)** Student-level data elements necessary to calculate the information within the surveys designated by the Commissioner as “student-related surveys” in the Integrated Postsecondary Education Data System (IPEDS), as such surveys are in effect on the day before the date of enactment of the College Transparency Act, except that in the case that collection of such elements would conflict with subparagraph (F), such elements in conflict with subparagraph (F) shall be included in the aggregate instead of at the student level.
-  >       - **(ii)** Student-level data elements necessary to allow for reporting student enrollment, persistence, retention, transfer, and completion measures for all credential levels separately (including certificate, associate, baccalaureate, and advanced degree levels), within and across institutions of higher education (including across all categories of institution level, control, and predominant degree awarded). The data elements shall allow for reporting about all such data disaggregated by the following categories:
+  >       - **(ii)** Student-level data elements necessary to allow for reporting student enrollment, persistence, retention, transfer, and completion measures for all credential levels separately (including eligible workforce programs under section 481(b)(3), certificate, associate, baccalaureate, and advanced degree levels), within and across institutions of higher education (including across all categories of institution level, control, and predominant degree awarded). The data elements shall allow for reporting about all such data disaggregated by the following categories:
   >         - **(I)** Enrollment status as a first-time student, recent transfer student, or other non-first-time student.
   >         - **(II)** Attendance intensity, whether full-time or part-time.
   >         - **(III)** Credential-seeking status, by credential level.
@@ -69,9 +69,10 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >         - **(V)** Age intervals.
   >         - **(VI)** Gender.
   >         - **(VII)** Program of study (as applicable).
-  >         - **(VIII)** Military or veteran benefit status (as determined based on receipt of veteran's education benefits, as defined in section 480(c)).
+  >         - **(VIII)** Military or veteran benefit status (as determined based on receipt of veterans' education benefits, as defined in section 480(c)).
   >         - **(IX)** Status as a distance education student, whether exclusively or partially enrolled in distance education.
-  >         - **(X)** Federal Pell Grant recipient status under section 401 and Federal loan recipient status under title IV, provided that the collection of such information complies with paragraph (1)(B).
+  >         - **(X)** Federal Pell Grant recipient status under section 401 (including status as a recipient of a Workforce Pell Grant under section 401(k)) and Federal loan recipient status under title IV, provided that the collection of such information complies with paragraph (1)(B).
+  >         - **(XI)** Legacy admission status (as applicable).
   >     - **(D)** *Other data elements*
   >       - **(i)** *In general* The Commissioner may, after consultation with the Advisory Committee and provision of a public comment period, include additional data elements in the postsecondary student data system, such as those described in clause (ii), if those data elements—
   >         - **(I)** are necessary to ensure that the postsecondary data system fulfills the purposes described in paragraph (1)(A); and
@@ -83,9 +84,9 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >         - **(IV)** other data elements that are necessary in accordance with clause (i).
   >     - **(E)** *Reevaluation* Not less than once every 3 years after the implementation of the postsecondary student data system described in this subsection, the Commissioner, in consultation with the Advisory Committee described in subparagraph (B), shall review the data elements included in the postsecondary student data system and may revise the data elements to be included in such system.
   >     - **(F)** *Prohibitions* The Commissioner shall not include individual health data (including data relating to physical health or mental health), student discipline records or data, elementary and secondary education data, an exact address, citizenship status, migrant status, or national origin status for students or their families, course grades, postsecondary entrance examination results, political affiliation, or religion in the postsecondary student data system under this subsection.
-  >   - **(3)** *Periodic matching with other Federal data systems*
+  >   - **(3)** *Periodic matching with other federal data systems*
   >     - **(A)** *Data sharing agreements*
-  >       - **(i)** The Commissioner shall ensure secure and privacy-protected periodic data matches by entering into data sharing agreements with each of the following Federal agencies and offices:
+  >       - **(i)** *In general* The Commissioner shall ensure secure and privacy-protected periodic data matches by entering into data sharing agreements with each of the following Federal agencies and offices:
   >         - **(I)** The Secretary of the Treasury and the Commissioner of the Internal Revenue Service, in order to calculate aggregate program- and institution-level earnings of postsecondary students.
   >         - **(II)** The Secretary of Defense, in order to assess the use of postsecondary educational benefits and the outcomes of servicemembers.
   >         - **(III)** The Secretary of Veterans Affairs, in order to assess the use of postsecondary educational benefits and outcomes of veterans.
@@ -93,7 +94,7 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >         - **(V)** The Chief Operating Officer of the Office of Federal Student Aid, in order to analyze the use of postsecondary educational benefits provided under this Act.
   >         - **(VI)** The Commissioner of the Social Security Administration, in order to evaluate labor market outcomes of former postsecondary education students.
   >         - **(VII)** The Commissioner of the Bureau of Labor Statistics, in order to assess the wages of former postsecondary education students.
-  >       - **(ii)** The heads of Federal agencies and offices described under clause (i) shall enter into data sharing agreements with the Commissioner to ensure secure and privacy-protected periodic data matches as described in this paragraph.
+  >       - **(ii)** *Ensuring secure data matches* The heads of Federal agencies and offices described under clause (i) shall enter into data sharing agreements with the Commissioner to ensure secure and privacy-protected periodic data matches as described in this paragraph.
   >     - **(B)** *Categories of data* The Commissioner shall, at a minimum, seek to ensure that the secure and privacy-protected periodic data matches described in subparagraph (A) permit consistent reporting of the following categories of data for all postsecondary students:
   >       - **(i)** Enrollment, retention, transfer, and completion outcomes for all postsecondary students.
   >       - **(ii)** Financial indicators for postsecondary students receiving Federal grants and loans, including grant and loan aid by source, cumulative student debt, loan repayment status, and repayment plan.
@@ -114,7 +115,11 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >         - **(II)** follows industry best practices commensurate with the sensitivity of specific data elements or metrics;
   >         - **(III)** does not result in the creation of a single standing, linked Federal database at the Department that maintains the information reported across other Federal agencies; and
   >         - **(IV)** discloses to postsecondary students what data are included in the data system and periodically matched and how the data are used.
-  >       - **(iv)** *Correction* The Commissioner, in consultation with the Advisory Committee, shall establish a process for students to request access to only their personal information for inspection and request corrections to inaccuracies in a manner that protects the student's personally identifiable information. The Commissioner shall respond in writing to every request for a correction from a student.
+  >       - **(iv)** *Correction* The Commissioner, in consultation with the Advisory Committee and in a manner that protects each student's personally identifiable information, shall—
+  >         - **(I)** provide dedicated and adequate staffing to field and respond to inquiries from students who—
+  >           - **(aa)** request access to their personal information for inspection; and
+  >           - **(bb)** request corrections to inaccuracies; and
+  >         - **(II)** respond in writing to every request for a correction from a student.
   >   - **(4)** *Publicly available information*
   >     - **(A)** *In general* The Commissioner shall make the summary aggregate information described in subparagraph (C), at a minimum, publicly available through a user-friendly consumer information website and analytic tool that—
   >       - **(i)** provides appropriate mechanisms for users to customize and filter information by institutional and student characteristics;
@@ -140,11 +145,22 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >       - **(i)** focus on the needs of the users of the information, which will include students, families of students, potential students, researchers, and other consumers of education data;
   >       - **(ii)** take into consideration, to the extent practicable, the guidelines described in paragraph (1)(C)(ii)(I), and relevant successor documents or recommendations of such guidelines;
   >       - **(iii)** use modern, relevant technology and enhance and update the postsecondary student data system with information, as necessary to carry out the purpose of this paragraph;
-  >       - **(iv)** ensure data privacy and security in accordance with standards and guidelines developed by the National Institute of Standards and Technology, and in accordance with any other Federal law relating to privacy or security, including complying with the requirements of subchapter II of chapter 35 of title 44, United States Code, specifying security categorization under the Federal Information Processing Standards, and security requirements, and setting of National Institute of Standards and Technology security baseline controls at the appropriate level; and
-  >       - **(v)** conduct consumer testing to determine how to make the information as meaningful to users as possible.
+  >       - **(iv)** ensure data privacy and security in accordance with standards and guidelines developed by the National Institute of Standards and Technology, and in accordance with any other Federal law relating to privacy or security, including complying with the requirements of subchapter II of chapter 35 of title 44, United States Code, specifying security categorization under the Federal Information Processing Standards, and security requirements, and setting of National Institute of Standards and Technology security baseline controls at the appropriate level;
+  >       - **(v)** conduct biannual consumer testing to determine how to make the information as meaningful to users as possible, and conduct consumer testing with prospective first generation college students, representatives of students (including low-income students, English learners, first generation college students, adult students, veterans, servicemembers, and prospective students), students’ families (including low-income families, families with English learners, families with first generation college students, and families with prospective students), institutions of higher education, secondary school and postsecondary counselors, and nonprofit consumer groups; and
+  >       - **(vi)** ensure the information is available in formats accessible to individuals with disabilities and compliant with the most recent Web Content Accessibility Guidelines, or successor guidelines.
   >   - **(5)** *Permissible disclosures of data*
   >     - **(A)** *Data reports and queries*
-  >       - **(i)** *In general* Not later than 4 years after the date of enactment of the College Transparency Act, the Commissioner shall develop and implement a secure and privacy-protected process for making student-level, non-personally identifiable information, with direct identifiers removed, from the postsecondary student data system available for vetted research and evaluation purposes approved by the Commissioner in a manner compatible with practices for disclosing National Center for Education Statistics restricted-use survey data as in effect on the day before the date of enactment of the College Transparency Act, or by applying other research and disclosure restrictions to ensure data privacy and security. Such process shall be approved by the National Center for Education Statistics’ Disclosure Review Board (or successor body).
+  >       - **(i)** *In general*
+  >         - **(I)** *Student-level data* Not later than 5 years after the date of enactment of the College Transparency Act, the Commissioner shall develop and implement a secure and privacy-protected process for making student-level data, provided only in accordance with subclause (II), from the postsecondary student data system available for vetted research and evaluation purposes approved by the Commissioner in a manner compatible with practices for disclosing National Center for Education Statistics restricted-use survey data, as in effect on the day before the date of enactment of the College Transparency Act, or by applying other research and disclosure restrictions to ensure data privacy and security. Such process shall be approved by the National Center for Education Statistics’ Disclosure Review Board (or successor body).
+  >         - **(II)** *Restrictions* The student-level data described in subclause (I)—
+  >           - **(aa)** shall be non-personally identifiable information with direct identifiers removed; and
+  >           - **(bb)** shall not include—
+  >             - **(AA)** individual health data (including data relating to physical health or mental health);
+  >             - **(BB)** student discipline records or data;
+  >             - **(CC)** elementary or secondary education data;
+  >             - **(DD)** an exact address;
+  >             - **(EE)** citizenship status, migrant status, or national origin status for students or their families; or
+  >             - **(FF)** course grades, postsecondary entrance examination results, political affiliation, or religion.
   >       - **(ii)** *Providing data reports and queries to institutions and states*
   >         - **(I)** *In general* The Commissioner shall provide feedback reports, at least annually, to each institution of higher education, each postsecondary education system that fully participates in the postsecondary student data system, and each State higher education body as designated by the governor.
   >         - **(II)** *Feedback reports* The feedback reports provided under this clause shall include program-level and institution-level information from the postsecondary student data system regarding students who are associated with the institution or, for State representatives, the institutions within that State, on or before the date of the report, on measures including student mobility and workforce outcomes, provided that the feedback aggregate summary reports protect the privacy of individuals.
@@ -153,13 +169,13 @@ Section 132 of the Higher Education Act of 1965 (20 U.S.C. 1015a) is amended—
   >       - **(iv)** *Regulations* The Commissioner shall promulgate regulations to ensure fair, secure and privacy-protected, and equitable access to data reports and queries under this paragraph.
   >     - **(B)** *Disclosure limitations* In carrying out the public reporting and disclosure requirements of this subsection, the Commissioner shall use appropriate statistical disclosure limitation techniques necessary to ensure that the data released to the public cannot include personally identifiable information or be used to identify specific individuals.
   >     - **(C)** *Sale of data prohibited* Data collected under this subsection, including the public-use data set and data comprising the summary aggregate information available under paragraph (4), shall not be sold to any third party by the Commissioner, including any institution of higher education or any other entity.
-  >     - **(D)** *Limitation on use by other Federal agencies*
+  >     - **(D)** *Limitation on use by other federal agencies*
   >       - **(i)** *In general* The Commissioner shall not allow any other Federal agency to use data collected under this subsection for any purpose except—
   >         - **(I)** for vetted research and evaluation conducted by the other Federal agency, as described in subparagraph (A)(i); or
   >         - **(II)** for a purpose explicitly authorized by this Act.
   >       - **(ii)** *Prohibition on limitation of services* The Secretary, or the head of any other Federal agency, shall not use data collected under this subsection to limit services to students.
   >     - **(E)** *Law enforcement* Personally identifiable information collected under this subsection shall not be used for any Federal, State, or local law enforcement activity or any other activity that would result in adverse action against any student or a student's family, including debt collection activity or enforcement of immigration laws.
-  >     - **(F)** *Limitation of use for Federal rankings or summative rating system* The comprehensive data collection and analysis necessary for the postsecondary student data system under this subsection shall not be used by the Secretary or any Federal entity to establish any Federal ranking system of institutions of higher education or a system that results in a summative Federal rating of institutions of higher education.
+  >     - **(F)** *Limitation of use for federal rankings or summative rating system* The comprehensive data collection and analysis necessary for the postsecondary student data system under this subsection shall not be used by the Secretary or any Federal entity to establish any Federal ranking system of institutions of higher education or a system that results in a summative Federal rating of institutions of higher education.
   >     - **(G)** *Rule of construction* Nothing in this paragraph shall be construed to prevent the use of individual categories of aggregate information to be used for accountability purposes.
   >     - **(H)** *Rule of construction regarding commercial use of data* Nothing in this paragraph shall be construed to prohibit third-party entities from using publicly available information in this data system for commercial use.
   >   - **(6)** *Submission of data*
@@ -192,8 +208,17 @@ Section 134 of the Higher Education Act of 1965 (20 U.S.C. 1015c) is repealed.
 - **(a)** *In general* Paragraph (17) of section 487(a) of the Higher Education Act of 1965 (20 U.S.C. 1094(a)) is amended to read as follows:
   > - **(17)** The institution or the assigned agent of the institution will collect and submit data to the Commissioner for Education Statistics in accordance with section 132(l), the nonstudent related surveys within the Integrated Postsecondary Education Data System (IPEDS), or any other Federal institution of higher education data collection effort (as designated by the Secretary), in a timely manner and to the satisfaction of the Secretary.
 
-- **(b)** *Effective date* The amendment made by subsection (a) shall take effect on the date that is 4 years after the date of enactment of this Act.
+- **(b)** *Effective date* The amendment made by subsection (a) shall take effect on the date that is 5 years after the date of enactment of this Act.
 
 ## § 5. Transition provisions
 
 The Secretary of Education and the Commissioner for Education Statistics shall take such steps as are necessary to ensure that the development and maintenance of the postsecondary student data system required under section 132(l) of the Higher Education Act of 1965, as added by section 2 of this Act, occurs in a manner that reduces the reporting burden for entities that reported into the Integrated Postsecondary Education Data System (IPEDS).
+
+## § 6. Implementation provisions
+
+The Secretary of Education and the Commissioner for Education Statistics shall—
+
+- **(1)** provide dedicated and adequate staffing at the Department of Education to implement the requirements of this Act and the amendments made by this Act; and
+- **(2)** report to the Committee on Health, Education, Labor, and Pensions and the Committee on Appropriations of the Senate and the Committee on Education and Workforce and the Committee on Appropriations of the House of Representatives, on a quarterly basis, on the progress of implementing the requirements of this Act and the amendments made by this Act, which shall include—
+  - **(A)** information on the staffing described in paragraph (1), the development of privacy protection procedures as required by this Act and the amendments made by this Act, the establishment of the Postsecondary Student Data System Advisory Committee, the development of publicly available information under section 132(l)(4) of the Higher Education Act of 1965 (20 U.S.C. 1015a(l)(4) (as added by this Act)), and communications to institutions of higher education (as defined in section 102 of the Higher Education Act of 1965 (20 U.S.C. 1002)) regarding data collection; and
+  - **(B)** other such information relating to the implementation of requirements under this Act and the amendments made by this Act.
