@@ -1,40 +1,61 @@
 ---
 legis-num: H.R. 8770
-congress: 119th CONGRESS
-session: 2d Session
-chamber: IN THE SENATE OF THE UNITED STATES
+congress: 119th Cong.
+session: 2d Sess.
+chamber: In the Senate of the United States,
 ---
 
 # H.R. 8770
 
-> To amend title 49, United States Code, to establish funds for investments in aviation security, and for other purposes.
+That the bill from the House of Representatives (H.R. 8770) entitled “An Act to amend title 49, United States Code, to establish funds for investments in aviation security, and for other purposes.”, do pass with the following
+
+*Strike all after the enacting clause and insert the following:*
 
 ## § 1. Short title
 
 This Act may be cited as the “Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026” or the “SAFEGUARDS Act of 2026”.
 
-## § 2. Sense of Congress
+## § 2. Improving the Aviation Security Capital Fund
 
-It is the sense of Congress that—
+- **(a)** *In general* Section 44923(h) of title 49, United States Code, is amended to read as follows:
+  > - **(h)** *Aviation Security Capital Fund*
+  >   - **(1)** *In general* There is established within the Department of Homeland Security a fund to be known as the Aviation Security Capital Fund (in this subsection referred to as the “Fund”).
+  >   - **(2)** *Source of funding*
+  >     - **(A)** *Fiscal year 2004 through 2027* In each of fiscal years 2004 through 2027, the first $250,000,000 derived from fees received under section 44940(a)(1) shall be available to be deposited in the Fund in paragraph (1). The Administrator of the Transportation Security Administration shall impose the fee authorized by section 44940(a)(1) so as to collect at least $250,000,000 in each of such fiscal years for deposit into the Fund.
+  >     - **(B)** *Fiscal year 2028 through fiscal year 2038* In each of fiscal years 2028 through 2038, the first $400,000,000 derived from fees received under section 44940(a)(1) shall be available to be deposited in the Fund under paragraph (1). The Administrator of the Transportation Security Administration shall impose the fee authorized by section 44940(a)(1) so as to collect at least $400,000,000 in each of such fiscal years for deposit into the Fund.
+  >   - **(3)** *Grant authority* Amounts in the Fund shall be available to the Administrator of the Transportation Security Administration to make grants for projects under subsection (a).
 
-- **(1)** the fee collected in accordance with section 44940 of title 49, United States Code (commonly known as the 9/11 Security Fee), is an airline passenger-paid fee established with the express purpose of sustaining the safety and security of the aviation system of the United States;
-- **(2)** revenue generated from the 9/11 Security Fee should be used exclusively to fund activities, programs, equipment, and initiatives that directly improve the security of commercial aviation, including passenger and baggage screening, security technology upgrades, and the support of personnel responsible for aviation security;
-- **(3)** the use of the 9/11 Security Fee for purposes unrelated to aviation security undermines public trust and the original intent of the fee, and all proceeds from the fee should be reserved and expended solely for measures that strengthen the safety and security of the traveling public within the aviation sector; and
-- **(4)** the diversion of 9/11 Security Fee revenue to other purposes should be ended no later than 2027, in accordance with section 44940(i)(4) of title 49, United States Code, as it read on the date of the enactment of this Act.
+- **(b)** *Applicability* Subsection (h) of section 44923 of title 49, United States Code, as amended by subsection (a), applies only after the termination of the requirement under subsection (i) of section 44940 of that title that funds derived from fees imposed under subsection (a) of that section be credited as offsetting receipts and deposited in the general fund of the Treasury.
 
-## § 3. Aviation security funds
+## § 3. Establishment of the Aviation Security Checkpoint Technology Fund
 
-- **(a)** *Improving the Aviation Security Capital Fund* Subsection (h) of section 44923 of title 49, United States Code (relating to the Aviation Security Capital Fund), is amended—
-  - **(1)** in paragraph (1), by striking the second, third, and fourth sentences and inserting the following new sentences: “Beginning in fiscal year 2028 and for each fiscal year thereafter, the first $500,000,000 derived from fees received under section 44940(a)(1) shall be available to be deposited in the Fund. The Administrator of the Transportation Security Administration shall impose the fee authorized by such section so as to collect at least $500,000,000 in each of such fiscal years for deposit into the Fund, subject to the prior termination of any of the fees authorized under such section being credited as offsetting receipts and deposited in the general fund of the Treasury.”; and
-  - **(2)** by striking paragraphs (2) and (3) and inserting the following new paragraph:
-    > - **(2)** *Disbursement authority* Amounts in the Fund shall be available to the Administrator of the Transportation Security Administration to make grants under this section or enter into related agreements to carry out this section.
+- **(a)** *In general* Section 44923 of title 49, United States Code, is amended by adding at the end the following:
+  > - **(j)** *Aviation Security Checkpoint Technology fund*
+  >   - **(1)** *In general* There is established within the Department of Homeland Security a fund to be known as the Aviation Security Checkpoint Technology Fund (in this subsection referred to as the “ASCT Fund”).
+  >   - **(2)** *Funding* In each of fiscal years 2028 through 2038, after the first $400,000,000 is deposited into the Aviation Security Capital Fund pursuant to subsection (h)(2)(B), the next $250,000,000 from fees received under section 44940(a)(1) shall be available to be deposited in the ASCT Fund. The Administrator of the Transportation Security Administration shall impose the fee authorized by section 44940(a)(1) so as to collect not less than $250,000,000 in each of such fiscal years for deposit into the ASCT Fund. Amounts in the ASCT Fund shall be available until expended to the Administrator of the Transportation Security Administration to fund the procurement, sustainment, and deployment of—
+  >     - **(A)** aviation security checkpoint technology, including computed tomography scanners, explosives trace detection equipment, liquid explosive detection systems, advanced imaging technology, or credential authentication technology machines; and
+  >     - **(B)** exit lane technology.
+  >   - **(3)** *Grant authority* Amounts in the ASCT Fund shall be available to the Administrator of the Transportation Security Administration to make grants under this section.
 
-- **(b)** *Establishment of the Aviation Security Checkpoint Technology Fund* Section 44923 of title 49, United States Code, is amended by—
-  - **(1)** by redesignating subsection (i) as subsection (j); and
-  - **(2)** by inserting after subsection (h) the following new subsection:
-    > - **(i)** *Aviation Security Checkpoint Technology Fund*
-    >   - **(1)** *In general* There is established within the Department of Homeland Security a fund to be known as the “Aviation Security Checkpoint Technology Fund” (in this subsection referred to as the “ASCT Fund”).
-    >   - **(2)** *Funding* Beginning in fiscal year 2028 and for each fiscal year thereafter, after the first $500,000,000 is deposited into the Aviation Security Capital Fund pursuant to subsection (h)(2), the next $250,000,000 from fees received under section 44940(a)(1) shall be available to be deposited in the ASCT Fund. The Administrator of the Transportation Security Administration shall impose the fee authorized by such section so as to collect not less than $250,000,000 in each of such fiscal years for deposit into the ASCT Fund. Amounts in the ASCT Fund shall be available until expended to the Administrator of the Transportation Security Administration to fund the testing, procurement, deployment, installation, and sustainment of aviation security checkpoint technology, subject to the prior termination of any of the fees authorized under such section being credited as offsetting receipts and deposited in the general fund of the Treasury.
-    >   - **(3)** *Disbursement authority* Amounts in the ASCT Fund shall be available to the Administrator of the Transportation Security Administration to make grants under this section or enter into related agreements to carry out this section.
+- **(b)** *Applicability* Subsection (j) of section 44923 of title 49, United States Code, as added by subsection (a), applies only after the termination of the requirement under subsection (i) of section 44940 of that title that funds derived from fees imposed under subsection (a) of that section be credited as offsetting receipts and deposited in the general fund of the Treasury.
+- **(c)** *Technical and conforming amendments* Section 44940(i) of title 49, United States Code, is amended—
+  - **(1)** in paragraph (1), by striking “section 44923(h)” and inserting “subsections (h) and (j) of section 44923”; and
+  - **(2)** in paragraph (4), by redesignating subparagraphs (M) and (N) as subparagraphs (I) and (J), respectively.
 
-- **(c)** *Conforming amendment* Paragraph (1) of section 44940(i) of title 49, United States Code, is amended by striking “section 44923(h)” and inserting “subsections (h) and (i) of section 44923”.
+## § 4. Reports to Congress
+
+- **(a)** *Initial report* Prior to carrying out the use of funds and disbursements for fiscal year 2028 under subsections (h) and (i) of section 44923 of title 49, United States Code, the Administrator of the Transportation Security Administration shall provide a briefing to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Homeland Security of the House of Representatives and submit to such committees a report that includes—
+  - **(1)** a detailed description of the use of funds and disbursements authorized by section 44923(h) of title 49, United States Code, for fiscal year 2004 through fiscal year 2027, including a detailed description of projects and capital needs addressed through the Aviation Security Capital Fund for each airport security category; and
+  - **(2)** projected aviation security project and capital needs for each airport security category for fiscal year 2028 through fiscal year 2038.
+- **(b)** *Annual report* Not later than 1 year after the date of the enactment of this Act, and each fiscal year thereafter, the Administrator of the Transportation Security Administration shall provide a briefing to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Homeland Security of the House of Representatives and submit to such committees a report that includes—
+  - **(1)** a detailed description of the projects and capital needs addressed pursuant to subsections (h) and (i) of section 44923 of title 49, United States Code; and
+  - **(2)** an identification of the most critical aviation security capital needs for each airport security category as determined by the Administrator.
+
+## § 5. Biennial inspector general audits
+
+- **(a)** *In general* Not later than the date that is two years after the date of the enactment of this Act, and every 2 years thereafter through fiscal year 2038, the Inspector General of the Department of Homeland Security shall conduct an audit of the oversight by the Transportation Security Administration of any applicable grant and disbursements made pursuant to subsections (h) and (i) of section 44923 of title 49, United States Code.
+- **(b)** *Considerations* In conducting an audit under subsection (a), the Inspector General shall assess the efficacy of such oversight of grant and disbursements made with respect to—
+  - **(1)** satisfying the statutory direction in subsections (h) and (i) of section 44923 of title 49, United States Code;
+  - **(2)** addressing aviation security capital needs at airports representative of each airport security category; and
+  - **(3)** preventing fraud, waste, and abuse of funds allocated for such purposes.
+- **(c)** *Briefings to Congress* Not later than 30 days after completing an audit pursuant to subsection (a), the Inspector General shall provide to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Homeland Security of the House of Representatives a briefing on the findings of such audit.

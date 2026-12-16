@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8770
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 8770
@@ -49,3 +49,15 @@ SAFEGUARDS Act of 2026
 - 2026-07-13 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4389-4390)
 - 2026-07-13 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4389-4390)
 - 2026-07-14 — Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
+- 2026-12-16 — 
+- 2026-12-16 — Amendment SA 7113 agreed to in Senate by Unanimous Consent.
+- 2026-12-16 — Amendment SA 7113 proposed by Senator Moran. In the nature of a substitute.
+- 2026-12-16 — Measure laid before Senate by unanimous consent.
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Passed Senate with an amendment by Voice Vote.
+- 2026-12-16 — Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.
+- 2026-12-16 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-16 — Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent.
+- 2026-12-16 — Senate amendment agreed to: Amendment SA 7113 agreed to in Senate by Unanimous Consent.
+- 2026-12-16 — Senate amendment proposed (on the floor): Amendment SA 7113 proposed by Senator Moran.
+- 2026-12-16 — Senate amendment submitted
