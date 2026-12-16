@@ -1,7 +1,7 @@
 ---
 measure: S.J.Res. 222
 congress: 119
-version: Considered and Passed Senate
+version: Engrossed in Senate
 ---
 
 # S.J.Res. 222
