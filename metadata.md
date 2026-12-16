@@ -1,7 +1,7 @@
 ---
 measure: S. 2333
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 ---
 
 # S. 2333
@@ -24,3 +24,8 @@ Health Records Enhancement Act
 
 - 2025-07-17 — Introduced in Senate
 - 2025-07-17 — Read twice and referred to the Committee on Veterans' Affairs.
+- 2025-12-10 — Committee on Veterans' Affairs. Hearings held. Hearings printed: S.Hrg. 119-247.
+- 2026-03-18 — Committee on Veterans' Affairs. Ordered to be reported with an amendment in the nature of a substitute favorably.
+- 2026-12-16 — Committee on Veterans' Affairs. Reported by Senator Moran with an amendment in the nature of a substitute. With written report No. 119-185.
+- 2026-12-16 — Committee on Veterans' Affairs. Reported by Senator Moran with an amendment in the nature of a substitute. With written report No. 119-185.
+- 2026-12-16 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 777.
