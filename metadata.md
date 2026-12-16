@@ -1,7 +1,7 @@
 ---
 measure: H.J.Res. 228
 congress: 119
-version: Introduced in House
+version: Engrossed in House
 ---
 
 # H.J.Res. 228
@@ -30,3 +30,10 @@ Providing for the reappointment of Denise O’Leary as a citizen Regent of the B
 - 2026-12-04 — Introduced in House
 - 2026-12-04 — Introduced in House
 - 2026-12-04 — Referred to the House Committee on House Administration.
+- 2026-12-16 — Committee on House Administration discharged.
+- 2026-12-16 — Committee on House Administration discharged.
+- 2026-12-16 — Considered by unanimous consent.
+- 2026-12-16 — Motion to reconsider laid on the table Agreed to without objection.
+- 2026-12-16 — Mr. Smith (NE) asked unanimous consent to discharge from committee and consider.
+- 2026-12-16 — On passage Passed without objection.
+- 2026-12-16 — Passed/agreed to in House: On passage Passed without objection.
