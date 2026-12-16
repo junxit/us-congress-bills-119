@@ -11,7 +11,7 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 ## § 1. Short title
 
-This Act may be cited as the “Less Bureaucracy, Better International Foreign Gift Transparency Act”.
+This Act may be cited as the “Less Bureaucracy, Better Foreign Gift Transparency Act”.
 
 ## § 2. Transfer of Department of Education functions related to disclosure of foreign gifts
 
@@ -54,7 +54,7 @@ With regard to functions transferred under section 2, a reference in any other F
   - **(2)** in all such suits, proceeding shall be had, appeals taken, and judgments rendered in the same manner and with the same effect as if this Act had not been enacted.
 - **(d)** *Nonabatement of actions* No suit, action, or other proceeding commenced by or against the Department of Education (with respect to the functions transferred by this Act), or by or against any individual in the official capacity of such individual as an officer or employee of the Department of Education (with regard to functions transferred by this Act), shall abate by reason of the enactment of this Act.
 - **(e)** *Continuance of suits* If, before the date on which a transfer of a function under this Act takes effect, the Secretary of Education or any officer or employee of the Department of Education in the official capacity as such an officer or employee is party to a suit relating to the function, then such suit shall be continued and the Secretary of State, or other appropriate official of the Department of State, shall be substituted or added as a party.
-- **(f)** *Administrative procedure and judicial review* Except as otherwise provided by this Act, any statutory requirements relating to notice, hearings, action upon the record, or administrative or judicial review that apply to any function transferred by this Act shall apply to the exercise of such function by the Secretary of State, and other officers of the Department of State, to which such function is transferred by this Act.
+- **(f)** *Administrative procedure and judicial review* Except as otherwise provided by this Act, any statutory requirements relating to notice, hearings, action upon the record, or administrative or judicial review that apply to any function transferred by this Act shall apply to the exercise of such function by the Secretary of State, or other officers of the Department of State to which such function is transferred by this Act.
 
 ## § 9. Transition
 
@@ -70,5 +70,5 @@ For purposes of this Act, the term function includes any duty, obligation, power
 
 ## § 11. Effective date
 
-- **(a)** *In general* Except as provided in section 9, this Act and the amendments made by this Act shall take effect 6 months after the date of enactment of this Act.
+- **(a)** *In general* Except as provided in section 9, this Act shall take effect 6 months after the date of enactment of this Act.
 - **(b)** *Early implementation* Notwithstanding subsection (a), transfers of functions under section 2 or any other provision of this Act (other than section 9) may be carried out beginning on the date of enactment of this Act but not later than the effective date of this Act.
