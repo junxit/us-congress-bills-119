@@ -1,7 +1,7 @@
 ---
 measure: S. 296
 congress: 119
-version: Introduced in Senate
+version: Engrossed in Senate
 ---
 
 # S. 296
@@ -28,3 +28,10 @@ Finish the Arkansas Valley Conduit Act
 
 - 2025-01-29 — Introduced in Senate
 - 2025-01-29 — Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-12-16 — Held at the desk.
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Passed Senate without amendment by Unanimous Consent. (consideration: CR S6610; text: CR S6610)
+- 2026-12-16 — Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-16 — Received in the House.
+- 2026-12-16 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-16 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
