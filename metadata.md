@@ -1,7 +1,7 @@
 ---
 measure: H.R. 8730
 congress: 119
-version: Placed on Calendar Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 8730
@@ -222,3 +222,16 @@ Connected Vehicle Security Act of 2026
 - 2026-12-14 — 
 - 2026-12-14 — Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773.
 - 2026-12-14 — Senate amendment submitted
+- 2026-12-16 — 
+- 2026-12-16 — Amendment SA 7111 agreed to in Senate by Unanimous Consent.
+- 2026-12-16 — Amendment SA 7111 proposed by Senator Moreno. To modify the caps on foreign ownership of certain entities in the definition of foreign entity of concern.
+- 2026-12-16 — At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed.
+- 2026-12-16 — DEBATE - The House proceeded with forty minutes of debate on the Senate amendments to H.R. 8730.
+- 2026-12-16 — Measure laid before Senate by unanimous consent.
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Mr. Guthrie moved that the House suspend the rules and agree to the Senate amendments.
+- 2026-12-16 — Passed Senate with amendments by Unanimous Consent.
+- 2026-12-16 — Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.
+- 2026-12-16 — Senate amendment agreed to: Amendment SA 7111 agreed to in Senate by Unanimous Consent.
+- 2026-12-16 — Senate amendment proposed (on the floor): Amendment SA 7111 proposed by Senator Moreno.
+- 2026-12-16 — Senate amendment submitted
