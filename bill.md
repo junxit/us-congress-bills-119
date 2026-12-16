@@ -13,7 +13,7 @@ chamber: IN THE HOUSE OF REPRESENTATIVES
 
 This Act may be cited as the “Less Bureaucracy, Better Higher Education Act”.
 
-## § 2. Transfer of Department of Education functions related to certain postsecondary education programs
+## § 2. Transfer and repeal of Department of Education functions related to certain postsecondary education programs
 
 - **(a)** *Transfers* There are transferred to the Secretary of Labor (acting through the Assistant Secretary of Labor for Employment and Training Administration of the Department of Labor) all the functions which the Secretary of Education exercised before the effective date of this Act (including all related functions of any officer or employee of the Department of Education) with respect to each of the following:
   - **(1)** The Augustus F. Hawkins Center of Excellence Program authorized under subpart 2 of part B of title II of the Higher Education Act of 1965 (20 U.S.C. 1033 et seq.).
@@ -29,7 +29,7 @@ This Act may be cited as the “Less Bureaucracy, Better Higher Education Act”
   - **(11)** The Graduate Assistance in Areas of National Need program authorized under subpart 2 of part A of title VII of the Higher Education Act of 1965 (20 U.S.C. 1135 et seq.).
   - **(12)** The Masters Degree Programs at Historically Black Colleges and Universities and Predominantly Black Institutions authorized under subpart 4 of part A of title VII of the Higher Education Act of 1965 (20 U.S.C. 1136a et seq.).
   - **(13)** The Fund for the Improvement of Postsecondary Education program authorized under part B of title VII of the Higher Education Act of 1965 (20 U.S.C. 1138 et seq.).
-  - **(14)** Demonstration Projects to Ensure Students with Disabilities Receive a Quality Higher Education program authorized under subpart 1 of part D of title VII of the Higher Education Act of 1965 (20 U.S.C. 1140a et seq.).
+  - **(14)** Demonstration Projects to Ensure Students with Disabilities Receive a Quality Higher Education program authorized under subpart 1 of part D of title VII of the Higher Education Act of 1965 (20 U.S.C. 1140a et seq).
   - **(15)** The Model Comprehensive Transition and Postsecondary Programs for Students with Intellectual Disabilities authorized under subpart 2 of part D of title VII of the Higher Education Act of 1965 (20 U.S.C. 1140f et seq.).
   - **(16)** National Technical Assistance Center; Coordinating Center authorized under subpart 4 of part D of title VII of the Higher Education Act of 1965 (20 U.S.C. 1140p et seq.).
   - **(17)** The Centers of Excellence for Veteran Student Success program authorized under part T of title VIII of the Higher Education Act of 1965 (20 U.S.C. 1161t).
@@ -67,13 +67,13 @@ With regard to functions transferred under section 2, a reference in any other F
 
 - **(1)** the Secretary of Education shall be deemed to refer to the Secretary of Labor;
 - **(2)** the Department of Education shall be deemed to refer to the Department of Labor;
-- **(3)** the Office of Elementary and Secondary Education of the Department of Education shall be deemed to refer to the Education Employment and Training Administration of the Department of Labor; and
+- **(3)** the Office of Elementary and Secondary Education of the Department of Education shall be deemed to refer to the Employment and Training Administration of the Department of Labor; and
 - **(4)** the Assistant Secretary for Elementary and Secondary Education shall be deemed to refer to the Assistant Secretary of Labor for Employment and Training.
 
 ## § 8. Savings provisions
 
 - **(a)** *Legal documents* All orders, determinations, rules, regulations, permits, grants, loans, contracts, agreements, certificates, licenses, and privileges—
-  - **(1)** that have been issued, made, granted, or allowed to become effective by the President, any Federal agency or official thereof, or by a court of competent jurisdiction, in the performance of any function that is transferred by this Act; and
+  - **(1)** that have been issued, made, granted, or allowed to become effective by the President, any Federal agency or official thereof, or by a court of competent jurisdiction, in the performance of any function that is transferred by this Act, and
   - **(2)** that are in effect on the effective date of such transfer (or become effective after such date pursuant to their terms as in effect on such effective date),
 - **(b)** *Proceedings* This Act shall not affect any proceedings or any application for any benefits, service, license, permit, certificate, or financial assistance pending on the date of the enactment of this Act before the Department of Education (with respect to functions transferred by this Act). Such proceedings and applications shall continue, orders shall be issued in such proceedings, appeals shall be taken therefrom, and payments shall be made pursuant to such orders, as if this Act had not been enacted, and orders issued in any such proceeding shall continue in effect until modified, terminated, superseded, or revoked by a duly authorized official, by a court of competent jurisdiction, or by operation of law. Nothing in this subsection shall be considered to prohibit the discontinuance or modification of any such proceeding under the same terms and conditions and to the same extent that such proceeding could have been discontinued or modified if this Act had not been enacted.
 - **(c)** *Suits* Except as provided in subsection (e)—
@@ -81,7 +81,7 @@ With regard to functions transferred under section 2, a reference in any other F
   - **(2)** in all such suits, proceeding shall be had, appeals taken, and judgments rendered in the same manner and with the same effect as if this Act had not been enacted.
 - **(d)** *Nonabatement of actions* No suit, action, or other proceeding commenced by or against the Department of Education (with respect to the functions transferred by this Act), or by or against any individual in the official capacity of such individual as an officer or employee of the Department of Education (with regard to functions transferred by this Act), shall abate by reason of the enactment of this Act.
 - **(e)** *Continuance of suits* If, before the date on which a transfer of a function under this Act takes effect, the Secretary of Education or any officer or employee of the Department of Education in the official capacity as such an officer or employee is party to a suit relating to the function, then such suit shall be continued and the Secretary of Labor, or other appropriate official of the Department of Labor, shall be substituted or added as a party.
-- **(f)** *Administrative procedure and judicial review* Except as otherwise provided by this Act, any statutory requirements relating to notice, hearings, action upon the record, or administrative or judicial review that apply to any function transferred by this Act shall apply to the exercise of such function by the Secretary of Labor, and other officers of the Department of Labor, to which such function is transferred by this Act.
+- **(f)** *Administrative procedure and judicial review* Except as otherwise provided by this Act, any statutory requirements relating to notice, hearings, action upon the record, or administrative or judicial review that apply to any function transferred by this Act shall apply to the exercise of such function by the Secretary of Labor, or other officers of the Department of Labor to which such function is transferred by this Act.
 
 ## § 9. Transition
 
@@ -97,5 +97,5 @@ For purposes of this Act, the term function includes any duty, obligation, power
 
 ## § 11. Effective date
 
-- **(a)** *In general* Except as provided in section 9, this Act, and the amendments made by this Act, shall take effect 6 months after the date of enactment of this Act.
+- **(a)** *In general* Except as provided in section 9, this Act and the amendments made by this Act shall take effect 6 months after the date of enactment of this Act.
 - **(b)** *Early implementation* Notwithstanding subsection (a), transfers of functions under section 2 or any other provision of this Act (other than section 9) may be carried out beginning on the date of enactment of this Act but not later than the effective date of this Act.
