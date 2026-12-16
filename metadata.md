@@ -1,7 +1,7 @@
 ---
 measure: S. 6019
 congress: 119
-version: Engrossed in Senate
+version: Enrolled Bill
 ---
 
 # S. 6019
@@ -40,3 +40,5 @@ James T. Woods Act
 - 2026-12-16 — Passed House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 423 - 0 (Roll no. 375).
 - 2026-12-16 — Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.
 - 2026-12-16 — Received in the House.
+- 2026-12-18 — Presented to President.
+- 2026-12-18 — Presented to President.
