@@ -1,7 +1,7 @@
 ---
 measure: S. 2511
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 2511
@@ -16,7 +16,7 @@ College Transparency Act
 
 - Sen. Cassidy, Bill [R-LA] (C001075)
 
-## Cosponsors (25)
+## Cosponsors (26)
 
 - Sen. Warren, Elizabeth [D-MA] (W000817)
 - Sen. Baldwin, Tammy [D-WI] (B001230)
@@ -43,6 +43,7 @@ College Transparency Act
 - Sen. Scott, Tim [R-SC] (S001184)
 - Sen. Banks, Jim [R-IN] (B001299)
 - Sen. Luján, Ben Ray [D-NM] (L000570)
+- Sen. Heinrich, Martin [D-NM] (H001046)
 
 ## Committees (1)
 
@@ -56,3 +57,16 @@ College Transparency Act
 - 2026-08-04 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-08-04 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-08-04 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 537.
+- 2026-12-16 — 
+- 2026-12-16 — Amendment SA 7110 agreed to in Senate by Unanimous Consent.
+- 2026-12-16 — Amendment SA 7110 proposed by Senator Cassidy. In the nature of a substitute. (consideration: CR S6595)
+- 2026-12-16 — Held at the desk.
+- 2026-12-16 — Measure laid before Senate by unanimous consent. (consideration: CR S6588-6595)
+- 2026-12-16 — Message on Senate action sent to the House.
+- 2026-12-16 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-16 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-16 — Received in the House.
+- 2026-12-16 — Senate amendment agreed to: Amendment SA 7110 agreed to in Senate by Unanimous Consent.
+- 2026-12-16 — Senate amendment proposed (on the floor): Amendment SA 7110 proposed by Senator Cassidy.
+- 2026-12-16 — Senate amendment submitted
+- 2026-12-16 — The committee substitute withdrawn by Unanimous Consent.
