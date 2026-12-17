@@ -1,7 +1,7 @@
 ---
 measure: H.R. 11424
 congress: 119
-version: Engrossed in House
+version: Received in Senate
 derived: true
 ---
 
@@ -2130,4 +2130,4 @@ complete account of the bill's effect, which it is not.
 | `40 U.S.C. § 584` | add-at-end | by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `40 U.S.C. § 1303` | add-at-end | in section 12(h)(2) by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
 | `40 U.S.C. § 584` | add-at-end | by adding at the end the following new section: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
-| `40 U.S.C. § 1303` | add-at-end | The table of contents in section 1(b) of the Federal Assets Sale and Transfer Act (40 U.S.C. 1303 note) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
+| `40 U.S.C. § 1303` | add-at-end | The table of contents in section 1(b) of the Federal Assets Sale and Trans-fer Act (40 U.S.C. 1303 note) is amended by adding at the end the following: | the instruction refers to the law by structure rather than quoting it, so the words it changes are in the US Code and not in this bill |
