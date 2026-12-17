@@ -1,7 +1,7 @@
 ---
 measure: S. 2220
 congress: 119
-version: Introduced in Senate
+version: Reported to Senate
 derived: true
 ---
 
@@ -14,7 +14,7 @@ derived: true
 > should be relied on; read `bill.md` beside it, and the US Code for the
 > text being amended.
 
-7 amendatory instructions. 0 executed, 7 stated and not applied.
+8 amendatory instructions. 0 executed, 8 stated and not applied.
 
 An instruction is executed here only when the bill states **both** the
 text removed and the text inserted, so the result follows from this
@@ -38,3 +38,4 @@ complete account of the bill's effect, which it is not.
 | — | add-at-end | by adding at the end the following new paragraph: | the bill names no machine-readable US Code section |
 | — | redesignate | by redesignating paragraph (15) as paragraph (16); and | the bill names no machine-readable US Code section |
 | — | insert | by inserting after paragraph (14) the following new paragraph: | the bill names no machine-readable US Code section |
+| — | add-at-end | Section 1112(c)(3)(B) of title 38, United States Code, is amended by adding at the end the following new clause: | the bill names no machine-readable US Code section |
