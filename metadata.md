@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3334
 congress: 119
-version: Engrossed in House
+version: Referred in Senate
 ---
 
 # H.R. 3334
@@ -45,3 +45,4 @@ USCP Empowerment Act of 2026
 - 2026-12-16 — Mr. Steil moved to suspend the rules and pass the bill, as amended.
 - 2026-12-16 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7395-7396)
 - 2026-12-16 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.
+- 2026-12-17 — Received in the Senate and Read twice and referred to the Committee on Rules and Administration.
