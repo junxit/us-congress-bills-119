@@ -1,7 +1,7 @@
 ---
 measure: S. 2807
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 2807
@@ -37,3 +37,10 @@ RESPECT Act of 2026
 - 2026-12-01 — Committee on Veterans' Affairs. Reported by Senator Moran with an amendment in the nature of a substitute. Without written report.
 - 2026-12-01 — Committee on Veterans' Affairs. Reported by Senator Moran with an amendment in the nature of a substitute. Without written report.
 - 2026-12-01 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 741.
+- 2026-12-15 — By Senator Moran from Committee on Veterans' Affairs filed written report. Report No. 119-182.
+- 2026-12-15 — By Senator Moran from Committee on Veterans' Affairs filed written report. Report No. 119-182.
+- 2026-12-17 — Held at the desk.
+- 2026-12-17 — Message on Senate action sent to the House.
+- 2026-12-17 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-17 — Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-17 — Received in the House.
