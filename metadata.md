@@ -1,7 +1,7 @@
 ---
 measure: S. 5416
 congress: 119
-version: Introduced in Senate
+version: Engrossed in Senate
 ---
 
 # S. 5416
@@ -28,3 +28,7 @@ A bill to designate the facility of the United States Postal Service located at 
 
 - 2026-09-16 — Introduced in Senate
 - 2026-09-16 — Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
+- 2026-12-18 — Passed Senate without amendment by Unanimous Consent.
+- 2026-12-18 — Passed Senate: Passed Senate without amendment by Unanimous Consent.
+- 2026-12-18 — Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.
+- 2026-12-18 — Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.
