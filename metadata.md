@@ -1,7 +1,7 @@
 ---
 measure: H.R. 1829
 congress: 119
-version: Reported to Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 1829
@@ -38,3 +38,5 @@ Apache County and Navajo County Conveyance Act of 2026
 - 2026-07-23 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-07-23 — Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report.
 - 2026-07-23 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 493.
+- 2026-12-18 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-18 — Passed Senate: Passed Senate with an amendment by Unanimous Consent.
