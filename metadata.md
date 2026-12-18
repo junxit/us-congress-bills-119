@@ -1,7 +1,7 @@
 ---
 measure: S. 4110
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 4110
@@ -32,3 +32,13 @@ EMPOWER for Health Act
 - 2026-07-28 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-07-28 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-07-28 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.
+- 2026-12-18 — 
+- 2026-12-18 — Amendment SA 7143 agreed to in Senate by Unanimous Consent.
+- 2026-12-18 — Amendment SA 7143 proposed by Senator Hoeven for Senator Reed. In the nature of a substitute.
+- 2026-12-18 — Measure laid before Senate by unanimous consent.
+- 2026-12-18 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-18 — Passed Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-18 — Senate amendment agreed to: Amendment SA 7143 agreed to in Senate by Unanimous Consent.
+- 2026-12-18 — Senate amendment proposed (on the floor): Amendment SA 7143 proposed by Senator Hoeven for Senator Reed.
+- 2026-12-18 — Senate amendment submitted
+- 2026-12-18 — The committee substitute withdrawn by Unanimous Consent.
