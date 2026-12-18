@@ -1,7 +1,7 @@
 ---
 measure: H.R. 2252
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 2252
@@ -38,3 +38,14 @@ North Dakota Trust Lands Completion Act of 2026
 - 2026-05-19 — On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3567-3569)
 - 2026-05-19 — Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3567-3569)
 - 2026-05-20 — Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-12-18 — 
+- 2026-12-18 — Amendment SA 7140 agreed to in Senate by Unanimous Consent.
+- 2026-12-18 — Amendment SA 7140 proposed by Senator Hoeven. In the nature of a substitute.
+- 2026-12-18 — Measure laid before Senate by unanimous consent.
+- 2026-12-18 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-18 — Passed Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-18 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-18 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-18 — Senate amendment agreed to: Amendment SA 7140 agreed to in Senate by Unanimous Consent.
+- 2026-12-18 — Senate amendment proposed (on the floor): Amendment SA 7140 proposed by Senator Hoeven.
+- 2026-12-18 — Senate amendment submitted
