@@ -1,7 +1,7 @@
 ---
 measure: S. 4846
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 4846
@@ -33,3 +33,5 @@ TAAP Act
 - 2026-11-12 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-11-12 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-11-12 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.
+- 2026-12-18 — Passed Senate without amendment by Unanimous Consent.
+- 2026-12-18 — Passed Senate: Passed Senate without amendment by Unanimous Consent.
