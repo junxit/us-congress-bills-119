@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3937
 congress: 119
-version: Reported to Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 3937
@@ -50,3 +50,12 @@ Wabeno Economic Development Act
 - 2026-07-23 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-07-23 — Committee on Energy and Natural Resources. Reported by Senator Lee without amendment. Without written report.
 - 2026-07-23 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 494.
+- 2026-12-18 — 
+- 2026-12-18 — Amendment SA 7141 agreed to in Senate by Unanimous Consent.
+- 2026-12-18 — Amendment SA 7141 proposed by Senator Hoeven for Senator Johnson. To provide for the disposition and use of certain proceeds.
+- 2026-12-18 — Measure laid before Senate by unanimous consent.
+- 2026-12-18 — Passed Senate with amendments by Unanimous Consent.
+- 2026-12-18 — Passed Senate: Passed Senate with amendments by Unanimous Consent.
+- 2026-12-18 — Senate amendment agreed to: Amendment SA 7141 agreed to in Senate by Unanimous Consent.
+- 2026-12-18 — Senate amendment proposed (on the floor): Amendment SA 7141 proposed by Senator Hoeven for Senator Johnson.
+- 2026-12-18 — Senate amendment submitted
