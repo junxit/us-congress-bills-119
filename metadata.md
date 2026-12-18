@@ -1,7 +1,7 @@
 ---
 measure: H.R. 3937
 congress: 119
-version: Reported to Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 3937
