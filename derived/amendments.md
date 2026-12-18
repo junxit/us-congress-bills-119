@@ -1,7 +1,7 @@
 ---
 measure: S. 1052
 congress: 119
-version: Introduced in Senate
+version: Engrossed in Senate
 derived: true
 ---
 
@@ -62,12 +62,12 @@ to guess them.
 
 ### 43 U.S.C. § 31k
 
-> by striking “$55,000,000” and inserting “$75,000,000”; and
+> by striking “$55,000,000” and inserting “$65,000,000”; and
 
 | | |
 |---|---|
 | Removed | `$55,000,000` |
-| Inserted | `$75,000,000` |
+| Inserted | `$65,000,000` |
 
 ### 43 U.S.C. § 31k
 

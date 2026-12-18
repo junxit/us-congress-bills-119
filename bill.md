@@ -1,7 +1,7 @@
 ---
 legis-num: S. 1052
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE SENATE OF THE UNITED STATES
 ---
 
@@ -52,6 +52,6 @@ chamber: IN THE SENATE OF THE UNITED STATES
 
 - **(d)** *Reauthorization* Section 5001(c) of the John D. Dingell, Jr. Conservation, Management, and Recreation Act (43 U.S.C. 31k(c)) is amended—
   - **(1)** in paragraph (1)—
-    - **(A)** by striking “$55,000,000” and inserting “$75,000,000”; and
+    - **(A)** by striking “$55,000,000” and inserting “$65,000,000”; and
     - **(B)** by striking “2023” and inserting “2033”; and
   - **(2)** in paragraph (2), by striking “2024” and inserting “2034”.
