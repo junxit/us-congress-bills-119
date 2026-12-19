@@ -11,7 +11,7 @@ chamber: IN THE SENATE OF THE UNITED STATES
 
 ## § 1. Short title
 
-This Act may be cited as the “Title VIII Nursing Workforce Reauthorization Act of 2025”.
+This Act may be cited as the “Title VIII Nursing Workforce Reauthorization Act of 2026”.
 
 ## § 2. Advanced nursing education grants
 
@@ -48,9 +48,14 @@ Section 811 of the Public Health Service Act (42 U.S.C. 296j) is amended—
 
 - **(b)** *Conforming amendment* Section 806(f)(2)(C) of the Public Health Service Act (42 U.S.C. 296e(f)(2)(C)) is amended by striking “basic”.
 
-## § 4. Authorization of appropriations
+## § 4. State and regional nursing workforce center data collection pilot program
 
-Section 871 of the Public Health Service Act (42 U.S.C. 298d) is amended—
+- **(a)** *In general* Title VIII of the Public Health Service Act (42 U.S.C. 296 et seq.) is amended by striking “Part G—Public Service Announcements” and inserting the following:
+- **(b)** *Authorization of appropriations* Section 871(a) of the Public Health Service Act (42 U.S.C. 298d(a)) is amended by striking “and D” and inserting “D, and G”.
 
-- **(1)** in subsection (a), by striking “$137,837,000 for each of fiscal years 2021 through 2025” and inserting “$184,337,000 for each of fiscal years 2026 through 2030”; and
-- **(2)** in subsection (b), by striking “$117,135,000 for each of the fiscal years 2021 through 2025” and inserting “$121,135,000 for each of fiscal years 2026 through 2030”.
+## § 5. Authorization of appropriations
+
+Section 871 of the Public Health Service Act (42 U.S.C. 298d), as amended by section 5(b), is further amended—
+
+- **(1)** in subsection (a), by striking “$137,837,000 for each of fiscal years 2021 through 2025” and inserting “$184,337,000 for each of fiscal years 2027 through 2031”; and
+- **(2)** in subsection (b), by striking “$117,135,000 for each of the fiscal years 2021 through 2025” and inserting “$121,135,000 for each of fiscal years 2027 through 2031”.

@@ -1,7 +1,7 @@
 ---
 measure: S. 1874
 congress: 119
-version: Reported to Senate
+version: Engrossed in Senate
 ---
 
 # S. 1874
@@ -16,7 +16,7 @@ Title VIII Nursing Workforce Reauthorization Act of 2026
 
 - Sen. Merkley, Jeff [D-OR] (M001176)
 
-## Cosponsors (15)
+## Cosponsors (18)
 
 - Sen. Collins, Susan M. [R-ME] (C001035)
 - Sen. Baldwin, Tammy [D-WI] (B001230)
@@ -33,6 +33,9 @@ Title VIII Nursing Workforce Reauthorization Act of 2026
 - Sen. Shaheen, Jeanne [D-NH] (S001181)
 - Sen. Ossoff, Jon [D-GA] (O000174)
 - Sen. Gallego, Ruben [D-AZ] (G000574)
+- Sen. Peters, Gary C. [D-MI] (P000595)
+- Sen. Alsobrooks, Angela D. [D-MD] (A000382)
+- Sen. Heinrich, Martin [D-NM] (H001046)
 
 ## Committees (1)
 
@@ -46,3 +49,13 @@ Title VIII Nursing Workforce Reauthorization Act of 2026
 - 2026-07-28 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-07-28 — Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.
 - 2026-07-28 — Placed on Senate Legislative Calendar under General Orders. Calendar No. 527.
+- 2026-12-19 — 
+- 2026-12-19 — Amendment SA 7144 agreed to in Senate by Unanimous Consent.
+- 2026-12-19 — Amendment SA 7144 proposed by Senator Merkley. In the nature of a substitute.
+- 2026-12-19 — Measure laid before Senate by unanimous consent.
+- 2026-12-19 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-19 — Passed Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-19 — Senate amendment agreed to: Amendment SA 7144 agreed to in Senate by Unanimous Consent.
+- 2026-12-19 — Senate amendment proposed (on the floor): Amendment SA 7144 proposed by Senator Merkley.
+- 2026-12-19 — Senate amendment submitted
+- 2026-12-19 — The committee substitute withdrawn by Unanimous Consent.
