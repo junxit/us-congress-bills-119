@@ -1,7 +1,7 @@
 ---
 legis-num: S. 1316
 congress: 119th CONGRESS
-session: 1st Session
+session: 2d Session
 chamber: IN THE SENATE OF THE UNITED STATES
 ---
 
@@ -36,7 +36,7 @@ Section 1701 of title I of the Omnibus Crime Control and Safe Streets Act of 196
 
 ## § 3. Transparency
 
-Not less frequently than annually, the Attorney General shall submit to the Committee on the Judiciary of the Senate and the Committee on the Judiciary of the House of Representatives a report that details, with respect to recipients of grants under section 1701(q) of title I of the Omnibus and Crime Control and Safe Streets Act of 1968, as added by section 2—
+Not less frequently than annually, the Attorney General shall submit to the Committee on the Judiciary of the Senate and the Committee on the Judiciary of the House of Representatives a report that details, with respect to recipients of grants under section 1701(q) of title I of the Omnibus Crime Control and Safe Streets Act of 1968, as added by section 2—
 
 - **(1)** during the 1-year period preceding the date of the report—
   - **(A)** the number and location of those recipients; and
