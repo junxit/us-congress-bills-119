@@ -1,7 +1,7 @@
 ---
 measure: H.R. 9600
 congress: 119
-version: Referred in Senate
+version: Engrossed Amendment Senate
 ---
 
 # H.R. 9600
@@ -51,3 +51,14 @@ Common Sense 250 Act of 2026
 - 2026-11-17 — On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 365 - 36 (Roll no. 325). (text: CR H6242)
 - 2026-11-17 — Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 365 - 36 (Roll no. 325). (text: CR H6242)
 - 2026-11-18 — Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
+- 2026-12-20 — 
+- 2026-12-20 — Amendment SA 7149 agreed to in Senate by Unanimous Consent.
+- 2026-12-20 — Amendment SA 7149 proposed by Senator Curtis for Senator Van Hollen. To require congressional approval of the final site and design.
+- 2026-12-20 — Measure laid before Senate by unanimous consent.
+- 2026-12-20 — Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-20 — Passed Senate: Passed Senate with an amendment by Unanimous Consent.
+- 2026-12-20 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-20 — Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+- 2026-12-20 — Senate amendment agreed to: Amendment SA 7149 agreed to in Senate by Unanimous Consent.
+- 2026-12-20 — Senate amendment proposed (on the floor): Amendment SA 7149 proposed by Senator Curtis for Senator Van Hollen.
+- 2026-12-20 — Senate amendment submitted
